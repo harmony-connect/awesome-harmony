@@ -1,0 +1,1426 @@
+{
+  "schema": "harmony-awesome/catalog@2",
+  "generatedAt": "2026-09-14",
+  "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
+  "entryCount": 87,
+  "wantedCount": 22,
+  "entries": [
+    {
+      "name": "OpenHarmony 三方库中心仓",
+      "url": "https://ohpm.openharmony.cn/",
+      "description": "鸿蒙三方库的官方货架，`ohpm install` 的源头，找库先来这逛",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": true,
+      "highlights": "三方库检索 / 版本与下载量数据 / 发布管理",
+      "gettingStarted": "CLI 已集成在 DevEco Studio 终端，`ohpm install <包名>` 即装",
+      "note": "上架包有准出审核，新版本到仓有延迟，急用可走文件安装",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "OpenHarmony-TPC 仓库群",
+      "url": "https://gitcode.com/openharmony-tpc",
+      "description": "老牌三方组件聚集地，存量项目考古专用",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": false,
+      "highlights": "早期 400+ 三方组件源码，适合研究实现思路",
+      "gettingStarted": "",
+      "note": "不少仓库停在 API 9 时代，用前先看适配状态，别盲目上车",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "HMRouter",
+      "url": "https://gitee.com/hadss/hmrouter",
+      "description": "官方开源的声明式路由框架，把 Navigation 的繁琐配置一次屏蔽",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": true,
+      "highlights": "注解声明路由 / 全局与单页拦截器 / 转场动画 / 服务型路由 / Dialog 型页面",
+      "gettingStarted": "`ohpm install @hadss/hmrouter`，编译插件 `@hadss/hmrouter-plugin` 需同步配置",
+      "note": "插件接入后预览器不可用，调试请用模拟器或真机；模块类型（HAP/HAR/HSP）对应不同 Plugin 别配错",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "@ohos/axios",
+      "url": "https://gitcode.com/openharmony-sig/ohos_axios",
+      "description": "前端最熟悉的 axios 鸿蒙适配版，API 零学习成本",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "Promise 风格 / 请求响应拦截器 / 自动 JSON 转换 / 上传下载",
+      "gettingStarted": "`ohpm install @ohos/axios`，记得声明 `ohos.permission.INTERNET`",
+      "note": "生产项目建议再封一层统一拦截（鉴权/错误码/loading），别裸调",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "RCP（Remote Communication Platform）",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "系统级高性能网络框架，长连接、高并发、弱网场景比 HTTP API 能打",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "会话复用 / 优先级调度 / 网络感知，Network Kit 体系",
+      "gettingStarted": "",
+      "note": "IM、长连接推送、大文件传输等重度网络场景再考虑它，普通 CRUD 用 axios 足够",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "MMKV",
+      "url": "https://github.com/Tencent/MMKV",
+      "description": "腾讯微信同款的 mmap 高性能 KV 存储，官方支持 HarmonyOS NEXT",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "mmap 内存映射 / Protobuf 序列化 / 多进程并发读写 / 崩溃数据保护",
+      "gettingStarted": "`ohpm install @tencent/mmkv`，EntryAbility 里 `MMKV.initialize(appCtx)` 后即可用",
+      "note": "Android 旧数据文件不能直接读（沙盒路径机制不同），迁移场景需写转换层",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "ibest-orm",
+      "url": "https://ibest-orm.ibestservices.com/guide/home/",
+      "description": "轻量 ORM，实体关联、事务、自动迁移都有，写 SQLite 不用拼 SQL",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "实体映射 / 关联查询 / 事务 / 自动建表迁移（灵感来自 GORM）",
+      "gettingStarted": "`ohpm install @ibestservices/ibest-orm`",
+      "note": "关系型存储需求明确的业务（订单、通讯录式数据）；简单键值场景别用它，Preferences 就够",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Preferences / RelationalStore",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "一方键值与关系型存储，轻配置用它，别上重型方案",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "Preferences 存配置键值对；RelationalStore 走标准 SQLite",
+      "gettingStarted": "",
+      "note": "Preferences 单条 value 有大小限制，大对象/高频写场景出门右转 MMKV",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "IBest-UI",
+      "url": "https://gitcode.com/ibestservices/ibest-ui",
+      "description": "60+ 组件的鸿蒙 UI 套件，V2 版适配新状态管理，MIT 可商用",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "60+ 组件覆盖表单/反馈/导航/数据展示 / 100+ 主题变量 / 深色模式 / 国际化 / 单测覆盖率 >90%",
+      "gettingStarted": "`ohpm install @ibestservices/ibest-ui-v2`（V2 版），EntryAbility 里调 `IBestInit` 初始化",
+      "note": "不支持预览器调试；还有同门配套 ucharts 图表、ibest-orm、ibest-barcode 可一起用",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "PullToRefresh",
+      "url": "https://gitcode.com/CPF-ApplicationTPC/ohos_pull_to_refresh",
+      "description": "列表下拉刷新+上拉加载的标配答案，五大容器一行接入",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "List/Scroll/Tabs/Grid/WaterFlow 全覆盖 / 自定义动画 / LazyForEach 友好 / V1+V2 双版本组件",
+      "gettingStarted": "`ohpm install @ohos/pulltorefresh`，`onRefresh`/`onLoadMore` 返回 Promise 控制动画收放",
+      "note": "容器必须设 `edgeEffect(EdgeEffect.None)`；暂不支持触底自动加载与代码触发刷新",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "FilterBar",
+      "url": "https://gitee.com/ethan-coder/filterbar",
+      "description": "筛选栏组件，电商/列表页高频控件",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "单列/双列/单选/多选筛选面板，网格与列表两种形态",
+      "gettingStarted": "`ohpm install filterbar`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmony-dialog",
+      "url": "https://gitcode.com/tongzhanglao/harmony-utils/blob/master/harmony_dialog/README.md",
+      "description": "零侵入弹窗库，一行代码唤起各类弹窗",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": true,
+      "highlights": "Alert/Confirm/Select/BottomSheet/DatePicker/Loading/Toast 等十余种，全部支持自定义样式与全局默认配置",
+      "gettingStarted": "`ohpm i @pura/harmony-dialog`，无需在页面里预埋组件",
+      "note": "与作者的 harmony-utils、@pura/spinkit 是同门，可搭配使用",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "SmartDialog",
+      "url": "https://github.com/xdd666t/ohos_smart_dialog",
+      "description": "Flutter 知名弹窗库的鸿蒙版，多弹窗管理优雅",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "单次初始化全局可用 / 多弹窗堆栈 / 定位弹窗（自动锚定组件）/ 跨页面交互",
+      "gettingStarted": "`ohpm install ohos_smart_dialog`",
+      "note": "弹窗逻辑复杂（叠加、跳转后回传）的场景；简单提示用 harmony-dialog 更轻",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "QuickDialog",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/quickdialog",
+      "description": "企查查开源的复杂弹窗方案，主打高复杂交互场景",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": false,
+      "highlights": "非侵入式弹窗管理，面向多层级、复杂交互的企业级场景",
+      "gettingStarted": "`ohpm install quickdialog`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "MPChart",
+      "url": "https://gitcode.com/CPF-ApplicationTPC/ohos_mpchart",
+      "description": "MPAndroidChart 鸿蒙移植，七大类图表开箱即用",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "折线/柱状/饼图/K线/气泡/雷达/瀑布图 / 缩放平移手势 / 数据高亮 Marker",
+      "gettingStarted": "`ohpm install @ohos/mpchart`，数据模型 + 图表 Model 两段式配置",
+      "note": "API 保留 Java 风格（如 JArrayList），写惯了 TS 的需要适应一下",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "ucharts",
+      "url": "https://ibestui.ibestservices.com/guide/home/",
+      "description": "IBest 生态的图表库，类型丰富、支持主题定制",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "折线/饼图/柱状等常用图表，主题变量与 IBest-UI 打通",
+      "gettingStarted": "",
+      "note": "已用 IBest-UI 的项目优先选它，风格统一；重度图表场景看 MPChart",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "ImageKnifePro",
+      "url": "https://gitcode.com/CPF-ApplicationTPC/ImageKnife",
+      "description": "对标 Glide 的图片加载库，新项目直接用 Pro 版",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "内存+磁盘二级缓存 / 责任链拦截器（自定义下载/解码/缓存）/ 生命周期感知 / 模糊亮度等变换",
+      "gettingStarted": "`ohpm install @ohos/imageknifepro`",
+      "note": "老版 `@ohos/imageknife` 已停止演进，存量项目建议规划迁移",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "levixel",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@sandrox%2Flevixel",
+      "description": "共享转场元素的图片/视频查看器，做朋友圈式大图浏览用",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "缩略图到大图的 shared-transition 过渡，图片/视频混排浏览",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "hxplayer",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@hxplayer%2Fhxplayer",
+      "description": "基于 AVPlayer 的视频播放器 SDK，UI 控件全套给齐",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "播放/暂停/进度条/全屏/倍速/选集/片头片尾跳过/投屏，完整 UI 拿来即用",
+      "gettingStarted": "`ohpm install @hxplayer/hxplayer`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "lottie",
+      "url": "https://gitcode.com/CPF-ApplicationTPC/lottieArkTS",
+      "description": "一线主力 Lottie 方案，AE 动画 JSON 直接播",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "Bodymovin JSON 全量解析 / 播放控制 / 颜色修改 / 不可见自动暂停省电",
+      "gettingStarted": "`ohpm install @ohos/lottie`",
+      "note": "多动画/复杂动画场景看 `@ohos/lottie-turbo`（并行加载、子线程渲染，性能 +30%）",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "SpinKit",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@pura%2Fspinkit",
+      "description": "加载动画库，26 种内置 spinner 样式",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "SpinType 枚举 26 种加载动画，颜色/尺寸可调；配套 SpinKitDialog 加载框",
+      "gettingStarted": "`ohpm i @pura/spinkit`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "zxing",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fzxing",
+      "description": "老牌 ZXing 鸿蒙移植，一维码/二维码解析与生成",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "QR Code/Data Matrix/Code128/EAN 等主流码制解析与生成",
+      "gettingStarted": "`ohpm install @ohos/zxing`，相机帧或相册图片喂给 `MultiFormatReader`",
+      "note": "要完整扫码 UI（取景框/闪光灯/相册选图）建议直接用下方 Scan Kit",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Scan Kit",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "系统级扫码能力，取景框 UI、暗光增强、多码识别都调优过",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "默认/自定义界面两种模式，码制识别率系统级优化",
+      "gettingStarted": "",
+      "note": "要体验要省心选它；要深度定制识别流程选 zxing",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "HUKS + Crypto Framework",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "密钥管理+加解密的一方底座，金融级场景的合规地基",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "密钥生成/存储/使用全生命周期（可落 TEE）/ AES/RSA/ECC/SM 系列算法",
+      "gettingStarted": "",
+      "note": "涉及支付、身份认证的密钥务必走 HUKS，别自己落盘存密钥",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "@ohos/crypto-js",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fcrypto-js",
+      "description": "crypto-js 的鸿蒙适配，MD5/AES/SHA 随手用",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": false,
+      "highlights": "常见摘要/对称加密算法的纯 JS 实现",
+      "gettingStarted": "",
+      "note": "适合签名、校验、非敏感加密；敏感场景（密钥、支付）请用 HUKS",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "微信支付 OpenSDK",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@tencent%2Fwechat_open_sdk",
+      "description": "微信官方鸿蒙 OpenSDK，支付/分享/登录拉起微信",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "微信支付下单拉起 / 授权登录 / 分享",
+      "gettingStarted": "`ohpm install @tencent/wechat_open_sdk`，需先在微信开放平台注册鸿蒙应用拿 AppID",
+      "note": "没有测试号，参数错误只在拉起时才暴露，联调时留足时间",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "支付宝支付 SDK",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@cashier_alipay%2Fcashiersdk",
+      "description": "支付宝官方鸿蒙收银台 SDK，支付/登录授权两件套",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "订单支付 / 支付宝授权登录",
+      "gettingStarted": "`ohpm i @cashier_alipay/cashiersdk`，订单信息由服务端生成后调 `Pay().pay()`",
+      "note": "release 模式唤起异常时先升级 DevEco Studio 再排查",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmony-utils",
+      "url": "https://gitcode.com/tongzhanglao/harmony-utils",
+      "description": "百宝箱式工具库，字符串/日期/加密/设备信息一把梭",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "60+ 工具类（判空、格式化、设备信息、权限辅助、Toast 封装等）",
+      "gettingStarted": "`ohpm i @pura/harmony-utils`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmony-web",
+      "url": "https://gitcode.com/tongzhanglao/harmony-utils",
+      "description": "WebView 增强封装，混合开发常见坑都填了",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "ArkWeb 封装 / JSBridge 对象注册 / 预连接与加载优化",
+      "gettingStarted": "`ohpm i @pura/harmony-web`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "@nutpi/pinyin",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@nutpi%2Fpinyin",
+      "description": "汉字转拼音工具库，通讯录排序、搜索联想刚需",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "汉字转拼音（多音字/首字母），坚果派出品",
+      "gettingStarted": "`ohpm install @nutpi/pinyin`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco Studio",
+      "url": "https://developer.huawei.com/consumer/cn/download/",
+      "description": "官方 IDE，鸿蒙开发的第一步都在这迈",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": true,
+      "highlights": "工程脚手架 / 方舟编译器工具链 / 模拟器与真机调试 / 性能分析器全家桶",
+      "gettingStarted": "官网下载即用，内置 ohpm/hvigor/node，无需单独配置",
+      "note": "版本与 API Level 强绑定，跟项目 compatibleSdkVersion 对齐再开工",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "ohpm",
+      "url": "https://ohpm.openharmony.cn/",
+      "description": "官方包管理器，装三方库就像 npm 一样顺手",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "三方库安装/卸载/版本锁定；中心仓检索与发布",
+      "gettingStarted": "`ohpm install <包名>`；镜像加速 `ohpm config set registry <镜像>`",
+      "note": "全局命令需把 ohpm/bin 加进 PATH（DevEco 终端里开箱即用）",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "hvigor",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "官方构建体系，工程编译、签名、打包的底座",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "hvigorfile 任务编排 / HAR·HSP·HAP 构建 / 与 ohpm 依赖联动",
+      "gettingStarted": "",
+      "note": "CI 无头构建用它（`hvigorw assembleHap`），签名配置要走环境变量注入",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco CodeGenie",
+      "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie",
+      "description": "IDE 内置 AI 助手：鸿蒙问答（RAG）、ArkTS 代码生成、万能卡片生成，原厂外挂",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": true,
+      "highlights": "鸿蒙知识智能问答（官方语料 RAG，答得准）/ ArkTS·C++ 代码生成补全 / 万能卡片工程生成 / 编译报错分析",
+      "gettingStarted": "DevEco Studio 5.0.3.403+，插件市场或自带，华为账号登录即用",
+      "note": "生成代码要过一眼编译和规范，别盲目全收",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco Code / DevEco CLI",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "HDC 2026 发布的 Agent 化开发工具链，AI 参与编码到修复的完整闭环",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "CLI 化的工程创建/构建/运行/日志，天然适配 AI Agent 调用；Code 侧承接需求到代码的自主流转",
+      "gettingStarted": "",
+      "note": "想玩\"AI 全流程开发鸿蒙\"的团队重点关注，配合 [04 章](../04-ai-enhancement/README.md) 食用",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "hdc",
+      "url": "https://gitcode.com/openharmony/docs",
+      "description": "鸿蒙版 adb，设备连接、日志、文件传输的日常神器",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": false,
+      "highlights": "设备发现与连接 / shell / 文件收发 / 日志抓取 / 应用安装卸载",
+      "gettingStarted": "SDK toolchains 目录自带；日常 `hdc list targets`、`hdc hilog` 最高频",
+      "note": "真机需开开发者模式 + USB 调试；也是各类鸿蒙 MCP 的底层依赖",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Hypium",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "官方单元/UI 测试框架，测试用例标准化的起点",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "ArkTS 单测 / UI 自动化（控件查找、点击断言）/ 测试报告",
+      "gettingStarted": "",
+      "note": "质量要求高的项目（金融/政务）建议从立项就挂上",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco Testing",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "官方测试服务，云真机、稳定性、功耗测试一站包圆",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "云真机远程调试 / 兼容性遍历 / 稳定性 monkey / 功耗与启动分析",
+      "gettingStarted": "",
+      "note": "没有全机型真机矩阵的团队，云测是性价比最高的兜底",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco Profiler",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "官方性能分析器，帧率、内存、启动耗时定位的放大镜",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "CPU/内存/帧率时序图 / 启动 trace / 网络请求瀑布",
+      "gettingStarted": "",
+      "note": "卡顿问题先抓 trace 再猜原因，别反过来",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Bugly 鸿蒙版",
+      "url": "https://bugly.tds.qq.com/docs/sdk/harmony/",
+      "description": "腾讯出品的鸿蒙质量监控 SDK，崩溃/卡死监控当前免费开放",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "Js Crash / Cpp Crash / AppFreeze 三类异常捕获上报（基于 HiAppEvent）/ 堆栈聚类 / 符号表翻译",
+      "gettingStarted": "Bugly 平台注册 Harmony 产品 → HAR 包集成 → 几行初始化代码",
+      "note": "平台选择填 `Harmony`，Bundle ID 对应 app.json5 的 bundleName",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "AppGallery Connect",
+      "url": "https://developer.huawei.com/consumer/cn/",
+      "description": "上架、灰度、运营数据的官方总台",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "应用上架与审核 / 分阶段发布 / 崩溃与留存数据 / 推送与活动运营",
+      "gettingStarted": "",
+      "note": "AGC 的项目配置（包名、签名指纹）与三方 SDK 注册信息强关联，改签名前想清楚",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Flutter for OpenHarmony（flutter_flutter）",
+      "url": "https://gitcode.com/openharmony-sig/flutter_flutter",
+      "description": "OpenHarmony SIG 共建的 Flutter 鸿蒙分支，`flutter build hap` 直接出包",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": true,
+      "highlights": "Flutter Tools 全指令支持（run/build/debug）/ engine 云端产物 / 多 Flutter 版本线（3.7/3.22/3.27/3.35）维护",
+      "gettingStarted": "clone 仓库选分支配环境变量（PUB 镜像 + DEVECO_SDK_HOME），`flutter doctor -v` 验证",
+      "note": "Windows 下工程与插件需同盘符；纯 Dart 插件无需适配，涉及系统 API 的插件要查适配清单",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "CPF-Flutter 社区",
+      "url": "https://gitcode.com/CPF-Flutter",
+      "description": "Flutter 三方库鸿蒙化大本营，250+ 插件已完成适配",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "插件鸿蒙化仓库群 / 框架版本↔插件版本映射总表 / 问题统一收集跟进",
+      "gettingStarted": "pubspec 里 `dependency_overrides` 指向适配仓 + 对应 TAG",
+      "note": "迁移前先查它的适配总览，别自己重写已有适配的插件",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "RNOH（React Native for OpenHarmony）",
+      "url": "https://atomgit.com/openharmony-sig",
+      "description": "华为主导的 RN 鸿蒙适配层，Fabric 新架构直出原生渲染",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": true,
+      "highlights": "`@react-native-oh/react-native-harmony` 适配层 / Hermes 引擎 / TurboModule / 同组织 `rntpc_*` 仓含 200+ 鸿蒙化三方库（各带能力支持矩阵）",
+      "gettingStarted": "RN 0.72.5 稳态线，`npm install @react-native-oh/react-native-harmony` + metro 配置 + DevEco 壳工程",
+      "note": "metro bundle 与鸿蒙工程签名是两条流水线，CI 里要串好",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Taro on HarmonyOS",
+      "url": "https://github.com/NervJS/taro",
+      "description": "京东开源的 C-API 版本，React DSL 直出高性能鸿蒙页面",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": true,
+      "highlights": "React 18+ / C++ 侧节点直建（绕开 JS Bridge 损耗）/ 长列表懒加载与节点复用 / 鸿蒙组件混编",
+      "gettingStarted": "Taro 工程安装 Harmony 插件，按文档编译鸿蒙目标",
+      "note": "该方案经过京东 App 生产验证，性能是跨端方案里的第一梯队",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "uni-app x 鸿蒙版",
+      "url": "https://doc.dcloud.net.cn/uni-app-x/app-harmony/",
+      "description": "UTS 编译为 ArkTS 原生代码，一套代码五端运行",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "UTS→ArkTS 编译 / Vue3 语法 / 无 WebView 无 JS 引擎的原生性能 / 可直接 import `@ohos.*` 系统 API",
+      "gettingStarted": "HBuilderX 4.61+ 创建项目编译鸿蒙目标，配好 DevEco Studio 路径",
+      "note": "插件市场里带\"鸿蒙\"标签的插件才可放心用；深度能力仍需写 UTS 插件桥接",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Kotlin-OHOS",
+      "url": "https://github.com/zxystd",
+      "description": "社区探索：为 OpenHarmony 适配 Kotlin/Native target",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "stdlib / 协程 / 序列化的鸿蒙 target 移植",
+      "gettingStarted": "",
+      "note": "实验性质，对宿主架构与 SDK 版本绑定较强，上生产前充分评估",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "KuiklyUI",
+      "url": "https://github.com/Tencent-TDS/KuiklyUI",
+      "description": "腾讯开源的 Kotlin 跨端 UI 框架，配合 Kotlin↔ArkTS 桥接探索鸿蒙化",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": false,
+      "highlights": "Kotlin 写声明式 UI 跨端渲染，腾讯系应用实战背景",
+      "gettingStarted": "",
+      "note": "鸿蒙支持依赖定制 Kotlin 版本与桥接层，跟进官方进展",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "国内 KMP 实践案例集",
+      "url": "https://github.com/xiaobailong24/kmp-case-studies-cn",
+      "description": "B 站等大厂 KMP 鸿蒙落地经验汇总",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "Kotlin/Native + NAPI（NMB 桥）路线实战、构建优化、模块化导出方案",
+      "gettingStarted": "",
+      "note": "评估\"KMP 只共享逻辑层\"路线的团队，先读它再动手",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco CodeGenie",
+      "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie",
+      "description": "IDE 内置 AI 助手：鸿蒙问答（RAG）、代码生成、万能卡片生成，原厂外挂",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": true,
+      "highlights": "鸿蒙知识智能问答（官方语料 RAG）/ ArkTS·C++ 代码生成与补全 / 万能卡片工程生成 / 编译报错智能分析",
+      "gettingStarted": "DevEco Studio 5.0.3.403+ 自带或插件市场安装，华为账号登录即用",
+      "note": "官方口径\"智能问答 85% 场景能给准确方案\"，剩下 15% 记得核对文档",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "DevEco Code / DevEco CLI",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "HDC 2026 发布的 Agent 化工具链，AI 深度参与编码→构建→调试→修复闭环",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "CLI 化工程操作（天然适配 Agent 调用）/ AI 自主完成构建验证与故障修复",
+      "gettingStarted": "",
+      "note": "HarmonyOS 7（API 26）时代的开发主力形态，建议团队尽早建立使用习惯",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "HarmonyOS 开发者文档 MCP",
+      "url": "https://developer.harmonyos.cool/blog/harmonyos-docs-mcp/",
+      "description": "万篇官方指南 + 3786 篇 API 参考封装成 MCP 检索服务，一行 URL 让 AI 查官方文档",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": true,
+      "highlights": "官方指南与 API 参考的全文检索 / streamable-http 协议 / 持续同步官方更新",
+      "gettingStarted": "MCP 客户端配置加 `\"url\": \"https://mcp.developer.harmonyos.cool/mcp\"`，Claude Code/Cursor/Continue 通用",
+      "note": "这是治理 AI 鸿蒙幻觉的最有效手段——先检索官方文档，再生成代码",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmonyos-best-practices-mcp",
+      "url": "https://github.com/2351548518/harmonyos-best-practices-mcp",
+      "description": "鸿蒙开发最佳实践检索 MCP，让 AI \"先检索官方推荐做法再写代码\"",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "官方最佳实践语料检索 / 配套 Skill（自动走\"先检索后编码\"流程）",
+      "gettingStarted": "`npx -y harmonyos-best-practices-mcp@latest` 即可挂载，Skill 复制到 `~/.claude/skills/`",
+      "note": "与上面的文档 MCP 互补——一个查 API，一个查\"该怎么写\"",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmonyos-ui-inspector-mcp",
+      "url": "https://github.com/withwz/harmonyos-ui-inspector-mcp",
+      "description": "让大模型感知并操作真实鸿蒙设备：看 UI 树、截图、点击滑动",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "hidumper 取窗口列表与 UI 组件树 / 截图 / hdc 点击滑动返回 / 应用重启",
+      "gettingStarted": "`npm install -g harmonyos-rn-ui-mcp-server`，MCP 配置里指定 HDC_PATH",
+      "note": "UI 自动化巡检、AI 驱动的界面验收测试",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmony-mcp",
+      "url": "https://www.npmjs.com/package/@yujiamei/harmony-mcp",
+      "description": "把 HDC 设备自动化接入 AI 工作流，装包、调试、环境检查一句话指挥",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "环境检查 / 编译诊断 / HDC 设备自动化（多设备支持）/ 卸载等危险操作带 destructive 标记",
+      "gettingStarted": "`npx -y @yujiamei/harmony-mcp`，或 `harmony-mcp.json` 指定 hdc 路径",
+      "note": "真机需开开发者模式；卸载类操作有安全提示，别给 AI 乱授权",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmonyos6 开发规范 Skill（Codex）",
+      "url": "https://github.com/luweisong-R/harmonyos6-0exp-guide-codex",
+      "description": "给 Codex 装上的鸿蒙 6 开发工作流 Skill",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "官方工具优先策略 / HDS 与 ArkUI 规范约束 / 排障路径（构建失败、签名失败、设备不可用）",
+      "gettingStarted": "",
+      "note": "用 Codex 做鸿蒙开发的团队，先装它再开工",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "本仓 AI 开放索引",
+      "url": "",
+      "description": "全仓条目的结构化索引 + Agent Skill 示例，接入即可做鸿蒙技术选型问答",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": true,
+      "highlights": "catalog.json（条目+留白全量结构化）/ harmony-awesome-advisor Skill 示例 / MCP 化设计草案",
+      "gettingStarted": "Agent 直接 fetch `ai-open/catalog.json` 消费；Skill 拷进 Agent skills 目录",
+      "note": "catalog 由脚本从章节 MD 派生，真源永远是各章节",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "tpc_c_cplusplus（lycium 构建体系）",
+      "url": "https://gitcode.com/openharmony-sig/tpc_c_cplusplus",
+      "description": "OpenHarmony C/C++ 三方库移植大本营，硬核库的鸿蒙编译都走这套体系",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": true,
+      "highlights": "lycium 交叉编译框架 / 大量已移植库的参考实现（ffmpeg、openssl 等同源路线）",
+      "gettingStarted": "clone 后 `./build <库名>`，产物在 `lycium/usr`",
+      "note": "鸿蒙用 Musl  libc 而非 glibc，系统调用差异是移植翻车高发区",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "C 库鸿蒙化适配规范",
+      "url": "https://atomgit.com/openharmony-tpc/tpc_resource",
+      "description": "官方标准化模板：6 个文件完成一款 C/C++ 库的鸿蒙适配",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": false,
+      "highlights": "编译脚本 / 测试校验 / 开源声明的固定模板，交叉编译 + GN 双路线",
+      "gettingStarted": "",
+      "note": "要把自家私有 C/C++ 库搬进鸿蒙的团队，先抄这个模板",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "@sj/ffmpeg",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@sj%2Fffmpeg",
+      "description": "编译好的 ffmpeg 鸿蒙包，不想自己交叉编译就直接用",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "ffmpeg 常用编解码/转封装能力的鸿蒙预编译产物",
+      "gettingStarted": "`ohpm install @sj/ffmpeg`",
+      "note": "要裁剪体积或加自定义编解码器，还是回 lycium 自己编",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "纯 JS 库直接复用",
+      "url": "https://ohpm.openharmony.cn/",
+      "description": "好消息：不碰 DOM 和 Node API 的纯 JS 库，鸿蒙大概率直接能用",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": true,
+      "highlights": "ohpm 兼容 npm 包机制，`ohpm install dayjs` / `ohpm install lodash` 直接装；`@ohos/crypto-js` 等热门库有官方适配版",
+      "gettingStarted": "",
+      "note": "别用 npm 装——npm 拉来的包缺 ohpm 元数据，工程会报 OhmUrl 解析错误",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "@ohos/crypto-js",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fcrypto-js",
+      "description": "纯 JS 加密库鸿蒙适配的样板，MD5/AES/SHA 开箱即用",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "三方·开源"
+      ],
+      "featured": false,
+      "highlights": "常见摘要与对称加密算法",
+      "gettingStarted": "",
+      "note": "敏感场景的密钥管理请走 HUKS（见 [01 章](../01-core-libraries/README.md)）",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "墨刀 D2C",
+      "url": "https://modao.cc/ad/blog/d2c-design-to-arkui.html",
+      "description": "设计稿一键转 ArkUI 页面骨架，可直接进 DevEco 工程",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "布局层级→ArkUI 组件结构映射（Column/Row/Stack）/ 支持导入 Figma、Sketch、Adobe XD 文件 / 输出完整项目结构代码包",
+      "gettingStarted": "设计稿导入 → 研发模式 → 选 ArkUI → 生成下载",
+      "note": "生成的是\"页面骨架\"，数据绑定和复杂交互还得自己写——它的价值是省掉纯体力活",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Pixso D2C",
+      "url": "https://pixso.cn/designskills/harmonyos-design-to-code/",
+      "description": "鸿蒙官方合作设计平台，内置 HDS 组件库，D2C 直出 ArkUI/ArkTS",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "内置 HarmonyOS Design System 组件库 / D2C 选 ArkUI 格式直出 / 支持私有化部署（金融政企合规刚需）",
+      "gettingStarted": "新建鸿蒙设备画板 → 拖 HDS 组件搭页面 → 研发模式导出",
+      "note": "Figma 官方 Dev Mode 只支持 CSS/iOS/Android，**没有原生 ArkUI 导出**；务实路线就是把 .fig 导入墨刀/Pixso 再转",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "FinClip",
+      "url": "https://www.finclip.com/",
+      "description": "小程序容器 SDK：存量小程序不改代码跑进鸿蒙，金融/央国企大量在用",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "兼容微信/支付宝/抖音小程序语法 / 沙箱隔离（安全合规过等保）/ 独立发布更新（合规热更）/ 体积约 3MB",
+      "gettingStarted": "`.ohpmrc` 加 `@finclip` 仓库源 → `ohpm install @finclip/sdk` → `startApplet` 拉起",
+      "note": "典型架构是\"原生壳（账号/支付/推送）+ 小程序业务层\"，别把一切都塞进小程序",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "CPF-Flutter 适配清单",
+      "url": "https://gitcode.com/CPF-Flutter",
+      "description": "Flutter 插件 → 鸿蒙适配版的版本映射总表，迁移评估第一步查它",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "250+ 已适配插件的版本对应关系 / 适配中的问题追踪",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "RNOH 三方库鸿蒙化仓库群",
+      "url": "https://atomgit.com/openharmony-sig",
+      "description": "RN 常用三方库的鸿蒙实现（`rntpc_*` 系列），各带能力支持矩阵",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "tags": [
+        "官方·开源"
+      ],
+      "featured": false,
+      "highlights": "lottie-react-native 等 200+ 库的鸿蒙版，README 里标明能力支持范围与 Autolink 情况",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "HUKS + Crypto Framework",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "密钥生成/存储/使用全生命周期可落 TEE，金融合规的地基",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "密钥不出安全区 / AES·RSA·ECC·SM 系列算法 / 密钥访问控制（指纹/锁屏绑定）",
+      "gettingStarted": "",
+      "note": "交易签名、敏感加密场景必须走这里，别在应用层裸存密钥",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "微信支付 OpenSDK",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@tencent%2Fwechat_open_sdk",
+      "description": "拉起微信支付/登录/分享，鸿蒙版已上架 ohpm",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "`ohpm install @tencent/wechat_open_sdk`；微信开放平台注册鸿蒙应用（填 bundleName）",
+      "note": "无测试号，联调参数必须与商户后台严格一致",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "支付宝支付 SDK",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@cashier_alipay%2Fcashiersdk",
+      "description": "支付宝官方鸿蒙收银台，支付/授权登录两件套",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "`ohpm i @cashier_alipay/cashiersdk`，`Pay().pay(payInfo)` 起调",
+      "note": "resultStatus 9000 才算成功，其余码都要在 UI 层兜底",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Bugly 鸿蒙版",
+      "url": "https://bugly.tds.qq.com/docs/sdk/harmony/",
+      "description": "金融 App 稳定性红线：崩溃/卡死监控上报，当前免费",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "Js Crash / Cpp Crash / AppFreeze 全覆盖，堆栈聚类与符号表翻译",
+      "gettingStarted": "",
+      "note": "上架前必接——金融类审核对稳定性指标盯得紧",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "FinClip",
+      "url": "https://www.finclip.com/",
+      "description": "银行/证券 App 主流玩法：原生壳 + 小程序业务层，热更合规无忧",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "沙箱隔离 / 业务小程序独立发布 / 兼容微信小程序语法",
+      "gettingStarted": "",
+      "note": "活动页、理财产品页这类高频变化业务的最佳承载",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "声网 RTC 鸿蒙版",
+      "url": "https://doc.shengwang.cn/doc/rtc/harmonyos/get-started/quick-start",
+      "description": "鸿蒙文档与发版最齐的 RTC，已适配 HarmonyOS NEXT Release",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "`@shengwang/rtc-full`（视频）与 `rtc-voice`（音频）分包 / XComponent 渲染对接 / C/C++ 头文件直用",
+      "gettingStarted": "ohpm 加包 → RtcEngine.create → joinChannelWithOptions",
+      "note": "HAR 是字节码格式，工程需开 `useNormalizedOHMUrl`",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "腾讯 TRTC 鸿蒙版",
+      "url": "https://cloud.tencent.com/document/product/647/32689",
+      "description": "腾讯会议同款底座的鸿蒙 SDK，当前面向企业级客户开放试用",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "音视频通话/会议/直播全场景，低代码方案可一天集成",
+      "gettingStarted": "",
+      "note": "鸿蒙版当前需商务申请试用，排期紧的项目先确认 availability",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "即构 Express SDK",
+      "url": "https://www.zego.im/",
+      "description": "4 行代码接入的实时音视频，语聊房/直播连麦场景成熟",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "音视频通话 / 超低延迟直播 / 云端实时语音识别，映客、酷狗 KTV 同款",
+      "gettingStarted": "",
+      "note": "与声网、TRTC 对比选型时重点看弱网指标与你的业务重合客户",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "高德地图鸿蒙 SDK",
+      "url": "https://lbs.amap.com/",
+      "description": "定位/地图/导航全线鸿蒙化，出行类 App 的默认答案",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "定位 SDK（高精度/低功耗模式）/ 地图渲染 / 导航 SDK（HarmonyOS NEXT 官方首发）",
+      "gettingStarted": "高德开放平台注册鸿蒙应用 → 配 Key（勾选纠偏服务）→ ohpm 集成",
+      "note": "逆地理编码早期未完全适配，可先用 Web 服务兜底；模拟器 GPS 是假的，精度测试上真机",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "极光认证鸿蒙版",
+      "url": "https://www.jiguang.cn/identify",
+      "description": "整合三大运营商的一键登录/号码认证 SDK，已上架鸿蒙生态市场",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "本机号码一键登录 / 号码认证，极光与华为、运营商联合适配",
+      "gettingStarted": "",
+      "note": "登录转化率敏感的应用，一键登录比验证码登录转化高出一截",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Account Kit",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "华为账号一键登录，鸿蒙生态内的最短登录路径",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "华为账号授权登录 / 静默获取匿名手机号（需申请）",
+      "gettingStarted": "",
+      "note": "生态内体验最好，但出海/全平台场景要搭配其他登录方式",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Push Kit",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "官方推送通道，系统级触达的必选项",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "通知消息 / 数据消息 / 角标管理，系统通道送达率最高",
+      "gettingStarted": "",
+      "note": "通知权限默认关闭，引导开启是运营必修课",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "极光推送鸿蒙版",
+      "url": "https://www.jiguang.cn/",
+      "description": "聚合推送老牌玩家，多平台一套后台",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "基于华为厂商通道适配 / 目标筛选 / 后效分析，跨设备覆盖",
+      "gettingStarted": "官网注册 → 绑定 AGC 项目 → SDK 集成（其博客有鸿蒙平台框架详解）",
+      "note": "iOS/Android/鸿蒙三端统一推送运营的团队",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "个推鸿蒙版",
+      "url": "https://docs.getui.com/",
+      "description": "个推 HarmonyOS NEXT 适配 SDK，存量个推用户的平滑迁移选择",
+      "chapter": "06-scenario-based",
+      "chapterTitle": "场景化解决方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": false,
+      "highlights": "推送通道封装 + 服务端 RestAPI 统一管理",
+      "gettingStarted": "",
+      "note": "需在个推后台配置华为 AGC 的服务密钥文件，SDK 初始化需联网校验（内网测试注意）",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "一多开发官方指南",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "断点、栅格、响应式布局的系统打法，先读官方再打补丁",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "断点体系 / 栅格布局 / 资源分层（手机/折叠屏/平板/PC 一套工程）",
+      "gettingStarted": "",
+      "note": "一多的坑八成在\"设计稿没按断点出\"，拉上设计一起读指南",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "跨设备流转官方指南",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "跨端迁移与协同的系统能力入口（continuation / 分布式）",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "应用跨端迁移 / 服务协同 / 数据接续",
+      "gettingStarted": "",
+      "note": "流转不是\"自动的魔法\"，状态序列化与恢复点设计要提前想清楚",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "App Linking / DeepLink / Want",
+      "url": "https://developer.huawei.com/consumer/cn/doc/",
+      "description": "应用间跳转与数据传递的系统机制，拉起、分享、回流都走这",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "tags": [
+        "官方"
+      ],
+      "featured": false,
+      "highlights": "App Linking（https 链接直达）/ DeepLink / Want 显隐式拉起",
+      "gettingStarted": "",
+      "note": "三者适用场景不同（站外导流/站内跳转/应用协作），别混用",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "FinClip",
+      "url": "https://www.finclip.com/",
+      "description": "用小程序容器承接高频变化的业务页面，最主流的合规动态化方案",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "tags": [
+        "三方·商业"
+      ],
+      "featured": true,
+      "highlights": "业务以小程序形式独立发布更新，不进应用审核流程",
+      "gettingStarted": "",
+      "note": "运营活动、快速试错业务；核心链路还是原生写",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "AGenUI（A2UI 引擎）",
+      "url": "https://ohpm.openharmony.cn/#/cn/detail/@agenui%2Fagenui",
+      "description": "服务端下发 UI 描述 → 端侧动态渲染的新锐尝试",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "A2UI Dynamic UI Rendering，动态表单/卡片/页面渲染",
+      "gettingStarted": "",
+      "note": "新锐项目，生产采用前先做足稳定性验证——它代表了轻量动态化的方向",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmony-web",
+      "url": "https://gitcode.com/tongzhanglao/harmony-utils",
+      "description": "WebView 增强封装：JSBridge、预连接、常见坑都填了",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "tags": [
+        "社区·开源"
+      ],
+      "featured": false,
+      "highlights": "ArkWeb 生命周期封装 / JS 接口注册 / 加载性能优化",
+      "gettingStarted": "`ohpm i @pura/harmony-web`",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    }
+  ],
+  "wanted": [
+    {
+      "name": "ArkTS 状态管理增强框架",
+      "chapter": "01-core-libraries",
+      "summary": "**此处有缺口**：官方 V1/V2 状态管理管\"组件内/页面间\"够用，但跨模块共享、中间件、DevTools 这类工程化增强（对标 Redux/Pinia 生态）还没有共识方案，中大型团队只能各自封装。"
+    },
+    {
+      "name": "富文本 / Markdown 渲染组件",
+      "chapter": "01-core-libraries",
+      "summary": "**此处有缺口**：ArkUI 下还没有覆盖表格、代码块、图片、主题的完整富文本/Markdown 渲染方案——资讯、社区、AI 对话类应用全都绕不开，几乎每个项目都在重复造轮子。"
+    },
+    {
+      "name": "图片编辑/裁剪组件",
+      "chapter": "01-core-libraries",
+      "summary": "**此处有缺口**：可用的裁剪、涂鸦、马赛克、滤镜组件缺位（IBest-UI 有 ImageCropper 雏形，独立完整方案没有），头像上传、内容编辑场景都得自己糊。"
+    },
+    {
+      "name": "结构化日志与诊断框架",
+      "chapter": "01-core-libraries",
+      "summary": "**此处有缺口**：HiLog 之外，缺一个工程化的日志门面（分级落盘、采样、与 Bugly/崩溃平台联动的上下文注入），目前各团队都是手写封装。"
+    },
+    {
+      "name": "CI/CD 流水线最佳实践套件",
+      "chapter": "02-toolchain",
+      "summary": "**此处有缺口**：鸿蒙工程的 Jenkins/GitLab CI/GitHub Actions 开箱模板（签名管理、hvigor 无头构建、自动上传 AGC）没有公开标准答案，每个团队都在手写流水线脚本，签名与构建环境是重复踩坑重灾区。"
+    },
+    {
+      "name": "抓包/网络调试鸿蒙适配指引",
+      "chapter": "02-toolchain",
+      "summary": "**此处有缺口**：Charles/Proxyman 在 HarmonyOS NEXT 上的证书安装、代理配置、常见翻车（证书不信任、元服务限制）缺一份系统梳理。"
+    },
+    {
+      "name": "鸿蒙 PC 跨端适配方案梳理",
+      "chapter": "03-cross-platform",
+      "summary": "**此处有缺口**：鸿蒙 PC（MateBook Pro 形态）起量后，各框架的 PC 端适配情况、窗口管理、键鼠交互、2in1 形态方案缺一份系统梳理。"
+    },
+    {
+      "name": "Flutter/RN 插件鸿蒙化评估工具",
+      "chapter": "03-cross-platform",
+      "summary": "**此处有缺口**：扫描存量工程 pubspec/package.json，自动输出\"哪些插件已鸿蒙化、哪些要自己写\"的评估报告——迁移立项第一步，目前全靠人肉对表。"
+    },
+    {
+      "name": "鸿蒙报错智能诊断 MCP",
+      "chapter": "04-ai-enhancement",
+      "summary": "**此处有缺口**：hvigor 构建报错、运行时错误码、签名翻车的案例语料散落在论坛帖子里，缺一个检索型 MCP 让 AI 直接给出修复路径——这是 AI 辅助最高频的场景。"
+    },
+    {
+      "name": "AI 生成 ArkUI 的质量评测基准",
+      "chapter": "04-ai-enhancement",
+      "summary": "**此处有缺口**：各家 AI 工具生成 ArkUI 代码的可编译率、规范符合度，缺公开评测集与基准，选型只能靠体感。"
+    },
+    {
+      "name": "JS 库鸿蒙兼容性对照表",
+      "chapter": "05-asset-reuse",
+      "summary": "**此处有缺口**：npm 高频库在鸿蒙 runtime 下的兼容性标注（直接可用 / 需垫片 / 不可用 + 替代方案）还没有公开数据集，\"这个库能不能用\"目前只能试出来。"
+    },
+    {
+      "name": "Android/iOS 存量代码资产评估工具",
+      "chapter": "05-asset-reuse",
+      "summary": "**此处有缺口**：扫描存量工程输出\"可直接复用 / 需适配 / 必须重写\"三色报告的工具缺位——立项决策的第一块基石，目前靠架构师人肉盘点。"
+    },
+    {
+      "name": "i18n 资源批量转换工具",
+      "chapter": "05-asset-reuse",
+      "summary": "**此处有缺口**：Android strings.xml / iOS Localizable → 鸿蒙资源体系的批量转换工具缺失，多语言项目迁移时逐条搬运。"
+    },
+    {
+      "name": "设备指纹/风控 SDK 鸿蒙版盘点",
+      "chapter": "06-scenario-based",
+      "summary": "**此处有缺口**：同盾、顶象这类风控 SDK 的鸿蒙版覆盖情况与能力差异没有可信盘点，金融风控链路选型缺一手信息。"
+    },
+    {
+      "name": "IM SDK 鸿蒙版能力矩阵",
+      "chapter": "06-scenario-based",
+      "summary": "**此处有缺口**：环信/融云/网易云信/腾讯 IM 的鸿蒙适配信息碎片化、质量参差，缺一份实测过的能力矩阵（单聊/群聊/离线/漫游/音视频通话联动）。"
+    },
+    {
+      "name": "一多场景三方组件方案",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：折叠屏悬停、PC 键鼠适配、平板双栏骨架等一多场景缺统一的三方组件方案，各项目自行封装。"
+    },
+    {
+      "name": "流转场景工程化模板",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：状态同步、断点续传、失败回退的最佳实践封装缺位，官方示例到生产之间还有不小的工程距离。"
+    },
+    {
+      "name": "跨应用通信调试 checklist",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：配置清单 + 常见失败码速查缺系统梳理，\"链接点了没反应\"的排查全靠口口相传。"
+    },
+    {
+      "name": "轻量页面动态化成熟方案",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：AGenUI 这类引擎刚冒头，还缺经过大规模生产验证的开源方案（含灰度、回滚、性能预算管理）。"
+    },
+    {
+      "name": "H5 容器完整方案",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：离线包管理、降级策略、性能监控一体化的 H5 容器开源方案缺位，目前只有组件级封装。"
+    },
+    {
+      "name": "后台任务/保活实况文档",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：长时任务、代理提醒、后台播放在不同系统版本的行为差异与合规姿势，缺一份持续维护的\"当前真相\"文档。这个痛点没有银弹，但值得有人把实况钉住。"
+    },
+    {
+      "name": "包体积分析工具与瘦身清单",
+      "chapter": "07-pain-points",
+      "summary": "**此处有缺口**：HAR/so/资源占用拆解的工具与瘦身 checklist 缺失，包体超标只能靠删了再试。"
+    }
+  ]
+}
