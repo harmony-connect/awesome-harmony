@@ -17,7 +17,7 @@
 ### 二查：入库时（机器 + 人工）
 
 - **CI 自动检查**（`.github/workflows/quality.yml`）：
-  - `scripts/lint_entries.py`：校验条目格式（单行、有链接、有标签、无重复、简介长度）；
+  - `scripts/lint_entries.py`：校验条目格式（标题内嵌链接、官方徽章合法性、无重复、定位加粗且简介长度合规）；
   - 链接有效性检查（lychee）；
 - **人工复核**：至少一名维护者实际访问链接、核对描述与实际能力一致后，打上 `<!-- verified: YYYY-MM-DD -->` 时间戳方可合入。
 

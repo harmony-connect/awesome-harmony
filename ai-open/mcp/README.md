@@ -1,7 +1,7 @@
-# harmony-awesome MCP 化设计草案
+# awesome-harmony MCP 化设计草案
 
 > 状态：**设计草案，欢迎认领实现**（对应 wanted #22 延伸课题）。
-> 目标：把本仓变成 Agent 的原生能力——`harmony-awesome` MCP Server。
+> 目标：把本仓变成 Agent 的原生能力——`awesome-harmony` MCP Server。
 
 ## 为什么值得做
 

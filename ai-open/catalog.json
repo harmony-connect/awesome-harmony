@@ -1,6 +1,6 @@
 {
-  "schema": "harmony-awesome/catalog@2",
-  "generatedAt": "2026-09-14",
+  "schema": "awesome-harmony/catalog@2",
+  "generatedAt": "2026-10-08",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
   "entryCount": 87,
   "wantedCount": 22,
@@ -11,9 +11,7 @@
       "description": "鸿蒙三方库的官方货架，`ohpm install` 的源头，找库先来这逛",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "三方库检索 / 版本与下载量数据 / 发布管理",
       "gettingStarted": "CLI 已集成在 DevEco Studio 终端，`ohpm install <包名>` 即装",
@@ -26,9 +24,7 @@
       "description": "老牌三方组件聚集地，存量项目考古专用",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "早期 400+ 三方组件源码，适合研究实现思路",
       "gettingStarted": "",
@@ -41,9 +37,7 @@
       "description": "官方开源的声明式路由框架，把 Navigation 的繁琐配置一次屏蔽",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "注解声明路由 / 全局与单页拦截器 / 转场动画 / 服务型路由 / Dialog 型页面",
       "gettingStarted": "`ohpm install @hadss/hmrouter`，编译插件 `@hadss/hmrouter-plugin` 需同步配置",
@@ -56,9 +50,7 @@
       "description": "前端最熟悉的 axios 鸿蒙适配版，API 零学习成本",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "Promise 风格 / 请求响应拦截器 / 自动 JSON 转换 / 上传下载",
       "gettingStarted": "`ohpm install @ohos/axios`，记得声明 `ohos.permission.INTERNET`",
@@ -71,9 +63,7 @@
       "description": "系统级高性能网络框架，长连接、高并发、弱网场景比 HTTP API 能打",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "会话复用 / 优先级调度 / 网络感知，Network Kit 体系",
       "gettingStarted": "",
@@ -86,9 +76,7 @@
       "description": "腾讯微信同款的 mmap 高性能 KV 存储，官方支持 HarmonyOS NEXT",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "mmap 内存映射 / Protobuf 序列化 / 多进程并发读写 / 崩溃数据保护",
       "gettingStarted": "`ohpm install @tencent/mmkv`，EntryAbility 里 `MMKV.initialize(appCtx)` 后即可用",
@@ -101,9 +89,7 @@
       "description": "轻量 ORM，实体关联、事务、自动迁移都有，写 SQLite 不用拼 SQL",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "实体映射 / 关联查询 / 事务 / 自动建表迁移（灵感来自 GORM）",
       "gettingStarted": "`ohpm install @ibestservices/ibest-orm`",
@@ -116,9 +102,7 @@
       "description": "一方键值与关系型存储，轻配置用它，别上重型方案",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "Preferences 存配置键值对；RelationalStore 走标准 SQLite",
       "gettingStarted": "",
@@ -131,9 +115,7 @@
       "description": "60+ 组件的鸿蒙 UI 套件，V2 版适配新状态管理，MIT 可商用",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "60+ 组件覆盖表单/反馈/导航/数据展示 / 100+ 主题变量 / 深色模式 / 国际化 / 单测覆盖率 >90%",
       "gettingStarted": "`ohpm install @ibestservices/ibest-ui-v2`（V2 版），EntryAbility 里调 `IBestInit` 初始化",
@@ -146,9 +128,7 @@
       "description": "列表下拉刷新+上拉加载的标配答案，五大容器一行接入",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "List/Scroll/Tabs/Grid/WaterFlow 全覆盖 / 自定义动画 / LazyForEach 友好 / V1+V2 双版本组件",
       "gettingStarted": "`ohpm install @ohos/pulltorefresh`，`onRefresh`/`onLoadMore` 返回 Promise 控制动画收放",
@@ -161,9 +141,7 @@
       "description": "筛选栏组件，电商/列表页高频控件",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "单列/双列/单选/多选筛选面板，网格与列表两种形态",
       "gettingStarted": "`ohpm install filterbar`",
@@ -176,9 +154,7 @@
       "description": "零侵入弹窗库，一行代码唤起各类弹窗",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "Alert/Confirm/Select/BottomSheet/DatePicker/Loading/Toast 等十余种，全部支持自定义样式与全局默认配置",
       "gettingStarted": "`ohpm i @pura/harmony-dialog`，无需在页面里预埋组件",
@@ -191,9 +167,7 @@
       "description": "Flutter 知名弹窗库的鸿蒙版，多弹窗管理优雅",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "单次初始化全局可用 / 多弹窗堆栈 / 定位弹窗（自动锚定组件）/ 跨页面交互",
       "gettingStarted": "`ohpm install ohos_smart_dialog`",
@@ -206,9 +180,7 @@
       "description": "企查查开源的复杂弹窗方案，主打高复杂交互场景",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "非侵入式弹窗管理，面向多层级、复杂交互的企业级场景",
       "gettingStarted": "`ohpm install quickdialog`",
@@ -221,9 +193,7 @@
       "description": "MPAndroidChart 鸿蒙移植，七大类图表开箱即用",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "折线/柱状/饼图/K线/气泡/雷达/瀑布图 / 缩放平移手势 / 数据高亮 Marker",
       "gettingStarted": "`ohpm install @ohos/mpchart`，数据模型 + 图表 Model 两段式配置",
@@ -236,9 +206,7 @@
       "description": "IBest 生态的图表库，类型丰富、支持主题定制",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "折线/饼图/柱状等常用图表，主题变量与 IBest-UI 打通",
       "gettingStarted": "",
@@ -251,9 +219,7 @@
       "description": "对标 Glide 的图片加载库，新项目直接用 Pro 版",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "内存+磁盘二级缓存 / 责任链拦截器（自定义下载/解码/缓存）/ 生命周期感知 / 模糊亮度等变换",
       "gettingStarted": "`ohpm install @ohos/imageknifepro`",
@@ -266,9 +232,7 @@
       "description": "共享转场元素的图片/视频查看器，做朋友圈式大图浏览用",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "缩略图到大图的 shared-transition 过渡，图片/视频混排浏览",
       "gettingStarted": "",
@@ -281,9 +245,7 @@
       "description": "基于 AVPlayer 的视频播放器 SDK，UI 控件全套给齐",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "播放/暂停/进度条/全屏/倍速/选集/片头片尾跳过/投屏，完整 UI 拿来即用",
       "gettingStarted": "`ohpm install @hxplayer/hxplayer`",
@@ -296,9 +258,7 @@
       "description": "一线主力 Lottie 方案，AE 动画 JSON 直接播",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "Bodymovin JSON 全量解析 / 播放控制 / 颜色修改 / 不可见自动暂停省电",
       "gettingStarted": "`ohpm install @ohos/lottie`",
@@ -311,9 +271,7 @@
       "description": "加载动画库，26 种内置 spinner 样式",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "SpinType 枚举 26 种加载动画，颜色/尺寸可调；配套 SpinKitDialog 加载框",
       "gettingStarted": "`ohpm i @pura/spinkit`",
@@ -326,9 +284,7 @@
       "description": "老牌 ZXing 鸿蒙移植，一维码/二维码解析与生成",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "QR Code/Data Matrix/Code128/EAN 等主流码制解析与生成",
       "gettingStarted": "`ohpm install @ohos/zxing`，相机帧或相册图片喂给 `MultiFormatReader`",
@@ -341,9 +297,7 @@
       "description": "系统级扫码能力，取景框 UI、暗光增强、多码识别都调优过",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "默认/自定义界面两种模式，码制识别率系统级优化",
       "gettingStarted": "",
@@ -356,9 +310,7 @@
       "description": "密钥管理+加解密的一方底座，金融级场景的合规地基",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "密钥生成/存储/使用全生命周期（可落 TEE）/ AES/RSA/ECC/SM 系列算法",
       "gettingStarted": "",
@@ -371,9 +323,7 @@
       "description": "crypto-js 的鸿蒙适配，MD5/AES/SHA 随手用",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "常见摘要/对称加密算法的纯 JS 实现",
       "gettingStarted": "",
@@ -386,9 +336,7 @@
       "description": "微信官方鸿蒙 OpenSDK，支付/分享/登录拉起微信",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "微信支付下单拉起 / 授权登录 / 分享",
       "gettingStarted": "`ohpm install @tencent/wechat_open_sdk`，需先在微信开放平台注册鸿蒙应用拿 AppID",
@@ -401,9 +349,7 @@
       "description": "支付宝官方鸿蒙收银台 SDK，支付/登录授权两件套",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "订单支付 / 支付宝授权登录",
       "gettingStarted": "`ohpm i @cashier_alipay/cashiersdk`，订单信息由服务端生成后调 `Pay().pay()`",
@@ -416,9 +362,7 @@
       "description": "百宝箱式工具库，字符串/日期/加密/设备信息一把梭",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "60+ 工具类（判空、格式化、设备信息、权限辅助、Toast 封装等）",
       "gettingStarted": "`ohpm i @pura/harmony-utils`",
@@ -431,9 +375,7 @@
       "description": "WebView 增强封装，混合开发常见坑都填了",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "ArkWeb 封装 / JSBridge 对象注册 / 预连接与加载优化",
       "gettingStarted": "`ohpm i @pura/harmony-web`",
@@ -446,9 +388,7 @@
       "description": "汉字转拼音工具库，通讯录排序、搜索联想刚需",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "汉字转拼音（多音字/首字母），坚果派出品",
       "gettingStarted": "`ohpm install @nutpi/pinyin`",
@@ -461,9 +401,7 @@
       "description": "官方 IDE，鸿蒙开发的第一步都在这迈",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "工程脚手架 / 方舟编译器工具链 / 模拟器与真机调试 / 性能分析器全家桶",
       "gettingStarted": "官网下载即用，内置 ohpm/hvigor/node，无需单独配置",
@@ -476,9 +414,7 @@
       "description": "官方包管理器，装三方库就像 npm 一样顺手",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "三方库安装/卸载/版本锁定；中心仓检索与发布",
       "gettingStarted": "`ohpm install <包名>`；镜像加速 `ohpm config set registry <镜像>`",
@@ -491,9 +427,7 @@
       "description": "官方构建体系，工程编译、签名、打包的底座",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "hvigorfile 任务编排 / HAR·HSP·HAP 构建 / 与 ohpm 依赖联动",
       "gettingStarted": "",
@@ -506,9 +440,7 @@
       "description": "IDE 内置 AI 助手：鸿蒙问答（RAG）、ArkTS 代码生成、万能卡片生成，原厂外挂",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "鸿蒙知识智能问答（官方语料 RAG，答得准）/ ArkTS·C++ 代码生成补全 / 万能卡片工程生成 / 编译报错分析",
       "gettingStarted": "DevEco Studio 5.0.3.403+，插件市场或自带，华为账号登录即用",
@@ -521,9 +453,7 @@
       "description": "HDC 2026 发布的 Agent 化开发工具链，AI 参与编码到修复的完整闭环",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "CLI 化的工程创建/构建/运行/日志，天然适配 AI Agent 调用；Code 侧承接需求到代码的自主流转",
       "gettingStarted": "",
@@ -536,9 +466,7 @@
       "description": "鸿蒙版 adb，设备连接、日志、文件传输的日常神器",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "设备发现与连接 / shell / 文件收发 / 日志抓取 / 应用安装卸载",
       "gettingStarted": "SDK toolchains 目录自带；日常 `hdc list targets`、`hdc hilog` 最高频",
@@ -551,9 +479,7 @@
       "description": "官方单元/UI 测试框架，测试用例标准化的起点",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "ArkTS 单测 / UI 自动化（控件查找、点击断言）/ 测试报告",
       "gettingStarted": "",
@@ -566,9 +492,7 @@
       "description": "官方测试服务，云真机、稳定性、功耗测试一站包圆",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "云真机远程调试 / 兼容性遍历 / 稳定性 monkey / 功耗与启动分析",
       "gettingStarted": "",
@@ -581,9 +505,7 @@
       "description": "官方性能分析器，帧率、内存、启动耗时定位的放大镜",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "CPU/内存/帧率时序图 / 启动 trace / 网络请求瀑布",
       "gettingStarted": "",
@@ -596,9 +518,7 @@
       "description": "腾讯出品的鸿蒙质量监控 SDK，崩溃/卡死监控当前免费开放",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "Js Crash / Cpp Crash / AppFreeze 三类异常捕获上报（基于 HiAppEvent）/ 堆栈聚类 / 符号表翻译",
       "gettingStarted": "Bugly 平台注册 Harmony 产品 → HAR 包集成 → 几行初始化代码",
@@ -611,9 +531,7 @@
       "description": "上架、灰度、运营数据的官方总台",
       "chapter": "02-toolchain",
       "chapterTitle": "关键工具链导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "应用上架与审核 / 分阶段发布 / 崩溃与留存数据 / 推送与活动运营",
       "gettingStarted": "",
@@ -626,9 +544,7 @@
       "description": "OpenHarmony SIG 共建的 Flutter 鸿蒙分支，`flutter build hap` 直接出包",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "Flutter Tools 全指令支持（run/build/debug）/ engine 云端产物 / 多 Flutter 版本线（3.7/3.22/3.27/3.35）维护",
       "gettingStarted": "clone 仓库选分支配环境变量（PUB 镜像 + DEVECO_SDK_HOME），`flutter doctor -v` 验证",
@@ -641,9 +557,7 @@
       "description": "Flutter 三方库鸿蒙化大本营，250+ 插件已完成适配",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "插件鸿蒙化仓库群 / 框架版本↔插件版本映射总表 / 问题统一收集跟进",
       "gettingStarted": "pubspec 里 `dependency_overrides` 指向适配仓 + 对应 TAG",
@@ -656,9 +570,7 @@
       "description": "华为主导的 RN 鸿蒙适配层，Fabric 新架构直出原生渲染",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "`@react-native-oh/react-native-harmony` 适配层 / Hermes 引擎 / TurboModule / 同组织 `rntpc_*` 仓含 200+ 鸿蒙化三方库（各带能力支持矩阵）",
       "gettingStarted": "RN 0.72.5 稳态线，`npm install @react-native-oh/react-native-harmony` + metro 配置 + DevEco 壳工程",
@@ -671,9 +583,7 @@
       "description": "京东开源的 C-API 版本，React DSL 直出高性能鸿蒙页面",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "React 18+ / C++ 侧节点直建（绕开 JS Bridge 损耗）/ 长列表懒加载与节点复用 / 鸿蒙组件混编",
       "gettingStarted": "Taro 工程安装 Harmony 插件，按文档编译鸿蒙目标",
@@ -686,9 +596,7 @@
       "description": "UTS 编译为 ArkTS 原生代码，一套代码五端运行",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "UTS→ArkTS 编译 / Vue3 语法 / 无 WebView 无 JS 引擎的原生性能 / 可直接 import `@ohos.*` 系统 API",
       "gettingStarted": "HBuilderX 4.61+ 创建项目编译鸿蒙目标，配好 DevEco Studio 路径",
@@ -701,9 +609,7 @@
       "description": "社区探索：为 OpenHarmony 适配 Kotlin/Native target",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "stdlib / 协程 / 序列化的鸿蒙 target 移植",
       "gettingStarted": "",
@@ -716,9 +622,7 @@
       "description": "腾讯开源的 Kotlin 跨端 UI 框架，配合 Kotlin↔ArkTS 桥接探索鸿蒙化",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "Kotlin 写声明式 UI 跨端渲染，腾讯系应用实战背景",
       "gettingStarted": "",
@@ -731,9 +635,7 @@
       "description": "B 站等大厂 KMP 鸿蒙落地经验汇总",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "Kotlin/Native + NAPI（NMB 桥）路线实战、构建优化、模块化导出方案",
       "gettingStarted": "",
@@ -746,9 +648,7 @@
       "description": "IDE 内置 AI 助手：鸿蒙问答（RAG）、代码生成、万能卡片生成，原厂外挂",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "鸿蒙知识智能问答（官方语料 RAG）/ ArkTS·C++ 代码生成与补全 / 万能卡片工程生成 / 编译报错智能分析",
       "gettingStarted": "DevEco Studio 5.0.3.403+ 自带或插件市场安装，华为账号登录即用",
@@ -761,9 +661,7 @@
       "description": "HDC 2026 发布的 Agent 化工具链，AI 深度参与编码→构建→调试→修复闭环",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "CLI 化工程操作（天然适配 Agent 调用）/ AI 自主完成构建验证与故障修复",
       "gettingStarted": "",
@@ -776,9 +674,7 @@
       "description": "万篇官方指南 + 3786 篇 API 参考封装成 MCP 检索服务，一行 URL 让 AI 查官方文档",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "官方指南与 API 参考的全文检索 / streamable-http 协议 / 持续同步官方更新",
       "gettingStarted": "MCP 客户端配置加 `\"url\": \"https://mcp.developer.harmonyos.cool/mcp\"`，Claude Code/Cursor/Continue 通用",
@@ -791,9 +687,7 @@
       "description": "鸿蒙开发最佳实践检索 MCP，让 AI \"先检索官方推荐做法再写代码\"",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "官方最佳实践语料检索 / 配套 Skill（自动走\"先检索后编码\"流程）",
       "gettingStarted": "`npx -y harmonyos-best-practices-mcp@latest` 即可挂载，Skill 复制到 `~/.claude/skills/`",
@@ -806,9 +700,7 @@
       "description": "让大模型感知并操作真实鸿蒙设备：看 UI 树、截图、点击滑动",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "hidumper 取窗口列表与 UI 组件树 / 截图 / hdc 点击滑动返回 / 应用重启",
       "gettingStarted": "`npm install -g harmonyos-rn-ui-mcp-server`，MCP 配置里指定 HDC_PATH",
@@ -821,9 +713,7 @@
       "description": "把 HDC 设备自动化接入 AI 工作流，装包、调试、环境检查一句话指挥",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "环境检查 / 编译诊断 / HDC 设备自动化（多设备支持）/ 卸载等危险操作带 destructive 标记",
       "gettingStarted": "`npx -y @yujiamei/harmony-mcp`，或 `harmony-mcp.json` 指定 hdc 路径",
@@ -836,9 +726,7 @@
       "description": "给 Codex 装上的鸿蒙 6 开发工作流 Skill",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "官方工具优先策略 / HDS 与 ArkUI 规范约束 / 排障路径（构建失败、签名失败、设备不可用）",
       "gettingStarted": "",
@@ -846,16 +734,14 @@
       "verifiedAt": "2026-09-14"
     },
     {
-      "name": "本仓 AI 开放索引",
-      "url": "",
+      "name": "本仓 AI 开放索引](../ai-open/README.md) ![官方",
+      "url": "https://img.shields.io/badge/-官方-14264C?style=flat-square",
       "description": "全仓条目的结构化索引 + Agent Skill 示例，接入即可做鸿蒙技术选型问答",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": false,
       "featured": true,
-      "highlights": "catalog.json（条目+留白全量结构化）/ harmony-awesome-advisor Skill 示例 / MCP 化设计草案",
+      "highlights": "catalog.json（条目+留白全量结构化）/ awesome-harmony-advisor Skill 示例 / MCP 化设计草案",
       "gettingStarted": "Agent 直接 fetch `ai-open/catalog.json` 消费；Skill 拷进 Agent skills 目录",
       "note": "catalog 由脚本从章节 MD 派生，真源永远是各章节",
       "verifiedAt": "2026-09-14"
@@ -866,9 +752,7 @@
       "description": "OpenHarmony C/C++ 三方库移植大本营，硬核库的鸿蒙编译都走这套体系",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "lycium 交叉编译框架 / 大量已移植库的参考实现（ffmpeg、openssl 等同源路线）",
       "gettingStarted": "clone 后 `./build <库名>`，产物在 `lycium/usr`",
@@ -881,9 +765,7 @@
       "description": "官方标准化模板：6 个文件完成一款 C/C++ 库的鸿蒙适配",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "编译脚本 / 测试校验 / 开源声明的固定模板，交叉编译 + GN 双路线",
       "gettingStarted": "",
@@ -896,9 +778,7 @@
       "description": "编译好的 ffmpeg 鸿蒙包，不想自己交叉编译就直接用",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "ffmpeg 常用编解码/转封装能力的鸿蒙预编译产物",
       "gettingStarted": "`ohpm install @sj/ffmpeg`",
@@ -911,9 +791,7 @@
       "description": "好消息：不碰 DOM 和 Node API 的纯 JS 库，鸿蒙大概率直接能用",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": true,
       "highlights": "ohpm 兼容 npm 包机制，`ohpm install dayjs` / `ohpm install lodash` 直接装；`@ohos/crypto-js` 等热门库有官方适配版",
       "gettingStarted": "",
@@ -926,9 +804,7 @@
       "description": "纯 JS 加密库鸿蒙适配的样板，MD5/AES/SHA 开箱即用",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "三方·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "常见摘要与对称加密算法",
       "gettingStarted": "",
@@ -941,9 +817,7 @@
       "description": "设计稿一键转 ArkUI 页面骨架，可直接进 DevEco 工程",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "布局层级→ArkUI 组件结构映射（Column/Row/Stack）/ 支持导入 Figma、Sketch、Adobe XD 文件 / 输出完整项目结构代码包",
       "gettingStarted": "设计稿导入 → 研发模式 → 选 ArkUI → 生成下载",
@@ -956,9 +830,7 @@
       "description": "鸿蒙官方合作设计平台，内置 HDS 组件库，D2C 直出 ArkUI/ArkTS",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "内置 HarmonyOS Design System 组件库 / D2C 选 ArkUI 格式直出 / 支持私有化部署（金融政企合规刚需）",
       "gettingStarted": "新建鸿蒙设备画板 → 拖 HDS 组件搭页面 → 研发模式导出",
@@ -971,9 +843,7 @@
       "description": "小程序容器 SDK：存量小程序不改代码跑进鸿蒙，金融/央国企大量在用",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "兼容微信/支付宝/抖音小程序语法 / 沙箱隔离（安全合规过等保）/ 独立发布更新（合规热更）/ 体积约 3MB",
       "gettingStarted": "`.ohpmrc` 加 `@finclip` 仓库源 → `ohpm install @finclip/sdk` → `startApplet` 拉起",
@@ -986,9 +856,7 @@
       "description": "Flutter 插件 → 鸿蒙适配版的版本映射总表，迁移评估第一步查它",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "250+ 已适配插件的版本对应关系 / 适配中的问题追踪",
       "gettingStarted": "",
@@ -1001,9 +869,7 @@
       "description": "RN 常用三方库的鸿蒙实现（`rntpc_*` 系列），各带能力支持矩阵",
       "chapter": "05-asset-reuse",
       "chapterTitle": "资产复用解决方案导航",
-      "tags": [
-        "官方·开源"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "lottie-react-native 等 200+ 库的鸿蒙版，README 里标明能力支持范围与 Autolink 情况",
       "gettingStarted": "",
@@ -1016,9 +882,7 @@
       "description": "密钥生成/存储/使用全生命周期可落 TEE，金融合规的地基",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "密钥不出安全区 / AES·RSA·ECC·SM 系列算法 / 密钥访问控制（指纹/锁屏绑定）",
       "gettingStarted": "",
@@ -1031,9 +895,7 @@
       "description": "拉起微信支付/登录/分享，鸿蒙版已上架 ohpm",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "",
       "gettingStarted": "`ohpm install @tencent/wechat_open_sdk`；微信开放平台注册鸿蒙应用（填 bundleName）",
@@ -1046,9 +908,7 @@
       "description": "支付宝官方鸿蒙收银台，支付/授权登录两件套",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "",
       "gettingStarted": "`ohpm i @cashier_alipay/cashiersdk`，`Pay().pay(payInfo)` 起调",
@@ -1061,9 +921,7 @@
       "description": "金融 App 稳定性红线：崩溃/卡死监控上报，当前免费",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "Js Crash / Cpp Crash / AppFreeze 全覆盖，堆栈聚类与符号表翻译",
       "gettingStarted": "",
@@ -1076,9 +934,7 @@
       "description": "银行/证券 App 主流玩法：原生壳 + 小程序业务层，热更合规无忧",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "沙箱隔离 / 业务小程序独立发布 / 兼容微信小程序语法",
       "gettingStarted": "",
@@ -1091,9 +947,7 @@
       "description": "鸿蒙文档与发版最齐的 RTC，已适配 HarmonyOS NEXT Release",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "`@shengwang/rtc-full`（视频）与 `rtc-voice`（音频）分包 / XComponent 渲染对接 / C/C++ 头文件直用",
       "gettingStarted": "ohpm 加包 → RtcEngine.create → joinChannelWithOptions",
@@ -1106,9 +960,7 @@
       "description": "腾讯会议同款底座的鸿蒙 SDK，当前面向企业级客户开放试用",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "音视频通话/会议/直播全场景，低代码方案可一天集成",
       "gettingStarted": "",
@@ -1121,9 +973,7 @@
       "description": "4 行代码接入的实时音视频，语聊房/直播连麦场景成熟",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "音视频通话 / 超低延迟直播 / 云端实时语音识别，映客、酷狗 KTV 同款",
       "gettingStarted": "",
@@ -1136,9 +986,7 @@
       "description": "定位/地图/导航全线鸿蒙化，出行类 App 的默认答案",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "定位 SDK（高精度/低功耗模式）/ 地图渲染 / 导航 SDK（HarmonyOS NEXT 官方首发）",
       "gettingStarted": "高德开放平台注册鸿蒙应用 → 配 Key（勾选纠偏服务）→ ohpm 集成",
@@ -1151,9 +999,7 @@
       "description": "整合三大运营商的一键登录/号码认证 SDK，已上架鸿蒙生态市场",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "本机号码一键登录 / 号码认证，极光与华为、运营商联合适配",
       "gettingStarted": "",
@@ -1166,9 +1012,7 @@
       "description": "华为账号一键登录，鸿蒙生态内的最短登录路径",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "华为账号授权登录 / 静默获取匿名手机号（需申请）",
       "gettingStarted": "",
@@ -1181,9 +1025,7 @@
       "description": "官方推送通道，系统级触达的必选项",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "通知消息 / 数据消息 / 角标管理，系统通道送达率最高",
       "gettingStarted": "",
@@ -1196,9 +1038,7 @@
       "description": "聚合推送老牌玩家，多平台一套后台",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "基于华为厂商通道适配 / 目标筛选 / 后效分析，跨设备覆盖",
       "gettingStarted": "官网注册 → 绑定 AGC 项目 → SDK 集成（其博客有鸿蒙平台框架详解）",
@@ -1211,9 +1051,7 @@
       "description": "个推 HarmonyOS NEXT 适配 SDK，存量个推用户的平滑迁移选择",
       "chapter": "06-scenario-based",
       "chapterTitle": "场景化解决方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "推送通道封装 + 服务端 RestAPI 统一管理",
       "gettingStarted": "",
@@ -1226,9 +1064,7 @@
       "description": "断点、栅格、响应式布局的系统打法，先读官方再打补丁",
       "chapter": "07-pain-points",
       "chapterTitle": "痛点专项方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "断点体系 / 栅格布局 / 资源分层（手机/折叠屏/平板/PC 一套工程）",
       "gettingStarted": "",
@@ -1241,9 +1077,7 @@
       "description": "跨端迁移与协同的系统能力入口（continuation / 分布式）",
       "chapter": "07-pain-points",
       "chapterTitle": "痛点专项方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "应用跨端迁移 / 服务协同 / 数据接续",
       "gettingStarted": "",
@@ -1256,9 +1090,7 @@
       "description": "应用间跳转与数据传递的系统机制，拉起、分享、回流都走这",
       "chapter": "07-pain-points",
       "chapterTitle": "痛点专项方案导航",
-      "tags": [
-        "官方"
-      ],
+      "official": true,
       "featured": false,
       "highlights": "App Linking（https 链接直达）/ DeepLink / Want 显隐式拉起",
       "gettingStarted": "",
@@ -1271,9 +1103,7 @@
       "description": "用小程序容器承接高频变化的业务页面，最主流的合规动态化方案",
       "chapter": "07-pain-points",
       "chapterTitle": "痛点专项方案导航",
-      "tags": [
-        "三方·商业"
-      ],
+      "official": false,
       "featured": true,
       "highlights": "业务以小程序形式独立发布更新，不进应用审核流程",
       "gettingStarted": "",
@@ -1286,9 +1116,7 @@
       "description": "服务端下发 UI 描述 → 端侧动态渲染的新锐尝试",
       "chapter": "07-pain-points",
       "chapterTitle": "痛点专项方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "A2UI Dynamic UI Rendering，动态表单/卡片/页面渲染",
       "gettingStarted": "",
@@ -1301,9 +1129,7 @@
       "description": "WebView 增强封装：JSBridge、预连接、常见坑都填了",
       "chapter": "07-pain-points",
       "chapterTitle": "痛点专项方案导航",
-      "tags": [
-        "社区·开源"
-      ],
+      "official": false,
       "featured": false,
       "highlights": "ArkWeb 生命周期封装 / JS 接口注册 / 加载性能优化",
       "gettingStarted": "`ohpm i @pura/harmony-web`",

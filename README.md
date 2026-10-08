@@ -36,6 +36,7 @@
 | 我想…… | 去看 |
 |---|---|
 | 找个弹窗/图表/图片加载库 | [01 → UI 与组件](01-core-libraries/README.md) |
+| 找顺手的开发/调试/测试/发布工具 | [02 → 工具链](02-toolchain/README.md) |
 | 把 Flutter/RN 工程搬上鸿蒙 | [03 跨平台](03-cross-platform/README.md) |
 | 让 AI 助手懂鸿蒙开发 | [04 AI 增强](04-ai-enhancement/README.md) |
 | 把设计稿变成 ArkUI 代码 | [05 → D2C](05-asset-reuse/README.md) |
@@ -47,6 +48,7 @@
 
 | 标记 | 含义 |
 |---|---|
+| ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) | 官方能力：华为或 OpenHarmony 官方出品 |
 | 🌟 | 主编精选：同品类里的推荐答案 |
 | 🧩 | 留白招募：看到它说明这块还缺公认答案，欢迎认领🎉 |
 

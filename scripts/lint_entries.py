@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""harmony-awesome 条目格式检查器（v0.2 卡片式契约）。
+"""awesome-harmony 条目格式检查器（v0.3 链接标题式契约）。
 
 条目格式（各章节 README）：
-  ### 🌟 名称 `标签`                      ← 🌟 可选；标签必填
-  > 一句话定位（散文 ≤60 字）
-  - **链接**：https://...
+  ### 🌟 [名称](https://链接) ![官方](徽章)      ← 🌟 与官方徽章均可选
+  **一句话定位（加粗，散文 ≤60 字）**
+
   - **核心能力**：...                      ← 可选
   - **上手**：...                          ← 可选
   - **注意**：...                          ← 可选
+
   <!-- verified: YYYY-MM-DD -->
 
 留白块格式（不参与条目校验）：
   ### 🧩 留白 · 缺口名称
 
 检查项：
-  1. 标题行：标签合法（官方/官方·开源/三方·开源/三方·商业/社区·开源）
-  2. 必须有 "> " 定位行，散文 ≤60 字，无营销水词
-  3. 必须有链接行且为 http(s)
-  4. 同章节内链接不允许重复（门户型链接豁免）
-  5. verified 时间戳缺失给警告
+  1. 标题行：名称为 markdown 链接，只允许可选的「官方」徽章，无其它标签
+  2. 必须有加粗定位行，散文 ≤60 字，无营销水词
+  3. 链接不允许同章节重复（门户型链接豁免）
+  4. verified 时间戳缺失给警告
 退出码：0 通过；1 有错误。
 """
 import re
@@ -28,13 +28,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CHAPTER_FILES = sorted(ROOT.glob("0*/README.md"))
 
-ALLOWED_TAGS = {"官方", "官方·开源", "三方·开源", "三方·商业", "社区·开源"}
+OFFICIAL_BADGE_RE = re.compile(r"!\[官方\]\(https://img\.shields\.io/badge/[^)]+\)")
 BAD_WORDS = ("非常好用", "强烈推荐", "史上", "全网最全", "yyds", "绝绝子")
 
-TITLE_RE = re.compile(r"^### (?P<featured>🌟 )?(?P<name>.+?) `(?P<tag>[^`]+)`\s*$")
+TITLE_RE = re.compile(
+    r"^### (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>https?://[^)\s]+)\)"
+    r"(?P<badge>( ?!\[[^\]]*\]\([^)]*\))?)\s*$"
+)
 WANTED_RE = re.compile(r"^### 🧩 留白 · .+")
-LINK_RE = re.compile(r"^- \*\*链接\*\*：(https?://\S+|\.{1,2}/\S+)\s*$")
 QUOTE_RE = re.compile(r"^> (?P<desc>.+)$")
+BOLD_RE = re.compile(r"^\*\*(?P<desc>.+)\*\*\s*$")
 VERIFIED_RE = re.compile(r"<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*-->")
 
 # 门户型链接：官方文档中心/聚合仓等被多个条目共用的入口，豁免重复检查
@@ -65,9 +68,12 @@ for f in CHAPTER_FILES:
             continue
         # 命中一个条目卡片
         total += 1
-        tag = m.group("tag").strip()
-        if tag not in ALLOWED_TAGS:
-            errors.append(f"[标签] {loc} 非法标签 `{tag}`，允许值: {sorted(ALLOWED_TAGS)}")
+        url = m.group("url")
+        # 徽章合法性：只允许「官方」徽章，且至多一个
+        badge = (m.group("badge") or "").strip()
+        if badge:
+            if not OFFICIAL_BADGE_RE.fullmatch(badge):
+                errors.append(f"[标签] {loc} 非法标记 `{badge}`，只允许 `![官方](shields徽章)`，三方能力不加标记")
         # 收集卡片体（到下一个 ### 或文件尾）
         body = []
         j = i + 1
@@ -75,30 +81,27 @@ for f in CHAPTER_FILES:
             body.append(lines[j].rstrip())
             j += 1
         i = j
-        # 定位行
+        # 定位行：优先加粗行，兼容残留引用行（过渡期）
+        bolds = [BOLD_RE.match(b) for b in body if BOLD_RE.match(b)]
         quotes = [QUOTE_RE.match(b) for b in body if QUOTE_RE.match(b)]
-        if not quotes:
-            errors.append(f"[定位] {loc} 缺少 '> ' 一句话定位行")
+        dm = bolds[0] if bolds else (quotes[0] if quotes else None)
+        if not dm:
+            errors.append(f"[定位] {loc} 缺少加粗的一句话定位行（**...**）")
         else:
-            desc = quotes[0].group("desc")
+            desc = dm.group("desc")
             prose = re.sub(r"`[^`]*`", "", desc)  # 包名/代码标识不计入散文长度
+            prose = prose.replace("**", "")
             if len(prose) > 60:
                 warnings.append(f"[长度] {loc} 定位散文 {len(prose)} 字，建议 ≤60: {prose[:40]}...")
             for w in BAD_WORDS:
                 if w in desc:
                     errors.append(f"[水词] {loc} 含营销词 `{w}`")
-        # 链接行（http(s) 外链或仓内相对路径均可）
-        link_m = next((LINK_RE.match(b) for b in body if LINK_RE.match(b)), None)
-        if not link_m:
-            errors.append(f"[链接] {loc} 缺少 '- **链接**：http...' 行")
-        else:
-            url = link_m.group(1)
-            is_internal = url.startswith(("./", "../"))
-            if not is_internal and url not in PORTAL_WHITELIST:
-                if url in seen_urls:
-                    errors.append(f"[重复] {loc} 链接与同章 {seen_urls[url]} 重复: {url}")
-                else:
-                    seen_urls[url] = loc
+        # 链接重复
+        if url not in PORTAL_WHITELIST:
+            if url in seen_urls:
+                errors.append(f"[重复] {loc} 链接与同章 {seen_urls[url]} 重复: {url}")
+            else:
+                seen_urls[url] = loc
         # verified 戳
         if not any(VERIFIED_RE.search(b) for b in body):
             warnings.append(f"[验证戳] {loc} 缺少 verified 时间戳")

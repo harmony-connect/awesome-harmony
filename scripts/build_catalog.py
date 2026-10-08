@@ -23,10 +23,14 @@ CHAPTER_TITLES = {
     "07-pain-points": "痛点专项方案导航",
 }
 
-TITLE_RE = re.compile(r"^### (?P<featured>🌟 )?(?P<name>.+?) `(?P<tag>[^`]+)`\s*$")
+TITLE_RE = re.compile(
+    r"^### (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>https?://[^)\s]+)\)"
+    r"(?P<badge>( ?!\[[^\]]*\]\([^)]*\))?)?\s*$"
+)
+OFFICIAL_BADGE_RE = re.compile(r"!\[官方\]\(https://img\.shields\.io/badge/[^)]+\)")
 WANTED_RE = re.compile(r"^### 🧩 留白 · (?P<name>.+)$")
-LINK_RE = re.compile(r"^- \*\*链接\*\*：(https?://\S+)\s*$")
 QUOTE_RE = re.compile(r"^> (?P<desc>.+)$")
+BOLD_RE = re.compile(r"^\*\*(?P<desc>.+)\*\*\s*$")
 FIELD_RE = re.compile(r"^- \*\*(?P<key>核心能力|上手|注意|适用)\*\*：(?P<val>.+)$")
 VERIFIED_RE = re.compile(r"<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*-->")
 
@@ -58,7 +62,8 @@ for f in CHAPTER_FILES:
                 "summary": quote.group("desc") if quote else "",
             })
             continue
-        link = next((LINK_RE.match(b) for b in body if LINK_RE.match(b)), None)
+        url = tm.group("url")
+        bold = next((BOLD_RE.match(b) for b in body if BOLD_RE.match(b)), None)
         quote = next((QUOTE_RE.match(b) for b in body if QUOTE_RE.match(b)), None)
         verified = next((VERIFIED_RE.search(b) for b in body if VERIFIED_RE.search(b)), None)
         fields = {}
@@ -66,13 +71,14 @@ for f in CHAPTER_FILES:
             fm = FIELD_RE.match(b)
             if fm:
                 fields[fm.group("key")] = fm.group("val")
+        desc_src = bold.group("desc") if bold else (quote.group("desc") if quote else "")
         entries.append({
             "name": tm.group("name").strip(),
-            "url": link.group(1) if link else "",
-            "description": quote.group("desc").rstrip("。") if quote else "",
+            "url": url,
+            "description": desc_src.rstrip("。"),
             "chapter": chapter,
             "chapterTitle": CHAPTER_TITLES.get(chapter, chapter),
-            "tags": [tm.group("tag").strip()],
+            "official": bool(tm.group("badge") and OFFICIAL_BADGE_RE.search(tm.group("badge"))),
             "featured": bool(tm.group("featured")),
             "highlights": fields.get("核心能力", ""),
             "gettingStarted": fields.get("上手", ""),
@@ -81,7 +87,7 @@ for f in CHAPTER_FILES:
         })
 
 catalog = {
-    "schema": "harmony-awesome/catalog@2",
+    "schema": "awesome-harmony/catalog@2",
     "generatedAt": date.today().isoformat(),
     "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
     "entryCount": len(entries),

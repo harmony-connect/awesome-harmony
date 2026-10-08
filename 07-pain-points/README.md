@@ -8,11 +8,10 @@
 
 ## 一多开发（一次开发，多端部署）
 
-### 一多开发官方指南 `官方`
+### [一多开发官方指南](https://developer.huawei.com/consumer/cn/doc/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square)
 
-> 断点、栅格、响应式布局的系统打法，先读官方再打补丁。
+**断点、栅格、响应式布局的系统打法，先读官方再打补丁。**
 
-- **链接**：https://developer.huawei.com/consumer/cn/doc/
 - **核心能力**：断点体系 / 栅格布局 / 资源分层（手机/折叠屏/平板/PC 一套工程）
 - **注意**：一多的坑八成在"设计稿没按断点出"，拉上设计一起读指南
 
@@ -27,11 +26,10 @@
 
 ## 跨设备流转
 
-### 跨设备流转官方指南 `官方`
+### [跨设备流转官方指南](https://developer.huawei.com/consumer/cn/doc/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square)
 
-> 跨端迁移与协同的系统能力入口（continuation / 分布式）。
+**跨端迁移与协同的系统能力入口（continuation / 分布式）。**
 
-- **链接**：https://developer.huawei.com/consumer/cn/doc/
 - **核心能力**：应用跨端迁移 / 服务协同 / 数据接续
 - **注意**：流转不是"自动的魔法"，状态序列化与恢复点设计要提前想清楚
 
@@ -46,11 +44,10 @@
 
 ## 跨应用通信
 
-### App Linking / DeepLink / Want `官方`
+### [App Linking / DeepLink / Want](https://developer.huawei.com/consumer/cn/doc/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square)
 
-> 应用间跳转与数据传递的系统机制，拉起、分享、回流都走这。
+**应用间跳转与数据传递的系统机制，拉起、分享、回流都走这。**
 
-- **链接**：https://developer.huawei.com/consumer/cn/doc/
 - **核心能力**：App Linking（https 链接直达）/ DeepLink / Want 显隐式拉起
 - **注意**：三者适用场景不同（站外导流/站内跳转/应用协作），别混用
 
@@ -67,21 +64,19 @@
 
 > 大实话：鸿蒙对热更管控严格，没有安卓那种自由热修复土壤。当前务实路线如下。
 
-### 🌟 FinClip `三方·商业`
+### 🌟 [FinClip](https://www.finclip.com/)
 
-> 用小程序容器承接高频变化的业务页面，最主流的合规动态化方案。
+**用小程序容器承接高频变化的业务页面，最主流的合规动态化方案。**
 
-- **链接**：https://www.finclip.com/
 - **核心能力**：业务以小程序形式独立发布更新，不进应用审核流程
 - **适用**：运营活动、快速试错业务；核心链路还是原生写
 
 <!-- verified: 2026-09-14 -->
 
-### AGenUI（A2UI 引擎） `社区·开源`
+### [AGenUI（A2UI 引擎）](https://ohpm.openharmony.cn/#/cn/detail/@agenui%2Fagenui)
 
-> 服务端下发 UI 描述 → 端侧动态渲染的新锐尝试。
+**服务端下发 UI 描述 → 端侧动态渲染的新锐尝试。**
 
-- **链接**：https://ohpm.openharmony.cn/#/cn/detail/@agenui%2Fagenui
 - **核心能力**：A2UI Dynamic UI Rendering，动态表单/卡片/页面渲染
 - **注意**：新锐项目，生产采用前先做足稳定性验证——它代表了轻量动态化的方向
 
@@ -96,11 +91,10 @@
 
 ## WebView 混合开发
 
-### harmony-web `社区·开源`
+### [harmony-web](https://gitcode.com/tongzhanglao/harmony-utils)
 
-> WebView 增强封装：JSBridge、预连接、常见坑都填了。
+**WebView 增强封装：JSBridge、预连接、常见坑都填了。**
 
-- **链接**：https://gitcode.com/tongzhanglao/harmony-utils
 - **核心能力**：ArkWeb 生命周期封装 / JS 接口注册 / 加载性能优化
 - **上手**：`ohpm i @pura/harmony-web`
 

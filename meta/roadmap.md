@@ -15,7 +15,7 @@
 - 🔲 章节英文版（视海外开发者需求）
 
 ## v0.3（半年内）
-- 🔲 harmony-awesome MCP Server 实装（ai-open/mcp 草案的落地）
+- 🔲 awesome-harmony MCP Server 实装（ai-open/mcp 草案的落地）
 - 🔲 与课题发布机制打通：wanted 缺口 → 正式课题 → 成果收录闭环
 - 🔲 内容资产共建：踩坑指南、故障模式库的共建专区
 

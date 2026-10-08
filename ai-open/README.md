@@ -12,7 +12,7 @@ ai-open/
 ├── mcp/
 │   └── README.md                # 本仓 MCP 化的设计草案与接入指引
 └── skills/
-    └── harmony-awesome-advisor/
+    └── awesome-harmony-advisor/
         └── SKILL.md             # Agent Skill 示例：教 AI 用本仓做技术选型
 ```
 
