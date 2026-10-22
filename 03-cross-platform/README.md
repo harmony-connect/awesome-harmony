@@ -35,6 +35,9 @@
 - **上手**：pubspec 里 `dependency_overrides` 指向适配仓 + 对应 TAG
 - **注意**：迁移前先查它的适配总览，别自己重写已有适配的插件
 
+### [Flutter热门三方库](Flutter_ThirdpartyLibrarites.md)
+- **核心能力**：覆盖UI、安全、工具等热门三方库资源
+
 <!-- verified: 2026-09-14 -->
 
 ## React Native
