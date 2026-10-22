@@ -13,6 +13,7 @@
 | React Native | ✅ RNOH 华为主导开源，200+ 三方库已鸿蒙化 | 前端技术栈团队 |
 | Taro | ✅ 京东开源 C-API 版，京东 App 实战验证 | 小程序/React 技术栈 |
 | uni-app x | ✅ DCloud 官方支持，编译为 ArkTS 原生 | Vue 技术栈、快速多端 |
+| Cordova | ✅ 支持OHOS平台、ArkTS插件开发、多WebView支持 | WebView技术栈、快速多端、热更新 |
 | KMP / CMP | ⚠️ 无官方 target，社区/厂商定制探索中 | 观望，或只共享逻辑层 |
 
 ## Flutter
@@ -79,6 +80,17 @@
 
 <!-- verified: 2026-09-14 -->
 
+## Cordova
+### 🌟 [cordova-ohos](https://atomgit.com/CPF-Cordova/cordova-openharmony)
+
+**是 Cordova 的 OHOS 化版本，支持 ArkTS 侧和 C/C++ 侧自定义插件研发。**
+
+- **核心能力**： 一次编写，多端运行 / WebView容器 / 插件机制
+- **注意**：本工程依赖 [openssl](https://openssl.org)，编译之前先集成 openssl，只有成功集成后，才可编译，[集成方法](https://gitcode.com/chenlihuiabc/openharmony-cordova-openssl)
+
+### [Cordova热门三方库](cordova_ThirdpartyLibrarites.md)
+- **核心能力**：覆盖UI、图片媒体、工具等热门三方库资源
+
 ## KMP / CMP（社区探索区）
 
 说清楚：JetBrains 官方 target 列表里**没有鸿蒙**。以下是探路成果，可作逻辑层复用参考，别默认能全量上生产。
@@ -98,6 +110,9 @@
 
 - **核心能力**：Kotlin 写声明式 UI 跨端渲染，腾讯系应用实战背景
 - **注意**：鸿蒙支持依赖定制 Kotlin 版本与桥接层，跟进官方进展
+
+### [KMP/CMP热门三方库](KMP_CMP_ThirdpartyLibrarites.md)
+- **核心能力**：覆盖UI、图片媒体、工具等热门三方库资源
 
 <!-- verified: 2026-09-14 -->
 
