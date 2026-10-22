@@ -50,6 +50,9 @@
 - **上手**：RN 0.72.5 稳态线，`npm install @react-native-oh/react-native-harmony` + metro 配置 + DevEco 壳工程
 - **注意**：metro bundle 与鸿蒙工程签名是两条流水线，CI 里要串好
 
+### [RN热门三方库](RN_ThirdpartyLibrarites.md)
+- **核心能力**：覆盖UI、安全、工具等热门三方库资源
+
 <!-- verified: 2026-09-14 -->
 
 ## Taro
