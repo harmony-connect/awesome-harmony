@@ -3,7 +3,7 @@
 > 覆盖UI、安全、工具等分类下的热门三方库。
 
 > 更多三方库可访问开源项目：
- [CPF-Flutter/ThirdpartyLibrarites](https://atomgit.com/CPF-Flutter/docs/blob/main/ThirdpartyLibrarites.md)
+ [CPF-Flutter/ThirdpartyLibrarites](https://atomgit.com/CPF-Flutter/docs/blob/main/ThirdpartyLibrarites.md)、
  [HXA·Flutter/ThirdpartyLibrarites](https://atomgit.com/hxa-flutter/docs/blob/main/ThirdpartyLibrarites.md)
 
 ### UI与交互
