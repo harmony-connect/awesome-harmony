@@ -26,6 +26,16 @@
 
 <!-- verified: 2026-09-14 -->
 
+### [HarmonyOS开发助手](https://developer.huawei.com/consumer/cn/doc/start/hosdevassistant-intro-0000002588328126?ha_source=awesome) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) 
+
+**专为HarmonyOS应用/元服务开发者设计的AI插件。**
+
+- **核心能力**：以自然语言对话为核心交互方式，提供一站式生成元服务、小程序转元服务、三方库鸿蒙化以及多设备适配能力。
+- **适用**：支持在DevEco Studio、HBuilderX、VS Code及其衍生IDE（Cursor、码道、TRAE CN、CodeBuddy等）上安装使用，支持情况见官方文档说明。
+
+<!-- verified: 2026-11-05 -->
+
+
 ## MCP 服务（给 AI 助手接上鸿蒙）
 
 ### 🌟 [HarmonyOS 开发者文档 MCP](https://developer.harmonyos.cool/blog/harmonyos-docs-mcp/)
