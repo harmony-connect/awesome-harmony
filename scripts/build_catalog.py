@@ -19,8 +19,8 @@ CHAPTER_TITLES = {
     "03-cross-platform": "跨平台框架解决方案导航",
     "04-ai-enhancement": "鸿蒙AI增强解决方案导航",
     "05-asset-reuse": "资产复用解决方案导航",
-    "06-scenario-based": "场景化解决方案导航",
-    "07-pain-points": "痛点专项方案导航",
+    "07-scenario-based": "场景化解决方案导航",
+    "08-pain-points": "痛点专项方案导航",
 }
 
 TITLE_RE = re.compile(
