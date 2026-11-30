@@ -28,15 +28,15 @@
 | 10 | Android/iOS 存量资产评估工具 | [05 → 跨平台插件映射](../05-asset-reuse/README.md) | 🔥 P0 | CLI/插件 | 🔲 待认领 |
 | 11 | JS 库鸿蒙兼容性对照表 | [05 → JS/TS 库复用](../05-asset-reuse/README.md) | 🔥 P0 | 数据集 | 🔲 待认领 |
 | 12 | i18n 资源批量转换工具 | [05 → 跨平台插件映射](../05-asset-reuse/README.md) | ⭐ P1 | CLI 工具 | 🔲 待认领 |
-| 13 | 设备指纹/风控 SDK 鸿蒙版盘点 | [06 → 金融交易](../06-scenario-based/README.md) | ⭐ P1 | 盘点文档 | 🔲 待认领 |
-| 14 | IM SDK 鸿蒙版能力矩阵 | [06 → 即时通讯](../06-scenario-based/README.md) | 🔥 P0 | 实测盘点 | 🔲 待认领 |
-| 15 | 一多场景三方组件方案 | [07 → 一多开发](../07-pain-points/README.md) | ⭐ P1 | 组件库/方案 | 🔲 待认领 |
-| 16 | 跨设备流转工程化模板 | [07 → 跨设备流转](../07-pain-points/README.md) | ⭐ P1 | 示例工程 | 🔲 待认领 |
-| 17 | 跨应用通信调试 checklist | [07 → 跨应用通信](../07-pain-points/README.md) | 🔥 P0 | 速查文档 | 🔲 待认领 |
-| 18 | 轻量页面动态化成熟方案 | [07 → 动态化与热更新](../07-pain-points/README.md) | ⭐ P1 | 开源引擎 | 🔲 待认领 |
-| 19 | H5 容器完整方案 | [07 → WebView 混合开发](../07-pain-points/README.md) | ⭐ P1 | 开源方案 | 🔲 待认领 |
-| 20 | 后台任务/保活实况文档 | [07 → 后台任务与保活](../07-pain-points/README.md) | 🔥 P0 | 持续维护文档 | 🔲 待认领 |
-| 21 | 包体积分析工具与瘦身清单 | [07 → 包体积与性能](../07-pain-points/README.md) | ⭐ P1 | 工具 + 文档 | 🔲 待认领 |
+| 13 | 设备指纹/风控 SDK 鸿蒙版盘点 | [07 → 金融交易](../07-scenario-based/README.md) | ⭐ P1 | 盘点文档 | 🔲 待认领 |
+| 14 | IM SDK 鸿蒙版能力矩阵 | [07 → 即时通讯](../07-scenario-based/README.md) | 🔥 P0 | 实测盘点 | 🔲 待认领 |
+| 15 | 一多场景三方组件方案 | [08 → 一多开发](../08-pain-points/README.md) | ⭐ P1 | 组件库/方案 | 🔲 待认领 |
+| 16 | 跨设备流转工程化模板 | [08 → 跨设备流转](../08-pain-points/README.md) | ⭐ P1 | 示例工程 | 🔲 待认领 |
+| 17 | 跨应用通信调试 checklist | [08 → 跨应用通信](../08-pain-points/README.md) | 🔥 P0 | 速查文档 | 🔲 待认领 |
+| 18 | 轻量页面动态化成熟方案 | [08 → 动态化与热更新](../08-pain-points/README.md) | ⭐ P1 | 开源引擎 | 🔲 待认领 |
+| 19 | H5 容器完整方案 | [08 → WebView 混合开发](../08-pain-points/README.md) | ⭐ P1 | 开源方案 | 🔲 待认领 |
+| 20 | 后台任务/保活实况文档 | [08 → 后台任务与保活](../08-pain-points/README.md) | 🔥 P0 | 持续维护文档 | 🔲 待认领 |
+| 21 | 包体积分析工具与瘦身清单 | [08 → 包体积与性能](../08-pain-points/README.md) | ⭐ P1 | 工具 + 文档 | 🔲 待认领 |
 | 22 | 本仓 catalog 质量看板与 CI 增强 | [ai-open](../ai-open/README.md) | 💡 P2 | CI 脚本 | 🔲 待认领 |
 
 > 状态图例：🔲 待认领 ｜ 🟡 认领中 ｜ ✅ 已收录

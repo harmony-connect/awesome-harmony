@@ -26,8 +26,8 @@
 | **03 跨平台框架导航** | Flutter / RN / Taro / uni-app x / KMP 鸿蒙化全景与插件映射 | [03-cross-platform](03-cross-platform/README.md) |
 | **04 AI 增强导航** | Skill、MCP 服务、Agent 资产——AI 时代的鸿蒙开发姿势 | [04-ai-enhancement](04-ai-enhancement/README.md) |
 | **05 资产复用导航** | C 库、JS 库、设计稿、小程序……存量资产怎么搬进鸿蒙 | [05-asset-reuse](05-asset-reuse/README.md) |
-| **06 场景化方案导航** | 金融、音视频、电商、出行……垂域场景的组合拳打法 | [06-scenario-based](06-scenario-based/README.md) |
-| **07 痛点专项导航** | 一多、流转、跨应用通信、动态化……硬骨头的当前最优解 | [07-pain-points](07-pain-points/README.md) |
+| **07 场景化方案导航** | 金融、音视频、电商、出行……垂域场景的组合拳打法 | [07-scenario-based](07-scenario-based/README.md) |
+| **08 痛点专项导航** | 一多、流转、跨应用通信、动态化……硬骨头的当前最优解 | [08-pain-points](08-pain-points/README.md) |
 | **🧩 留白招募总榜** | 生态缺口清单，想刷存在感/攒影响力从这入手 | [wanted](wanted/README.md) |
 | **🤖 AI 开放资产** | 给 Agent 用的结构化索引、Skill 与 MCP 化方案 | [ai-open](ai-open/README.md) |
 
@@ -40,8 +40,8 @@
 | 把 Flutter/RN 工程搬上鸿蒙 | [03 跨平台](03-cross-platform/README.md) |
 | 让 AI 助手懂鸿蒙开发 | [04 AI 增强](04-ai-enhancement/README.md) |
 | 把设计稿变成 ArkUI 代码 | [05 → D2C](05-asset-reuse/README.md) |
-| 做金融 App 过安全合规 | [06 → 金融交易](06-scenario-based/README.md) |
-| 搞一多/流转/跨应用通信 | [07 痛点专项](07-pain-points/README.md) |
+| 做金融 App 过安全合规 | [07 → 金融交易](07-scenario-based/README.md) |
+| 搞一多/流转/跨应用通信 | [08 痛点专项](08-pain-points/README.md) |
 | 给生态做贡献但不知道做啥 | [wanted 总榜](wanted/README.md) |
 
 ## 标签怎么看
