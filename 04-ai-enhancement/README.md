@@ -36,6 +36,10 @@
 <!-- verified: 2026-11-05 -->
 
 
+## AI 三方库适配实战（PGC）
+
+- [AI 三方库适配工具 PGC 技术案例](AI_PGC_Articles.md)：按技术分类汇聚 23 篇 AI 三方库适配实战文章
+
 ## MCP 服务（给 AI 助手接上鸿蒙）
 
 ### 🌟 [HarmonyOS 开发者文档 MCP](https://developer.harmonyos.cool/blog/harmonyos-docs-mcp/)

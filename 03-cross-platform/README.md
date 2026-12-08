@@ -14,6 +14,7 @@
 | Taro | ✅ 京东开源 C-API 版，京东 App 实战验证 | 小程序/React 技术栈 |
 | uni-app x | ✅ DCloud 官方支持，编译为 ArkTS 原生 | Vue 技术栈、快速多端 |
 | Cordova | ✅ 支持OHOS平台、ArkTS插件开发、多WebView支持 | WebView技术栈、快速多端、热更新 |
+| Ionic | ✅ 基于 Cordova/Capacitor 的混合方案，可复用 OHOS 插件 | Web 技术栈、快速多端 |
 | KMP / CMP | ⚠️ 无官方 target，社区/厂商定制探索中 | 观望，或只共享逻辑层 |
 
 ## Flutter
@@ -39,6 +40,9 @@
 ### [Flutter热门三方库](Flutter_ThirdpartyLibrarites.md)
 - **核心能力**：覆盖UI、安全、工具等热门三方库资源
 
+### [Flutter PGC 技术案例](Flutter_PGC_Articles.md)
+- **核心能力**：按技术分类汇聚 40 篇 Flutter 鸿蒙开发实战文章
+
 <!-- verified: 2026-09-14 -->
 
 ## React Native
@@ -53,6 +57,9 @@
 
 ### [RN热门三方库](RN_ThirdpartyLibrarites.md)
 - **核心能力**：覆盖UI、安全、工具等热门三方库资源
+
+### [React Native PGC 技术案例](RN_PGC_Articles.md)
+- **核心能力**：按技术分类汇聚 46 篇 React Native 鸿蒙开发实战文章
 
 <!-- verified: 2026-09-14 -->
 
@@ -91,6 +98,14 @@
 ### [Cordova热门三方库](cordova_ThirdpartyLibrarites.md)
 - **核心能力**：覆盖UI、图片媒体、工具等热门三方库资源
 
+### [Cordova PGC 技术案例](Cordova_PGC_Articles.md)
+- **核心能力**：按技术分类汇聚 25 篇 Cordova 鸿蒙开发实战文章
+
+## Ionic
+
+### [Ionic PGC 技术案例](Ionic_PGC_Articles.md)
+- **核心能力**：按技术分类汇聚 13 篇 Ionic 鸿蒙开发实战文章
+
 ## KMP / CMP（社区探索区）
 
 说清楚：JetBrains 官方 target 列表里**没有鸿蒙**。以下是探路成果，可作逻辑层复用参考，别默认能全量上生产。
@@ -113,6 +128,9 @@
 
 ### [KMP/CMP热门三方库](KMP_CMP_ThirdpartyLibrarites.md)
 - **核心能力**：覆盖UI、图片媒体、工具等热门三方库资源
+
+### [KMP-CMP PGC 技术案例](KMP_CMP_PGC_Articles.md)
+- **核心能力**：按技术分类汇聚 32 篇 KMP-CMP 鸿蒙开发实战文章
 
 <!-- verified: 2026-09-14 -->
 

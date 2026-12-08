@@ -1,0 +1,27 @@
+# AI 三方库适配工具技术开发案例：
+
+## AI 能力：
+
+- [Flutter 修复鸿蒙 WebView Cookie 同名键丢失：离线回读与开发助手复核实录](https://blog.csdn.net/csdn_codechina/article/details/170778114)
+- [React Native 0.84 鸿蒙手写批注实践：AI 辅助生成与真机重构 Pen Kit 一笔成形及动态 NDK 预测](https://blog.csdn.net/csdn_codechina/article/details/171044795)
+- [React Native 在鸿蒙读取 EXIF：三张 JPEG 能读出哪些信息？](https://blog.csdn.net/csdn_codechina/article/details/171092759)
+- [Flutter 接入鸿蒙 Cronet 网络引擎：用 HarmonyOS Dev Assistant 自动审计替代依赖与 302 多跳响应头精调](https://blog.csdn.net/csdn_codechina/article/details/171310085)
+- [Flutter 鸿蒙键盘监听跨代升级实战：用 HarmonyOS Dev Assistant 将 flutter_keyboard_visibility 升至 7.0.1 并修复多组件监听隔离](https://blog.csdn.net/csdn_codechina/article/details/171310399)
+- [React Native 0.84 鸿蒙超椭圆组件实战：用 HarmonyOS Dev Assistant 生成 C-API Fabric 容器与平滑轮廓精调](https://blog.csdn.net/csdn_codechina/article/details/171310490)
+- [React Native 0.84 鸿蒙视图快照跨代升级：用 HarmonyOS Dev Assistant 迁移 6.2.1 并一次修通 9 项历史缺陷](https://blog.csdn.net/csdn_codechina/article/details/171310510)
+- [Ionic 鸿蒙手势锁借道复刻与桥接实践：用 Dev Assistant 把 Android 组件变成 Capacitor 原生插件](https://blog.csdn.net/csdn_codechina/article/details/171310544)
+- [Cordova 鸿蒙原生 Markdown 引擎交叉编译与直连实践：用 Dev Assistant 把 C99 库装进 CDVPlugin](https://blog.csdn.net/csdn_codechina/article/details/171310605)
+- [从不回 Result 的 Toast 到 HAR 里找不到的 UIContext：借 HarmonyOS Dev Assistant 将 flutter_toast 完整迁移鸿蒙](https://blog.csdn.net/csdn_codechina/article/details/171310649)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：辅助 Flutter 三方库鸿蒙化实战：从零适配 torch_control 手电筒插件](https://blog.csdn.net/csdn_codechina/article/details/171311126)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：复刻 Pigeon 自定义编解码，HUKS 加密与 sqlite3 FFI 上真机跑通](https://blog.csdn.net/csdn_codechina/article/details/171311179)
+- [用 HarmonyOS Dev Assistant 三阶段流程迁移一个纯 JS 评分控件，react-native-star-rating-widget 五个源文件零改动](https://blog.csdn.net/csdn_codechina/article/details/171311217)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：react-native-simple-table迁移一个 RN 表格库](https://blog.csdn.net/csdn_codechina/article/details/171311260)
+- [三方库适配工具之 HarmonyOS Dev Assistant：React Native 三方库鸿蒙化实战——react-native-accordion 的重写式适配](https://blog.csdn.net/csdn_codechina/article/details/171311347)
+- [AI 三方库适配工具之HarmonyOS Dev Assistant：Flutter 三方库鸿蒙化实战（1）：screen_state](https://blog.csdn.net/csdn_codechina/article/details/171311378)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：app_badge_plus 鸿蒙化适配实录——从 2 个方法到 201 行 ArkTS](https://blog.csdn.net/csdn_codechina/article/details/171311422)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：Flutter 三方库 flutter_archive 的鸿蒙化实战](https://blog.csdn.net/csdn_codechina/article/details/171311453)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：从 mailto 到鸿蒙 Want，flutter_email_sender 适配实录](https://blog.csdn.net/csdn_codechina/article/details/171311485)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：flutter_ringtone_player 适配实录——当鸿蒙没有「系统默认铃声」API](https://blog.csdn.net/csdn_codechina/article/details/171412170)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：把接近传感器接进鸿蒙，proximity_sensor 适配实录](https://blog.csdn.net/csdn_codechina/article/details/171412389)
+- [AI 三方库适配工具之 HarmonyOS Dev Assistant：Flutter 三方库 safe_device 鸿蒙化实战——分析、编码与验证](https://blog.csdn.net/csdn_codechina/article/details/171412594)
+- [用鸿蒙开发助手适配 React Native PDF 组件，裁边并旋转的图纸怎么验收？](https://blog.csdn.net/csdn_codechina/article/details/171412721)
