@@ -11,6 +11,11 @@
 |[chromium框架](https://gitcode.com/openharmony-tpc/chromium_src)|包括框架开发、插件等资源|
 |[CEF资源汇总](https://gitcode.com/openharmony-tpc/chromium_cef)|包括入门指南、源码等资源|
 
+### PGC 技术案例
+
+- [Electron PGC 技术案例](Electron_PGC_Articles.md)：按技术分类汇聚 12 篇 Electron 鸿蒙开发实战文章
+- [QT PGC 技术案例](QT_PGC_Articles.md)：按技术分类汇聚 12 篇 QT 鸿蒙开发实战文章
+
 ## 语言进行时
 
 > 紧跟 ArkTS 语言与鸿蒙 API 的最新动态，涵盖语法特性、版本演进、性能优化与最佳实践。
