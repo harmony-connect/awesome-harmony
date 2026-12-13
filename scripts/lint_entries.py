@@ -51,7 +51,7 @@ VERIFIED_RE = re.compile(r"<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*
 
 # 门户型链接：官方文档中心/聚合仓等被多个条目共用的入口，豁免重复检查
 def is_official_doc_url(url):
-    """官方徽章仅用于官网文档/官方中心仓明确收录的一方能力，以及确认的官方产品。"""
+    """官方徽章仅用于官网文档/官方中心仓明确收录的官方能力，以及确认的官方产品。"""
     if url.rstrip("/") in OFFICIAL_PRODUCT_URLS:
         return True
     u = urllib.parse.urlparse(url)
@@ -96,7 +96,7 @@ for f in CHAPTER_FILES:
             if badge and not OFFICIAL_BADGE_RE.fullmatch(badge):
                 errors.append(f"[标签] {loc} 非法标记 `{badge}`，只允许 `![官方](shields徽章)`")
             if badge and not is_official_doc_url(url):
-                errors.append(f"[标签] {loc} 官方徽章只能用于官网文档明确收录的一方能力，SIG/三方项目不得打标")
+                errors.append(f"[标签] {loc} 官方徽章只能用于官网文档明确收录的官方能力，SIG/三方项目不得打标")
             desc = bm.group("desc")
             prose = re.sub(r"`[^`]*`", "", desc).replace("**", "")
             if len(prose) > 60:
@@ -126,7 +126,7 @@ for f in CHAPTER_FILES:
             if not OFFICIAL_BADGE_RE.fullmatch(badge):
                 errors.append(f"[标签] {loc} 非法标记 `{badge}`，只允许 `![官方](shields徽章)`，三方能力不加标记")
             elif not is_official_doc_url(url):
-                errors.append(f"[标签] {loc} 官方徽章只能用于官网文档明确收录的一方能力，SIG/三方项目不得打标")
+                errors.append(f"[标签] {loc} 官方徽章只能用于官网文档明确收录的官方能力，SIG/三方项目不得打标")
         # 收集卡片体（到下一个 ### 或文件尾）
         body = []
         j = i + 1

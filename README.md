@@ -10,7 +10,7 @@ HarmonyOS / OpenHarmony 开发资源索引，按能力域组织，并定期核�
 
 | 章节 | 内容 | 链接 |
 |---|---|---|
-| **01 关键库能力导航** | 三方库与少量关键一方能力，按包管理、路由、网络、存储、UI、多媒体和安全分类 | [01-core-libraries](01-core-libraries/README.md) |
+| **01 关键库能力导航** | 三方库与少量关键官方能力，按包管理、路由、网络、存储、UI、多媒体和安全分类 | [01-core-libraries](01-core-libraries/README.md) |
 | **02 关键工具链导航** | 编码、调试、测试、构建、发布与运营工具 | [02-toolchain](02-toolchain/README.md) |
 | **03 跨平台框架导航** | Flutter、React Native、Taro、uni-app x、KMP/CMP、Cordova 等适配方案 | [03-cross-platform](03-cross-platform/README.md) |
 | **04 AI 增强导航** | AI Agent、MCP、Skill 与 HarmonyOS 知识服务 | [04-ai-enhancement](04-ai-enhancement/README.md) |
@@ -37,13 +37,13 @@ HarmonyOS / OpenHarmony 开发资源索引，按能力域组织，并定期核�
 
 | 标记 | 含义 |
 |---|---|
-| ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) | 仅用于官网文档明确收录的一方能力；OpenHarmony-SIG、CPF 等官方组织主导的项目仍按三方处理，不打标 |
+| ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) | 仅用于官网文档明确收录的官方能力；OpenHarmony-SIG、CPF 等官方组织主导的项目仍按三方处理，不打标 |
 | 🌟 | 主编精选，由维护者评定 |
 | 🧩 | 生态缺口，列在对应子分类末尾，可通过 [wanted 总榜](wanted/README.md) 认领 |
 
 ## 收录与维护
 
-- **三方优先**：优先收录可用的三方 SDK、框架、插件和社区方案；一方能力仅保留关键项。
+- **三方优先**：优先收录可用的三方 SDK、框架、插件和社区方案；官方能力仅保留关键项。
 - **真实可核验**：条目必须有公开链接、鸿蒙适配证据和明确 License；核验流程见 [docs/verification.md](docs/verification.md)。
 - **持续复检**：定期检查链接、维护状态、迁移和归档情况；停更项目进入观察名单，`verified` 时间戳用于季度复检。
 - **控制重复**：同品类保留少量有代表性的方案，不收录营销内容、过时内容和官方文档的简单复述。
