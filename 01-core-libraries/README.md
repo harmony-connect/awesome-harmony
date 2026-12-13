@@ -40,7 +40,7 @@
 
 ## 路由导航
 
-### 🌟 [HMRouter](https://gitee.com/hadss/hmrouter) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square)
+### 🌟 [HMRouter](https://gitcode.com/openharmony-sig/ohrouter) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square)
 
 **官方开源的声明式路由框架，把 Navigation 的繁琐配置一次屏蔽。**
 
