@@ -61,5 +61,6 @@
 - [Qt 实战文章](QT_articles.md) - 按技术分类的 12 篇 Qt 鸿蒙开发实战文章
 
 ## 开源应用
+- [鸿蒙 PC 开发编程工具盘点](https://github.com/awesome-HarmonyOS-dev/awesome-harmonyOS) - 鸿蒙 PC 开发编程工具盘点，覆盖开发指南、IDE、AI 工具与效率工具 <!-- verified: 2026-12-13 -->
 
 - [鸿蒙电脑开源应用汇总](https://gitcode.com/OpenHarmonyPCDeveloper/docs/blob/main/aggregate/%E3%80%90%E9%B8%BF%E8%92%99PC%E5%BC%80%E6%BA%90%E5%BA%94%E7%94%A8%E3%80%91%E5%BC%80%E6%BA%90%E5%BA%94%E7%94%A8%E6%B1%87%E6%80%BB.md) - 社区鸿蒙 PC 开源软件与项目汇总

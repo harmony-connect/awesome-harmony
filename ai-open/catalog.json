@@ -2,7 +2,7 @@
   "schema": "awesome-harmony/catalog@2",
   "generatedAt": "2026-12-13",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 206,
+  "entryCount": 207,
   "wantedCount": 19,
   "entries": [
     {
@@ -2591,6 +2591,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": null
+    },
+    {
+      "name": "鸿蒙 PC 开发编程工具盘点",
+      "url": "https://github.com/awesome-HarmonyOS-dev/awesome-harmonyOS",
+      "description": "鸿蒙 PC 开发编程工具盘点，覆盖开发指南、IDE、AI 工具与效率工具",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-13"
     },
     {
       "name": "鸿蒙电脑开源应用汇总",
