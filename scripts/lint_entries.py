@@ -23,6 +23,7 @@
 """
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,8 +33,16 @@ OFFICIAL_BADGE_RE = re.compile(r"!\[官方\]\(https://img\.shields\.io/badge/[^)
 BAD_WORDS = ("非常好用", "强烈推荐", "史上", "全网最全", "yyds", "绝绝子")
 
 TITLE_RE = re.compile(
-    r"^### (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>https?://[^)\s]+)\)"
+    r"^### (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>(?:https?://|\.{1,2}/|[A-Za-z0-9_./-]+\.md)[^)\s]*)\)"
     r"(?P<badge>( ?!\[[^\]]*\]\([^)]*\))?)\s*$"
+)
+BULLET_RE = re.compile(
+    r"^- (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>(?:https?://|\.{1,2}/|[A-Za-z0-9_./-]+\.md)[^)\s]*)\)"
+    r"(?P<badge>\s+!\[官方\]\([^)]+\))?\s+-\s+(?P<desc>.+?)"
+    r"(?:\s*<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*-->)?\s*$"
+)
+GAP_BULLET_RE = re.compile(
+    r"^- 🧩 (?P<name>[^：]+)：(?P<summary>.+?)(?:（\[认领\]\([^)]+\)(?:\s*#\d+)?）)?\s*$"
 )
 WANTED_RE = re.compile(r"^### 🧩 留白 · .+")
 QUOTE_RE = re.compile(r"^> (?P<desc>.+)$")
@@ -41,6 +50,16 @@ BOLD_RE = re.compile(r"^\*\*(?P<desc>.+)\*\*\s*$")
 VERIFIED_RE = re.compile(r"<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*-->")
 
 # 门户型链接：官方文档中心/聚合仓等被多个条目共用的入口，豁免重复检查
+def is_official_doc_url(url):
+    """官方徽章仅用于官网文档/官方中心仓明确收录的一方能力，SIG/CPF 等三方仓不算。"""
+    u = urllib.parse.urlparse(url)
+    host = u.netloc.lower()
+    path = u.path.lower()
+    if host in {"developer.huawei.com", "developer.harmonyos.com", "docs.openharmony.cn", "ohpm.openharmony.cn", "openharmony.cn", "www.openharmony.cn"}:
+        return True
+    return host in {"gitcode.com", "atomgit.com", "gitee.com"} and path.startswith("/openharmony/docs")
+
+
 PORTAL_WHITELIST = {
     "https://developer.huawei.com/consumer/cn/doc/",
     "https://gitcode.com/tongzhanglao/harmony-utils",
@@ -59,7 +78,32 @@ for f in CHAPTER_FILES:
     while i < len(lines):
         line = lines[i].rstrip()
         loc = f"{chapter}:{i + 1}"
-        if WANTED_RE.match(line):
+        if WANTED_RE.match(line) or GAP_BULLET_RE.match(line):
+            i += 1
+            continue
+        bm = BULLET_RE.match(line)
+        if bm:
+            total += 1
+            url = bm.group("url")
+            badge = (bm.group("badge") or "").strip()
+            if badge and not OFFICIAL_BADGE_RE.fullmatch(badge):
+                errors.append(f"[标签] {loc} 非法标记 `{badge}`，只允许 `![官方](shields徽章)`")
+            if badge and not is_official_doc_url(url):
+                errors.append(f"[标签] {loc} 官方徽章只能用于官网文档明确收录的一方能力，SIG/三方项目不得打标")
+            desc = bm.group("desc")
+            prose = re.sub(r"`[^`]*`", "", desc).replace("**", "")
+            if len(prose) > 60:
+                warnings.append(f"[长度] {loc} 定位散文 {len(prose)} 字，建议 ≤60: {prose[:40]}...")
+            for w in BAD_WORDS:
+                if w in desc:
+                    errors.append(f"[水词] {loc} 含营销词 `{w}`")
+            if url not in PORTAL_WHITELIST:
+                if url in seen_urls:
+                    errors.append(f"[重复] {loc} 链接与同章 {seen_urls[url]} 重复: {url}")
+                else:
+                    seen_urls[url] = loc
+            if not bm.group("verified"):
+                warnings.append(f"[验证戳] {loc} 缺少 verified 时间戳")
             i += 1
             continue
         m = TITLE_RE.match(line)
@@ -74,6 +118,8 @@ for f in CHAPTER_FILES:
         if badge:
             if not OFFICIAL_BADGE_RE.fullmatch(badge):
                 errors.append(f"[标签] {loc} 非法标记 `{badge}`，只允许 `![官方](shields徽章)`，三方能力不加标记")
+            elif not is_official_doc_url(url):
+                errors.append(f"[标签] {loc} 官方徽章只能用于官网文档明确收录的一方能力，SIG/三方项目不得打标")
         # 收集卡片体（到下一个 ### 或文件尾）
         body = []
         j = i + 1

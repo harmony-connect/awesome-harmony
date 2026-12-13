@@ -35,7 +35,6 @@
 |---|---|
 | 三方开源库（ohpm） | HMRouter / axios / MMKV / ImageKnife(Pro) / MPChart / lottie / zxing / harmony-dialog / SmartDialog / QuickDialog / IBest-UI / ibest-orm / harmony-utils / harmony-web / hxplayer / crypto-js 等均确认在 ohpm 中心仓或官方仓库可查、支持 API 12+ |
 | 跨平台框架 | Flutter（openharmony-sig/flutter_flutter + CPF-Flutter 社区 250+ 适配库）、RNOH（@react-native-oh/react-native-harmony + atomgit openharmony-sig rntpc_* 仓）、Taro on HarmonyOS C-API（京东开源）、uni-app x（HBuilderX 4.61+）均有官方信源；KMP/CMP 无官方 target，仅社区/厂商定制方案（如实标注） |
-| AI 增强 | CodeGenie 官方文档可查；harmonyos-docs-mcp / harmonyos-best-practices-mcp / harmonyos-ui-inspector-mcp / harmony-mcp 均有公开仓库；DevEco Code / DevEco CLI 为 HDC 2026 发布信息 |
 | 商业 SDK | 高德地图、极光推送/认证、个推、声网、腾讯 TRTC（企业试用）、即构、Bugly、微信支付、支付宝、FinClip 均确认有鸿蒙版官方渠道 |
 | D2C | 墨刀、Pixso 均确认支持导出 ArkUI 代码 |
 

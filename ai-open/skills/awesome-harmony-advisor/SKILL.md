@@ -11,7 +11,7 @@ description: 鸿蒙技术选型顾问。当用户询问鸿蒙/HarmonyOS/OpenHarm
 
 - 结构化索引：`ai-open/catalog.json`（条目级，含章节/标签/一句话定位/验证日期）
 - 留白清单：`wanted/README.md`（生态缺口）
-- 章节详情：`01-core-libraries` ~ `08-pain-points` 各 README
+- 章节详情：`01-core-libraries` ~ `07-pain-points` 各 README
 
 ## 工作流程
 

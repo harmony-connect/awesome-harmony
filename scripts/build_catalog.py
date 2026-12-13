@@ -19,15 +19,23 @@ CHAPTER_TITLES = {
     "03-cross-platform": "跨平台框架解决方案导航",
     "04-ai-enhancement": "鸿蒙AI增强解决方案导航",
     "05-asset-reuse": "资产复用解决方案导航",
-    "07-scenario-based": "场景化解决方案导航",
-    "08-pain-points": "痛点专项方案导航",
+    "06-pc-dev-resources": "PC 开发资源导航",
+    "07-pain-points": "痛点专项方案导航",
 }
 
 TITLE_RE = re.compile(
-    r"^### (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>https?://[^)\s]+)\)"
+    r"^### (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>(?:https?://|\.{1,2}/|[A-Za-z0-9_./-]+\.md)[^)\s]*)\)"
     r"(?P<badge>( ?!\[[^\]]*\]\([^)]*\))?)?\s*$"
 )
 OFFICIAL_BADGE_RE = re.compile(r"!\[官方\]\(https://img\.shields\.io/badge/[^)]+\)")
+BULLET_RE = re.compile(
+    r"^- (?P<featured>🌟 )?\[(?P<name>.+?)\]\((?P<url>(?:https?://|\.{1,2}/|[A-Za-z0-9_./-]+\.md)[^)\s]*)\)"
+    r"(?P<badge>\s+!\[官方\]\([^)]+\))?\s+-\s+(?P<desc>.+?)"
+    r"(?:\s*<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*-->)?\s*$"
+)
+GAP_BULLET_RE = re.compile(
+    r"^- 🧩 (?P<name>[^：]+)：(?P<summary>.+?)(?:（\[认领\]\([^)]+\)(?:\s*#\d+)?）)?\s*$"
+)
 WANTED_RE = re.compile(r"^### 🧩 留白 · (?P<name>.+)$")
 QUOTE_RE = re.compile(r"^> (?P<desc>.+)$")
 BOLD_RE = re.compile(r"^\*\*(?P<desc>.+)\*\*\s*$")
@@ -43,25 +51,59 @@ for f in CHAPTER_FILES:
     i = 0
     while i < len(lines):
         line = lines[i].rstrip()
+        gm = GAP_BULLET_RE.match(line)
+        if gm:
+            wanted.append({
+                "name": gm.group("name").strip(),
+                "chapter": chapter,
+                "summary": gm.group("summary").strip(),
+            })
+            i += 1
+            continue
         wm = WANTED_RE.match(line)
+        if wm:
+            summary = ""
+            for k in range(i + 1, min(i + 8, len(lines))):
+                qm = QUOTE_RE.match(lines[k].rstrip())
+                if qm:
+                    summary = qm.group("desc")
+                    break
+                if lines[k].startswith("### ") or lines[k].startswith("## "):
+                    break
+            wanted.append({
+                "name": wm.group("name").strip(),
+                "chapter": chapter,
+                "summary": summary,
+            })
+            i += 1
+            continue
         tm = TITLE_RE.match(line)
+        bm = BULLET_RE.match(line)
+        if bm:
+            entries.append({
+                "name": bm.group("name").strip(),
+                "url": bm.group("url"),
+                "description": bm.group("desc").rstrip("。"),
+                "chapter": chapter,
+                "chapterTitle": CHAPTER_TITLES.get(chapter, chapter),
+                "official": bool(bm.group("badge")),
+                "featured": bool(bm.group("featured")),
+                "highlights": "",
+                "gettingStarted": "",
+                "note": "",
+                "verifiedAt": bm.group("verified"),
+            })
+            i += 1
+            continue
         if not wm and not tm:
             i += 1
             continue
         body = []
         j = i + 1
-        while j < len(lines) and not lines[j].startswith("### "):
+        while j < len(lines) and not lines[j].startswith("### ") and not lines[j].startswith("## "):
             body.append(lines[j].rstrip())
             j += 1
         i = j
-        if wm:
-            quote = next((QUOTE_RE.match(b) for b in body if QUOTE_RE.match(b)), None)
-            wanted.append({
-                "name": wm.group("name").strip(),
-                "chapter": chapter,
-                "summary": quote.group("desc") if quote else "",
-            })
-            continue
         url = tm.group("url")
         bold = next((BOLD_RE.match(b) for b in body if BOLD_RE.match(b)), None)
         quote = next((QUOTE_RE.match(b) for b in body if QUOTE_RE.match(b)), None)

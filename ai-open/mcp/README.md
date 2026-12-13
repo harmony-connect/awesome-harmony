@@ -31,9 +31,7 @@
 
 社区已有多个鸿蒙 MCP 可抄作业（配置方式、发布到 npm 的姿势）：
 
-- [harmonyos-docs-mcp](https://developer.harmonyos.cool/blog/harmonyos-docs-mcp/) — 文档检索型；
-- [harmonyos-best-practices-mcp](https://github.com/2351548518/harmonyos-best-practices-mcp) — 语料检索型（npx 即装）；
-- [harmonyos-ui-inspector-mcp](https://github.com/withwz/harmonyos-ui-inspector-mcp) — 设备操控型。
+- [鸿蒙开发者知识 MCP](https://developer.huawei.com/consumer/cn/doc/start/hosknowledgemcp-0000002664603963) — 文档检索型；
 
 ## 认领
 
