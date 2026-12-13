@@ -51,7 +51,9 @@ VERIFIED_RE = re.compile(r"<!--\s*verified:\s*(?P<verified>\d{4}-\d{2}-\d{2})\s*
 
 # 门户型链接：官方文档中心/聚合仓等被多个条目共用的入口，豁免重复检查
 def is_official_doc_url(url):
-    """官方徽章仅用于官网文档/官方中心仓明确收录的一方能力，SIG/CPF 等三方仓不算。"""
+    """官方徽章仅用于官网文档/官方中心仓明确收录的一方能力，以及确认的官方产品。"""
+    if url.rstrip("/") in OFFICIAL_PRODUCT_URLS:
+        return True
     u = urllib.parse.urlparse(url)
     host = u.netloc.lower()
     path = u.path.lower()
@@ -59,6 +61,11 @@ def is_official_doc_url(url):
         return True
     return host in {"gitcode.com", "atomgit.com", "gitee.com"} and path.startswith("/openharmony/docs")
 
+
+OFFICIAL_PRODUCT_URLS = {
+    "https://gitcode.com/openharmony-sig/deveco-code",
+    "https://gitcode.com/openharmony-sig/deveco-cli",
+}
 
 PORTAL_WHITELIST = {
     "https://developer.huawei.com/consumer/cn/doc/",

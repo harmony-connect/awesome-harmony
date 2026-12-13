@@ -1813,25 +1813,12 @@
       "verifiedAt": "2026-12-13"
     },
     {
-      "name": "BitFun",
-      "url": "https://github.com/GCWing/BitFun/tree/main",
-      "description": "开源 AI Agent 工作区与代码迁移工具，支持 HarmonyOS 原生移动端接入",
-      "chapter": "04-ai-enhancement",
-      "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "official": false,
-      "featured": false,
-      "highlights": "",
-      "gettingStarted": "",
-      "note": "",
-      "verifiedAt": "2026-12-13"
-    },
-    {
       "name": "DevEco Code",
       "url": "https://gitcode.com/openharmony-sig/deveco-code",
       "description": "OpenHarmony SIG 主导的 HarmonyOS AI Agent，支持代码生成、构建、运行、调试与知识检索",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "official": false,
+      "official": true,
       "featured": false,
       "highlights": "",
       "gettingStarted": "",
@@ -1844,7 +1831,7 @@
       "description": "面向各类 AI Agent 的 HarmonyOS 标准化接口，支持工具集、知识库和 Skills 集成",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "official": false,
+      "official": true,
       "featured": false,
       "highlights": "",
       "gettingStarted": "",
@@ -1865,9 +1852,9 @@
       "verifiedAt": "2026-11-05"
     },
     {
-      "name": "AI 三方库适配实战文章",
-      "url": "AI_articles.md",
-      "description": "按技术分类的 23 篇 AI 三方库适配实战文章",
+      "name": "BitFun",
+      "url": "https://github.com/GCWing/BitFun/tree/main",
+      "description": "开源 AI Agent 工作区与代码迁移工具，支持 HarmonyOS 原生移动端接入",
       "chapter": "04-ai-enhancement",
       "chapterTitle": "鸿蒙AI增强解决方案导航",
       "official": false,
@@ -1875,7 +1862,33 @@
       "highlights": "",
       "gettingStarted": "",
       "note": "",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "name": "鸿蒙开发者知识 MCP",
+      "url": "https://developer.huawei.com/consumer/cn/doc/start/hosknowledgemcp-0000002664603963",
+      "description": "官方知识检索 MCP，提供鸿蒙开发文档、API 参考、开发指南与最佳实践查询",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": true,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "harmony-mcp",
+      "url": "https://www.npmjs.com/package/@yujiamei/harmony-mcp",
+      "description": "将 HDC 设备自动化接入 AI 工作流，支持装包、调试和环境检查",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-09-14"
     },
     {
       "name": "鸿蒙格物市场（Matrix）",
@@ -2021,32 +2034,6 @@
       "verifiedAt": null
     },
     {
-      "name": "鸿蒙开发者知识 MCP",
-      "url": "https://developer.huawei.com/consumer/cn/doc/start/hosknowledgemcp-0000002664603963",
-      "description": "官方知识检索 MCP，提供鸿蒙开发文档、API 参考、开发指南与最佳实践查询",
-      "chapter": "04-ai-enhancement",
-      "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "official": true,
-      "featured": true,
-      "highlights": "",
-      "gettingStarted": "",
-      "note": "",
-      "verifiedAt": "2026-09-14"
-    },
-    {
-      "name": "harmony-mcp",
-      "url": "https://www.npmjs.com/package/@yujiamei/harmony-mcp",
-      "description": "将 HDC 设备自动化接入 AI 工作流，支持装包、调试和环境检查",
-      "chapter": "04-ai-enhancement",
-      "chapterTitle": "鸿蒙AI增强解决方案导航",
-      "official": false,
-      "featured": false,
-      "highlights": "",
-      "gettingStarted": "",
-      "note": "",
-      "verifiedAt": "2026-09-14"
-    },
-    {
       "name": "本仓 AI 开放索引",
       "url": "../ai-open/README.md",
       "description": "全仓条目的结构化索引与 Agent Skill 示例，可用于鸿蒙技术选型问答",
@@ -2058,6 +2045,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "AI 三方库适配实战文章",
+      "url": "AI_articles.md",
+      "description": "按技术分类的 23 篇 AI 三方库适配实战文章",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": null
     },
     {
       "name": "tpc_c_cplusplus（lycium 构建体系）",

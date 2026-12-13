@@ -23,8 +23,8 @@
 | 5 | 抓包/网络调试鸿蒙适配指引 | [02 → 调试与测试](../02-toolchain/README.md) | 🔥 P0 | 指引文档 | 🔲 待认领 |
 | 6 | Flutter/RN 插件鸿蒙化评估工具 | [03 → 总览速查后](../03-cross-platform/README.md) | 🔥 P0 | CLI 工具 | 🔲 待认领 |
 | 7 | 鸿蒙 PC 跨端适配方案梳理 | [03 → KMP/CMP 后](../03-cross-platform/README.md) | ⭐ P1 | 指引文档 | 🔲 待认领 |
-| 8 | 鸿蒙报错智能诊断 MCP | [04 → AI Native 指引](../04-ai-enhancement/README.md) | 💡 P2 | MCP Server | 🔲 待认领 |
-| 9 | AI 生成 ArkUI 质量评测基准 | [04 → AI Native 指引](../04-ai-enhancement/README.md) | 💡 P2 | 评测集 | 🔲 待认领 |
+| 8 | 鸿蒙报错智能诊断 MCP | [04 → MCP 服务](../04-ai-enhancement/README.md) | 💡 P2 | MCP Server | 🔲 待认领 |
+| 9 | AI 生成 ArkUI 质量评测基准 | [04 → Skill / 流程资产](../04-ai-enhancement/README.md) | 💡 P2 | 评测集 | 🔲 待认领 |
 | 10 | Android/iOS 存量资产评估工具 | [05 → 跨平台插件映射](../05-asset-reuse/README.md) | 🔥 P0 | CLI/插件 | 🔲 待认领 |
 | 11 | JS 库鸿蒙兼容性对照表 | [05 → JS/TS 库复用](../05-asset-reuse/README.md) | 🔥 P0 | 数据集 | 🔲 待认领 |
 | 12 | i18n 资源批量转换工具 | [05 → 跨平台插件映射](../05-asset-reuse/README.md) | ⭐ P1 | CLI 工具 | 🔲 待认领 |
