@@ -19,11 +19,11 @@
 
 ### 编译打包	
 
-- [fluttertpc_flutter_jsbridge_plugin](	https://atomgit.com/CPF-Flutter/fluttertpc_flutter_jsbridge_plugin)：JS与Flutter桥接
+- [fluttertpc_flutter_jsbridge_plugin](https://atomgit.com/CPF-Flutter/fluttertpc_flutter_jsbridge_plugin)：JS与Flutter桥接
 
 ### 窗口管理
 
-- [fluttertpc_window_manager_plus](	https://atomgit.com/CPF-Flutter/fluttertpc_window_manager_plus)：窗口管理器增强版
+- [fluttertpc_window_manager_plus](https://atomgit.com/CPF-Flutter/fluttertpc_window_manager_plus)：窗口管理器增强版
 
 ### 地图与定位
 
