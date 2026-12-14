@@ -6,11 +6,12 @@
 """
 import json
 import re
-from datetime import date
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "ai-open" / "catalog.json"
+COMMIT_DATE = subprocess.check_output(["git", "log", "-1", "--format=%cs"], cwd=ROOT, text=True).strip()
 CHAPTER_FILES = sorted(ROOT.glob("0*/README.md"))
 
 CHAPTER_TITLES = {
@@ -130,7 +131,7 @@ for f in CHAPTER_FILES:
 
 catalog = {
     "schema": "awesome-harmony/catalog@2",
-    "generatedAt": date.today().isoformat(),
+    "generatedAt": COMMIT_DATE,
     "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
     "entryCount": len(entries),
     "wantedCount": len(wanted),
