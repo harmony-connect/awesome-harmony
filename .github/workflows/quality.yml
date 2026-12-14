@@ -38,6 +38,7 @@ jobs:
           if report.exists():
               for line in report.read_text(encoding="utf-8").splitlines():
                   if "http" in line and re.search(r"ERR|TIMEOUT|\[[45]\d\d\]", line, re.I):
+                      line = re.sub(r"<(https?://[^>]+)>", r"\1", line)
                       message = line.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
                       print(f"::error::{message}")
           PY
