@@ -267,7 +267,7 @@
     },
     {
       "name": "ibest-orm",
-      "url": "https://ibest-orm.ibestservices.com/guide/home/",
+      "url": "https://github.com/ibestservices/ibest-orm",
       "description": "轻量级 ORM，支持实体映射、关联查询、事务与自动迁移",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
@@ -276,7 +276,7 @@
       "highlights": "",
       "gettingStarted": "",
       "note": "",
-      "verifiedAt": "2026-09-14"
+      "verifiedAt": "2026-12-14"
     },
     {
       "name": "Preferences / RelationalStore",
@@ -540,7 +540,7 @@
     },
     {
       "name": "ucharts",
-      "url": "https://ibestui.ibestservices.com/guide/home/",
+      "url": "https://github.com/ibestservices/ibest-ui",
       "description": "IBest 生态图表库，支持常用图表与主题定制",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
@@ -549,7 +549,7 @@
       "highlights": "",
       "gettingStarted": "",
       "note": "",
-      "verifiedAt": "2026-09-14"
+      "verifiedAt": "2026-12-14"
     },
     {
       "name": "ImageEdit",

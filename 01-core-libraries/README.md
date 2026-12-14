@@ -42,7 +42,7 @@
 ## 存储
 
 - 🌟 [MMKV](https://github.com/Tencent/MMKV) - 腾讯 MMKV 键值存储库，基于 mmap，支持多进程与并发读写
-- [ibest-orm](https://ibest-orm.ibestservices.com/guide/home/) - 轻量级 ORM，支持实体映射、关联查询、事务与自动迁移 <!-- verified: 2026-09-14 -->
+- [ibest-orm](https://github.com/ibestservices/ibest-orm) - 轻量级 ORM，支持实体映射、关联查询、事务与自动迁移 <!-- verified: 2026-12-14 -->
 - [Preferences / RelationalStore](https://developer.huawei.com/consumer/cn/doc/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 官方键值与关系型存储接口，分别适用于轻量配置和结构化数据 <!-- verified: 2026-09-14 -->
 - [dataorm](https://atomgit.com/CPF-ApplicationTPC/ohos_dataorm) - OpenHarmony 对象关系映射库，简化数据库操作
 - [disklrucache](https://atomgit.com/CPF-ApplicationTPC/ohos_disklrucache) - 磁盘 LRU 缓存库，支持容量控制与并发安全
@@ -80,7 +80,7 @@
 ## 图表与数据可视化
 
 - 🌟 [MPChart](https://gitcode.com/CPF-ApplicationTPC/ohos_mpchart) - MPAndroidChart 的鸿蒙移植版，支持折线、柱状、饼图、K 线等图表 <!-- verified: 2026-09-14 -->
-- [ucharts](https://ibestui.ibestservices.com/guide/home/) - IBest 生态图表库，支持常用图表与主题定制 <!-- verified: 2026-09-14 -->
+- [ucharts](https://github.com/ibestservices/ibest-ui) - IBest 生态图表库，支持常用图表与主题定制 <!-- verified: 2026-12-14 -->
 
 - [ImageEdit](https://gitee.com/openharmony-tpc-incubate/photo-deal-demo) - 鸿蒙 ArkTS 图片编辑组件，提供画板、马赛克、裁剪和文字编辑能力 <!-- verified: 2026-12-13 -->
 
