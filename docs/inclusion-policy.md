@@ -56,7 +56,7 @@
 每条只保留名称、链接和一句话简介：
 
 ```markdown
-- 🌟 [条目名称](https://一手来源链接) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 一句话说明核心功能与适用场景 <!-- verified: YYYY-MM-DD -->
+- 🌟 [条目名称](https://example.com/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 一句话说明核心功能与适用场景 <!-- verified: YYYY-MM-DD -->
 ```
 
 具体要求：
