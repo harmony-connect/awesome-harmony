@@ -14,6 +14,7 @@
 - [Naily's ArkTS Support](https://github.com/ohosvscode/arkTS) - VSCode ArkTS 插件，提供代码补全、跳转和 codelinter 诊断
 
 - [PageSpy](https://gitee.com/pagespy/page-spy-web) - 支持鸿蒙应用的远程调试平台，可查看日志、网络请求与存储变化 <!-- verified: 2026-12-13 -->
+- 🌟 [QualLens 质镜](https://atomgit.com/qq_44924880/ohmate-arkui-quality) - 在 DevEco Studio 或命令行扫描 ArkUI 代码，结合应用内调试定位故障 <!-- verified: 2026-12-24 -->
 
 ## 调试与测试
 
@@ -25,6 +26,9 @@
 - [FFI-MemGraph](https://gitcode.com/OpenHarmonyToolkitsPlaza/FFI-MemGraph) - 面向 ArkTS/Kotlin 跨语言场景的离线内存引用分析工具 <!-- verified: 2026-12-13 -->
 
 - [BTrace](https://github.com/bytedance/btrace/) - 字节跳动开源的高性能 Trace 采集工具，支持 OpenHarmony 性能分析 <!-- verified: 2026-12-13 -->
+- 🌟 [maestro_harmonyos](https://atomgit.com/qq_15502821/maestro_harmonyos) - 在鸿蒙真机和模拟器上执行 Maestro YAML 测试，支持命令行和 MCP 调用 <!-- verified: 2026-12-24 -->
+- 🌟 [maestro-harmonyos](https://atomgit.com/HarmonyPandaWorkshop/maestro-harmonyos) - 在 VS Code 中录制和回放鸿蒙 UI 测试，生成带截图和录像的运行报告 <!-- verified: 2026-12-24 -->
+- 🌟 [harmony-ui-walker](https://atomgit.com/weixin_50077637/harmony-ui-walker) - 无需应用源码即可自动遍历鸿蒙应用界面，识别可操作控件并统计页面覆盖率 <!-- verified: 2026-12-24 -->
 
 - 🧩 CI/CD 流水线最佳实践套件：包含签名管理、hvigor 无头构建和 AGC 上传的鸿蒙 CI/CD 模板（[认领](../wanted/README.md) #4）
 - 🧩 抓包/网络调试鸿蒙适配指引：覆盖证书安装、代理配置和常见失败场景的鸿蒙抓包与网络调试指引（[认领](../wanted/README.md) #5）

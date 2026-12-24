@@ -12,6 +12,13 @@
 - [CEF 资源汇总](https://gitcode.com/openharmony-tpc/chromium_cef) - CEF 入门指南与源码资源
 - [Servo](https://github.com/servo/servo) - Rust 浏览器引擎，支持 64-bit OpenHarmony，可作为 PC 与嵌入式 Web 渲染底座
 
+## Electron 桥接与 Tauri 迁移
+
+- 🌟 [Electron ArkTS Bridge Kit](https://atomgit.com/he-nan/electron-arkts-bridge-kit) - 为鸿蒙 Electron 工程接入 ArkTS，支持同步调用、异步调用和事件推送 <!-- verified: 2026-12-24 -->
+- 🌟 [ArkSpan](https://atomgit.com/mumu_xsy/ArkSpan) - 让 Electron 与 ArkTS 双向调用，支持请求超时与取消，无需手写 C++ <!-- verified: 2026-12-24 -->
+- 🌟 [tauri2harmony](https://atomgit.com/lqjmac/OHOS_Tauri) - 将 Tauri 2 应用迁移到鸿蒙 PC 的智能体技能，支持代码改写、构建和真机验证 <!-- verified: 2026-12-24 -->
+- 🌟 [灵渠（Lingqu）](https://atomgit.com/qq8864/lingqu) - 通过图形界面将 Tauri 应用迁移到鸿蒙 PC，查看构建和部署结果并导出报告 <!-- verified: 2026-12-24 -->
+
 ## C / C++
 
 - [Ubuntu 环境鸿蒙 PC 三方库交叉编译](https://blog.csdn.net/zl392321162/article/details/159284760) - 在 Ubuntu 中搭建鸿蒙 PC 三方库交叉编译环境
@@ -46,6 +53,8 @@
 - [Python 三方库仓](https://gitcode.com/OpenHarmonyPCDeveloper/Python_Package_For_HarmonyOS) - 通过代码 Agent 迁移 Python 三方库到鸿蒙
 - [Python 三方库鸿蒙化及贡献指南](https://gitcode.com/OpenHarmonyPCDeveloper/docs/blob/main/contribute/adapter-guide/python%20%E4%B8%89%E6%96%B9%E5%BA%93%E9%B8%BF%E8%92%99%E5%8C%96%E5%8F%8A%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97.md) - Python 三方库获取、使用与贡献流程
 
+- 🌟 [pycompat-scan（PTH）](https://atomgit.com/wangdanhui/PTH) - 在鸿蒙 PC 与其他平台运行相同的 Python 三方库测试，对比返回值和异常 <!-- verified: 2026-12-24 -->
+
 ## Rust
 
 - [Rust 三方库交叉编译指导](https://gitcode.com/OpenHarmonyPCDeveloper/rust/blob/main/docs/cross-compilation/README.md) - OpenHarmony Rust 交叉编译指南
@@ -64,3 +73,4 @@
 - [鸿蒙 PC 开发编程工具盘点](https://github.com/awesome-HarmonyOS-dev/awesome-harmonyOS) - 鸿蒙 PC 开发编程工具盘点，覆盖开发指南、IDE、AI 工具与效率工具 <!-- verified: 2026-12-13 -->
 
 - [鸿蒙电脑开源应用汇总](https://gitcode.com/OpenHarmonyPCDeveloper/docs/blob/main/aggregate/%E3%80%90%E9%B8%BF%E8%92%99PC%E5%BC%80%E6%BA%90%E5%BA%94%E7%94%A8%E3%80%91%E5%BC%80%E6%BA%90%E5%BA%94%E7%94%A8%E6%B1%87%E6%80%BB.md) - 社区鸿蒙 PC 开源软件与项目汇总
+- 🌟 [易调（Bruno for HarmonyOS PC）](https://atomgit.com/JaneConan/bruno4HarmonyOS) - 鸿蒙 PC 版 API 调试客户端，兼容 Bruno 的 .bru 集合，支持 Git 协作 <!-- verified: 2026-12-24 -->
