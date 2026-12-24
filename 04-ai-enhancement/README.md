@@ -8,6 +8,8 @@
 - [DevEco CLI](https://gitcode.com/openharmony-sig/deveco-cli) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 面向各类 AI Agent 的 HarmonyOS 标准化接口，支持工具集、知识库和 Skills 集成
 - [HarmonyOS开发助手](https://developer.huawei.com/consumer/cn/doc/start/hosdevassistant-intro-0000002588328126?ha_source=awesome) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 面向 HarmonyOS 应用和元服务开发的官方 AI 插件 <!-- verified: 2026-11-05 -->
 - [BitFun](https://github.com/GCWing/BitFun/tree/main) - 开源 AI Agent 工作区与代码迁移工具，支持 HarmonyOS 原生移动端接入 <!-- verified: 2026-12-13 -->
+- 🌟 [鸿图智绘（harmony-draw-agent）](https://atomgit.com/gcw_7gdXzeEN/harmony-draw-agent) - 根据需求描述或鸿蒙工程源码生成可编辑的 draw.io 架构图、流程图和时序图 <!-- verified: 2026-12-24 -->
+- 🌟 [HarmonyAIDraw](https://atomgit.com/Jiangbing321/HarmonyAIDraw) - 从鸿蒙工程生成流程图和 UML 图，也可将图转为 ArkTS 代码并编译检查 <!-- verified: 2026-12-24 -->
 
 ## MCP 服务（给 AI 助手接上鸿蒙）
 
@@ -35,6 +37,8 @@
 ## Skill / 流程资产
 
 - 🌟 [本仓 AI 开放索引](../ai-open/README.md) - 全仓条目的结构化索引与 Agent Skill 示例，可用于鸿蒙技术选型问答 <!-- verified: 2026-09-14 -->
+- 🌟 [flutter-ohos-skills](https://atomgit.com/Gitxiaozhu-oss/flutter-ohos-skills) - 辅助 Flutter 工程迁移到鸿蒙，涵盖插件桥接、构建签名和真机调试 <!-- verified: 2026-12-24 -->
+- 🌟 [flutter-ohos-expert-agent](https://atomgit.com/zacksleo/flutter-ohos-expert-agent) - 分析 Flutter 插件依赖，为鸿蒙迁移选择替代库或生成桥接代码 <!-- verified: 2026-12-24 -->
 
 - 🧩 AI 生成 ArkUI 的质量评测基准：评估 AI 生成 ArkUI 代码的可编译率与规范符合度的公开评测集（[认领](../wanted/README.md) #9）
 ## AI 三方库适配实战文章

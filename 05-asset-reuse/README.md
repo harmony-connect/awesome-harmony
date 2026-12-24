@@ -24,6 +24,12 @@
 
 - 🌟 [FinClip](https://www.finclip.com/) - 小程序容器与业务热更新方案，适用于原生应用集成小程序业务层 <!-- verified: 2026-09-14 -->
 
+## Android 应用迁移与界面对比
+
+- 🌟 [ArchTrace](https://atomgit.com/same4869/ArchTrace) - 从 Android 源码提取页面、控件及跳转关系，生成 OpenHarmony 工程骨架 <!-- verified: 2026-12-24 -->
+- 🌟 [AtCH-UICompare](https://atomgit.com/x2CJHarmony/AtCH-UICompare/tree/dev) - 离线比对 Android 与鸿蒙页面的控件树和截图，定位差异并生成 ArkUI 修复建议 <!-- verified: 2026-12-24 -->
+- 🌟 [pcp（android-harmony-page-compare）](https://atomgit.com/kirkWang/android-harmony-page-compare) - 自动配对 Android 与鸿蒙页面，比较布局、文案和视觉差异，在 HTML 报告中标出差异控件 <!-- verified: 2026-12-24 -->
+
 ## 跨平台插件映射
 
 - [CPF-Flutter 适配清单](https://gitcode.com/CPF-Flutter) - Flutter 插件 → 鸿蒙适配版的版本映射总表，迁移评估第一步查它 <!-- verified: 2026-09-14 -->

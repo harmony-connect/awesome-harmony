@@ -70,6 +70,8 @@
 - [vlayout](https://atomgit.com/CPF-ApplicationTPC/ohos_vlayout) - 虚拟布局库，用于构建复杂列表与网格布局 <!-- verified: 2026-09-14 -->
 
 - [HarmonyOSDialog](https://github.com/AbnerMing888/HarmonyOsDialog) - 便捷的鸿蒙弹窗组件，支持多种内置样式与自定义内容 <!-- verified: 2026-12-13 -->
+- 🌟 [@luvi/lv-markdown-in](https://atomgit.com/weixin_44640245/lv-markdown-in) - 鸿蒙原生 Markdown 组件，支持公式、Mermaid 图表和长文按需渲染 <!-- verified: 2026-12-24 -->
+- 🌟 [ArkMark](https://atomgit.com/QZRuoCheng/ArkMark) - 用 ArkUI 原生组件流式渲染 Markdown，支持表格和代码高亮 <!-- verified: 2026-12-24 -->
 
 ## 弹窗
 

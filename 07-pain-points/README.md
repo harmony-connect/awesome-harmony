@@ -5,6 +5,7 @@
 ## 一多开发（一次开发，多端部署）
 
 - [一多开发官方指南](https://developer.huawei.com/consumer/cn/doc/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 断点、栅格、响应式布局的系统打法，先读官方再打补丁 <!-- verified: 2026-09-14 -->
+- 🌟 [arkui-adapt-check](https://atomgit.com/youlanjihua/arkui-adapt-check) - 对比折叠或旋转前后的鸿蒙页面，检测文字截断、控件遮挡和越界并导出标注报告 <!-- verified: 2026-12-24 -->
 
 - 🧩 一多场景三方组件方案：覆盖折叠屏悬停、PC 键鼠和平板双栏等一多场景的组件方案（[认领](../wanted/README.md) #15）
 

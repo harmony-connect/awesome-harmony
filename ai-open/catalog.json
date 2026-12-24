@@ -1,8 +1,8 @@
 {
   "schema": "awesome-harmony/catalog@2",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-24",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 207,
+  "entryCount": 229,
   "wantedCount": 19,
   "entries": [
     {
@@ -485,6 +485,32 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "name": "@luvi/lv-markdown-in",
+      "url": "https://atomgit.com/weixin_44640245/lv-markdown-in",
+      "description": "鸿蒙原生 Markdown 组件，支持公式、Mermaid 图表和长文按需渲染",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "ArkMark",
+      "url": "https://atomgit.com/QZRuoCheng/ArkMark",
+      "description": "用 ArkUI 原生组件流式渲染 Markdown，支持表格和代码高亮",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
     },
     {
       "name": "harmony-dialog",
@@ -1436,6 +1462,19 @@
       "verifiedAt": "2026-12-13"
     },
     {
+      "name": "QualLens 质镜",
+      "url": "https://atomgit.com/qq_44924880/ohmate-arkui-quality",
+      "description": "在 DevEco Studio 或命令行扫描 ArkUI 代码，结合应用内调试定位故障",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
       "name": "hdc",
       "url": "https://gitcode.com/openharmony/docs",
       "description": "鸿蒙设备连接与调试工具，支持日志、文件传输和设备管理",
@@ -1512,6 +1551,45 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "name": "maestro_harmonyos",
+      "url": "https://atomgit.com/qq_15502821/maestro_harmonyos",
+      "description": "在鸿蒙真机和模拟器上执行 Maestro YAML 测试，支持命令行和 MCP 调用",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "maestro-harmonyos",
+      "url": "https://atomgit.com/HarmonyPandaWorkshop/maestro-harmonyos",
+      "description": "在 VS Code 中录制和回放鸿蒙 UI 测试，生成带截图和录像的运行报告",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "harmony-ui-walker",
+      "url": "https://atomgit.com/weixin_50077637/harmony-ui-walker",
+      "description": "无需应用源码即可自动遍历鸿蒙应用界面，识别可操作控件并统计页面覆盖率",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
     },
     {
       "name": "DevEco Profiler",
@@ -1668,6 +1746,32 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "uni-harmony-kit",
+      "url": "https://atomgit.com/lijincheng2022/HarmonyOS-uniapp-plugins",
+      "description": "为 uni-app 提供鸿蒙 UTS 插件，支持华为账号登录、文字识别和应用内支付",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "HarmonyOS-class2",
+      "url": "https://atomgit.com/Charliezslyq/HarmonyOS-class2",
+      "description": "为 uni-app 封装鸿蒙文字识别、语音合成等能力，提供接口可用性检测和示例页面",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
     },
     {
       "name": "uni-app x 鸿蒙版",
@@ -1865,6 +1969,32 @@
       "verifiedAt": "2026-12-13"
     },
     {
+      "name": "鸿图智绘（harmony-draw-agent）",
+      "url": "https://atomgit.com/gcw_7gdXzeEN/harmony-draw-agent",
+      "description": "根据需求描述或鸿蒙工程源码生成可编辑的 draw.io 架构图、流程图和时序图",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "HarmonyAIDraw",
+      "url": "https://atomgit.com/Jiangbing321/HarmonyAIDraw",
+      "description": "从鸿蒙工程生成流程图和 UML 图，也可将图转为 ArkTS 代码并编译检查",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
       "name": "鸿蒙开发者知识 MCP",
       "url": "https://developer.huawei.com/consumer/cn/doc/start/hosknowledgemcp-0000002664603963",
       "description": "官方知识检索 MCP，提供鸿蒙开发文档、API 参考、开发指南与最佳实践查询",
@@ -2047,6 +2177,32 @@
       "verifiedAt": "2026-09-14"
     },
     {
+      "name": "flutter-ohos-skills",
+      "url": "https://atomgit.com/Gitxiaozhu-oss/flutter-ohos-skills",
+      "description": "辅助 Flutter 工程迁移到鸿蒙，涵盖插件桥接、构建签名和真机调试",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "flutter-ohos-expert-agent",
+      "url": "https://atomgit.com/zacksleo/flutter-ohos-expert-agent",
+      "description": "分析 Flutter 插件依赖，为鸿蒙迁移选择替代库或生成桥接代码",
+      "chapter": "04-ai-enhancement",
+      "chapterTitle": "鸿蒙AI增强解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
       "name": "AI 三方库适配实战文章",
       "url": "AI_articles.md",
       "description": "按技术分类的 23 篇 AI 三方库适配实战文章",
@@ -2164,6 +2320,45 @@
       "verifiedAt": "2026-09-14"
     },
     {
+      "name": "ArchTrace",
+      "url": "https://atomgit.com/same4869/ArchTrace",
+      "description": "从 Android 源码提取页面、控件及跳转关系，生成 OpenHarmony 工程骨架",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "AtCH-UICompare",
+      "url": "https://atomgit.com/x2CJHarmony/AtCH-UICompare/tree/dev",
+      "description": "离线比对 Android 与鸿蒙页面的控件树和截图，定位差异并生成 ArkUI 修复建议",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "pcp（android-harmony-page-compare）",
+      "url": "https://atomgit.com/kirkWang/android-harmony-page-compare",
+      "description": "自动配对 Android 与鸿蒙页面，比较布局、文案和视觉差异，在 HTML 报告中标出差异控件",
+      "chapter": "05-asset-reuse",
+      "chapterTitle": "资产复用解决方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
       "name": "CPF-Flutter 适配清单",
       "url": "https://gitcode.com/CPF-Flutter",
       "description": "Flutter 插件 → 鸿蒙适配版的版本映射总表，迁移评估第一步查它",
@@ -2279,6 +2474,58 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": null
+    },
+    {
+      "name": "Electron ArkTS Bridge Kit",
+      "url": "https://atomgit.com/he-nan/electron-arkts-bridge-kit",
+      "description": "为鸿蒙 Electron 工程接入 ArkTS，支持同步调用、异步调用和事件推送",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "ArkSpan",
+      "url": "https://atomgit.com/mumu_xsy/ArkSpan",
+      "description": "让 Electron 与 ArkTS 双向调用，支持请求超时与取消，无需手写 C++",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "tauri2harmony",
+      "url": "https://atomgit.com/lqjmac/OHOS_Tauri",
+      "description": "将 Tauri 2 应用迁移到鸿蒙 PC 的智能体技能，支持代码改写、构建和真机验证",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "name": "灵渠（Lingqu）",
+      "url": "https://atomgit.com/qq8864/lingqu",
+      "description": "通过图形界面将 Tauri 应用迁移到鸿蒙 PC，查看构建和部署结果并导出报告",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
     },
     {
       "name": "Ubuntu 环境鸿蒙 PC 三方库交叉编译",
@@ -2528,6 +2775,19 @@
       "verifiedAt": null
     },
     {
+      "name": "pycompat-scan（PTH）",
+      "url": "https://atomgit.com/wangdanhui/PTH",
+      "description": "在鸿蒙 PC 与其他平台运行相同的 Python 三方库测试，对比返回值和异常",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
       "name": "Rust 三方库交叉编译指导",
       "url": "https://gitcode.com/OpenHarmonyPCDeveloper/rust/blob/main/docs/cross-compilation/README.md",
       "description": "OpenHarmony Rust 交叉编译指南",
@@ -2619,6 +2879,19 @@
       "verifiedAt": null
     },
     {
+      "name": "易调（Bruno for HarmonyOS PC）",
+      "url": "https://atomgit.com/JaneConan/bruno4HarmonyOS",
+      "description": "鸿蒙 PC 版 API 调试客户端，兼容 Bruno 的 .bru 集合，支持 Git 协作",
+      "chapter": "06-pc-dev-resources",
+      "chapterTitle": "PC 开发资源导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
+    },
+    {
       "name": "一多开发官方指南",
       "url": "https://developer.huawei.com/consumer/cn/doc/",
       "description": "断点、栅格、响应式布局的系统打法，先读官方再打补丁",
@@ -2630,6 +2903,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "arkui-adapt-check",
+      "url": "https://atomgit.com/youlanjihua/arkui-adapt-check",
+      "description": "对比折叠或旋转前后的鸿蒙页面，检测文字截断、控件遮挡和越界并导出标注报告",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "official": false,
+      "featured": true,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-24"
     },
     {
       "name": "跨设备流转官方指南",

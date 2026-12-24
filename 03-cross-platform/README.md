@@ -31,6 +31,11 @@
 
 - 🌟 [Taro on HarmonyOS](https://github.com/NervJS/taro) - 京东开源的 C-API 版本，支持使用 React DSL 开发鸿蒙页面 <!-- verified: 2026-09-14 -->
 
+## uni-app 插件
+
+- 🌟 [uni-harmony-kit](https://atomgit.com/lijincheng2022/HarmonyOS-uniapp-plugins) - 为 uni-app 提供鸿蒙 UTS 插件，支持华为账号登录、文字识别和应用内支付 <!-- verified: 2026-12-24 -->
+- 🌟 [HarmonyOS-class2](https://atomgit.com/Charliezslyq/HarmonyOS-class2) - 为 uni-app 封装鸿蒙文字识别、语音合成等能力，提供接口可用性检测和示例页面 <!-- verified: 2026-12-24 -->
+
 ## uni-app x
 
 - 🌟 [uni-app x 鸿蒙版](https://doc.dcloud.net.cn/uni-app-x/app-harmony/) - DCloud 官方跨端方案，支持 UTS 编译为 ArkTS 原生代码 <!-- verified: 2026-09-14 -->
