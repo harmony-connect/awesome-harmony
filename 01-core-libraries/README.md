@@ -362,7 +362,7 @@
 - [ohos_onnxruntime](https://atomgit.com/CPF-ApplicationTPC/ohos_onnxruntime) - ONNX Runtime 鸿蒙适配版，支持模型推理和硬件加速
 
 - [log4a](https://gitee.com/ericple/log4a) - 支持装饰器埋点、文件输出、线程管理与日志加密的鸿蒙日志库 <!-- verified: 2026-12-13 -->
-- [A2UIRender](https://atomgit.com/GenerativeUI/A2UIRender) - 用 ArkUI 渲染 A2UI 消息，按 JSON 指令创建和更新界面 <!-- verified: 2026-12-29 -->
+- [A2UIRender](https://atomgit.com/GenerativeUI/A2UIRender) - `@arkui-genius/genui` 在 ArkUI 中渲染 A2UI 消息（API 20+） <!-- verified: 2026-12-29 -->
 - [Handkeypoint](https://atomgit.com/MakerStudio/Handkeypoint) - 检测手部的21个关节点，支持手势识别 <!-- verified: 2026-12-29 -->
 - [agent-protocol](https://github.com/openJiuwen-ai/agent-protocol) - 用 ArkTS 创建、签发和验证 A4P 支付意图，记录授权范围内的订单执行状态 <!-- verified: 2026-12-29 -->
 
