@@ -2,7 +2,7 @@
   "schema": "awesome-harmony/catalog@2",
   "generatedAt": "2026-12-29",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 309,
+  "entryCount": 311,
   "wantedCount": 19,
   "entries": [
     {
@@ -2218,7 +2218,7 @@
     {
       "name": "Flutter 实战文章",
       "url": "Flutter_articles.md",
-      "description": "按技术分类的 40 篇 Flutter 鸿蒙开发实战文章",
+      "description": "按技术分类的 123 篇 Flutter 鸿蒙开发实战文章",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
       "official": false,
@@ -2257,7 +2257,7 @@
     {
       "name": "React Native 实战文章",
       "url": "RN_articles.md",
-      "description": "按技术分类的 46 篇 React Native 鸿蒙开发实战文章",
+      "description": "按技术分类的 55 篇 React Native 鸿蒙开发实战文章",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
       "official": false,
@@ -2310,6 +2310,19 @@
       "name": "uni-app 三方库清单",
       "url": "UniApp_ThirdpartyLibrarites.md",
       "description": "覆盖 UI 组件、移动应用开发和列表分页的 uni-app 鸿蒙三方库",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "uni-app 实战文章",
+      "url": "UniApp_articles.md",
+      "description": "3 篇，涵盖迁移与适配、应用开发实践",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
       "official": false,
@@ -2439,7 +2452,7 @@
     {
       "name": "KMP/CMP 实战文章",
       "url": "KMP_CMP_articles.md",
-      "description": "按技术分类的 32 篇 KMP/CMP 鸿蒙开发实战文章",
+      "description": "按技术分类的 35 篇 KMP/CMP 鸿蒙开发实战文章",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
       "official": false,
@@ -2518,6 +2531,19 @@
       "name": "sonicloud_opensdk",
       "url": "https://github.com/SonicloudTech/sonicloud_opensdk",
       "description": "演示如何接入低功耗蓝牙录音设备",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "跨平台通用实战文章",
+      "url": "General_articles.md",
+      "description": "2 篇，比较跨平台框架架构与鸿蒙迁移路线",
       "chapter": "03-cross-platform",
       "chapterTitle": "跨平台框架解决方案导航",
       "official": false,

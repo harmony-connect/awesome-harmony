@@ -19,13 +19,13 @@
 - 🌟 [Flutter for OpenHarmony（flutter_flutter）](https://gitcode.com/openharmony-sig/flutter_flutter) - OpenHarmony SIG 共建的 Flutter 鸿蒙分支，支持 `flutter build hap` 出包 <!-- verified: 2026-09-14 -->
 - [CPF-Flutter 社区](https://gitcode.com/CPF-Flutter) - Flutter 三方库鸿蒙化社区，提供大量插件适配与映射清单
 - [Flutter 三方库清单](Flutter_ThirdpartyLibrarites.md) - 覆盖 UI、安全、工具等分类的 Flutter 鸿蒙三方库
-- [Flutter 实战文章](Flutter_articles.md) - 按技术分类的 40 篇 Flutter 鸿蒙开发实战文章
+- [Flutter 实战文章](Flutter_articles.md) - 按技术分类的 123 篇 Flutter 鸿蒙开发实战文章
 
 ## React Native
 
 - 🌟 [RNOH（React Native for OpenHarmony）](https://atomgit.com/openharmony-sig) - 华为主导的 RN 鸿蒙适配层，支持 Fabric 新架构原生渲染
 - [RN 三方库清单](RN_ThirdpartyLibrarites.md) - 覆盖 UI、安全、工具等分类的 RN 鸿蒙三方库
-- [React Native 实战文章](RN_articles.md) - 按技术分类的 46 篇 React Native 鸿蒙开发实战文章
+- [React Native 实战文章](RN_articles.md) - 按技术分类的 55 篇 React Native 鸿蒙开发实战文章
 
 ## Taro
 
@@ -36,6 +36,7 @@
 - 🌟 [uni-harmony-kit](https://atomgit.com/lijincheng2022/HarmonyOS-uniapp-plugins) - 为 uni-app 提供鸿蒙 UTS 插件，支持华为账号登录、文字识别和应用内支付 <!-- verified: 2026-12-24 -->
 - 🌟 [HarmonyOS-class2](https://atomgit.com/Charliezslyq/HarmonyOS-class2) - 为 uni-app 封装鸿蒙文字识别、语音合成等能力，提供接口可用性检测和示例页面 <!-- verified: 2026-12-24 -->
 - [uni-app 三方库清单](UniApp_ThirdpartyLibrarites.md) - 覆盖 UI 组件、移动应用开发和列表分页的 uni-app 鸿蒙三方库 <!-- verified: 2026-12-29 -->
+- [uni-app 实战文章](UniApp_articles.md) - 3 篇，涵盖迁移与适配、应用开发实践 <!-- verified: 2026-12-29 -->
 
 ## uni-app x
 
@@ -59,7 +60,7 @@ KMP/CMP 暂无 JetBrains 官方鸿蒙 target。以下内容用于逻辑层复用
 - [Kotlin-OHOS](https://github.com/zxystd) - 社区探索的 OpenHarmony Kotlin/Native target 适配项目 <!-- verified: 2026-09-14 -->
 - [KuiklyUI](https://github.com/Tencent-TDS/KuiklyUI) - 腾讯开源的 Kotlin 跨端 UI 框架，可结合 Kotlin 与 ArkTS 桥接探索鸿蒙化
 - [KMP/CMP 三方库清单](KMP_CMP_ThirdpartyLibrarites.md) - 覆盖 UI、图片媒体和工具等分类的 KMP/CMP 鸿蒙三方库
-- [KMP/CMP 实战文章](KMP_CMP_articles.md) - 按技术分类的 32 篇 KMP/CMP 鸿蒙开发实战文章
+- [KMP/CMP 实战文章](KMP_CMP_articles.md) - 按技术分类的 35 篇 KMP/CMP 鸿蒙开发实战文章
 - [国内 KMP 实践案例集](https://github.com/xiaobailong24/kmp-case-studies-cn) - 国内团队 KMP 鸿蒙落地经验汇总 <!-- verified: 2026-09-14 -->
 
 - 🧩 鸿蒙 PC 跨端适配方案梳理：覆盖窗口管理、键鼠交互和 2in1 形态的鸿蒙 PC 跨端适配方案（[认领](../wanted/README.md) #7）
@@ -80,6 +81,10 @@ KMP/CMP 暂无 JetBrains 官方鸿蒙 target。以下内容用于逻辑层复用
 
 - [MobileIMSDK](https://github.com/JackJiang2011/MobileIMSDK) - 封装多平台即时通信连接与消息传输 <!-- verified: 2026-12-29 -->
 - [sonicloud_opensdk](https://github.com/SonicloudTech/sonicloud_opensdk) - 演示如何接入低功耗蓝牙录音设备 <!-- verified: 2026-12-29 -->
+
+## 跨平台选型与迁移
+
+- [跨平台通用实战文章](General_articles.md) - 2 篇，比较跨平台框架架构与鸿蒙迁移路线 <!-- verified: 2026-12-29 -->
 
 ---
 
