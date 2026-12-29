@@ -2,7 +2,7 @@
   "schema": "awesome-harmony/catalog@2",
   "generatedAt": "2026-12-29",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 252,
+  "entryCount": 269,
   "wantedCount": 19,
   "entries": [
     {
@@ -69,6 +69,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "name": "关键库与应用开发实战文章",
+      "url": "Core_articles.md",
+      "description": "50 篇，涵盖 ArkUI 组件、数据存储、网络通信和多设备适配",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
     },
     {
       "name": "HMRouter",
