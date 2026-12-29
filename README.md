@@ -17,6 +17,7 @@ HarmonyOS / OpenHarmony 开发资源索引，按能力域组织，并定期核�
 | **05 资产复用导航** | C/C++、JS/TS、设计稿和小程序等存量资产的迁移与复用 | [05-asset-reuse](05-asset-reuse/README.md) |
 | **06 PC 开发资源导航** | Electron、Qt、语言运行时及 PC 开发工具 | [06-pc-dev-resources](06-pc-dev-resources/README.md) |
 | **07 痛点专项导航** | 一多、流转、跨应用通信、动态化、WebView、后台任务与性能 | [07-pain-points](07-pain-points/README.md) |
+| **08 热门安卓库鸿蒙替代方案** | 安卓开源热门常用库鸿蒙替代方案合集 | [08-android-library-alternatives](08-android-library-alternatives/README.md) |
 | **🧩 留白招募总榜** | 生态缺口、分级与认领状态 | [wanted](wanted/README.md) |
 | **🤖 AI 开放资产** | 结构化 catalog、Agent Skill 与 MCP 资料 | [ai-open](ai-open/README.md) |
 
