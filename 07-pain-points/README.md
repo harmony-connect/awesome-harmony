@@ -12,6 +12,7 @@
 ## 跨设备流转
 
 - [跨设备流转官方指南](https://developer.huawei.com/consumer/cn/doc/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 跨端迁移与协同的系统能力入口（continuation / 分布式） <!-- verified: 2026-09-14 -->
+- [HandySend](https://atomgit.com/springtwr/HandySend) - 支持鸿蒙设备通过LocalSend和互传联盟协议传输文件 <!-- verified: 2026-12-29 -->
 
 - 🧩 流转场景工程化模板：包含状态同步、断点续传和失败回退的跨设备流转工程模板（[认领](../wanted/README.md) #16）
 
@@ -33,6 +34,7 @@
 ## WebView 混合开发
 
 - [harmony-web](https://gitcode.com/tongzhanglao/harmony-utils) - WebView 增强封装：JSBridge、预连接、常见坑都填了 <!-- verified: 2026-09-14 -->
+- [ohos-dsbridge](https://github.com/751496032/DSBridge-HarmonyOS) - 在鸿蒙原生页面与网页之间传递消息并调用接口 <!-- verified: 2026-12-29 -->
 
 - 🧩 H5 容器完整方案：覆盖离线包、降级策略和性能监控的一体化 H5 容器方案（[认领](../wanted/README.md) #19）
 
@@ -43,6 +45,10 @@
 ## 包体积与性能
 
 - 🧩 包体积分析工具与瘦身清单：拆解 HAR、so 和资源占用的分析工具及包体优化清单（[认领](../wanted/README.md) #21）
+
+## 实战文章
+
+- [痛点专项实战文章](Topics_articles.md) - 10 篇，涵盖一多开发、跨设备流转、后台任务和性能优化 <!-- verified: 2026-12-29 -->
 
 ---
 

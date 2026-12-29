@@ -2,7 +2,7 @@
   "schema": "awesome-harmony/catalog@2",
   "generatedAt": "2026-12-29",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 607,
+  "entryCount": 610,
   "wantedCount": 19,
   "entries": [
     {
@@ -7845,6 +7845,19 @@
       "verifiedAt": "2026-09-14"
     },
     {
+      "name": "HandySend",
+      "url": "https://atomgit.com/springtwr/HandySend",
+      "description": "支持鸿蒙设备通过LocalSend和互传联盟协议传输文件",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
       "name": "App Linking / DeepLink / Want",
       "url": "https://developer.huawei.com/consumer/cn/doc/",
       "description": "应用间跳转与数据传递的系统机制，拉起、分享、回流都走这",
@@ -7895,6 +7908,32 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "ohos-dsbridge",
+      "url": "https://github.com/751496032/DSBridge-HarmonyOS",
+      "description": "在鸿蒙原生页面与网页之间传递消息并调用接口",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "痛点专项实战文章",
+      "url": "Topics_articles.md",
+      "description": "10 篇，涵盖一多开发、跨设备流转、后台任务和性能优化",
+      "chapter": "07-pain-points",
+      "chapterTitle": "痛点专项方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
     }
   ],
   "wanted": [
