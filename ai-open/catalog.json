@@ -2,7 +2,7 @@
   "schema": "awesome-harmony/catalog@2",
   "generatedAt": "2026-12-29",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 610,
+  "entryCount": 611,
   "wantedCount": 19,
   "entries": [
     {
@@ -5035,6 +5035,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "Harmony Ops",
+      "url": "https://atomgit.com/qq_15502821/harmony-ops",
+      "description": "鸿蒙应用与元服务发布工具，可在命令行上传应用包、提交审核并查询运营报表",
+      "chapter": "02-toolchain",
+      "chapterTitle": "关键工具链导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-28"
     },
     {
       "name": "hat-controller",
