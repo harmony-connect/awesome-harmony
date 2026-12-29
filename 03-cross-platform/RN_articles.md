@@ -19,6 +19,7 @@
 - [React Native 接入鸿蒙推送：冷启动工单路由与令牌排查](https://blog.csdn.net/csdn_codechina/article/details/171093284)
 - [ReactNative鸿蒙实况窗实战：让订单状态_跟着JS走_](https://blog.csdn.net/csdn_codechina/article/details/171093747)
 - [React Native 鸿蒙应用接续实战：基于 TurboModule 桥接跨设备迁移，让编辑现场在手机与电脑之间无缝流转](https://blog.csdn.net/csdn_codechina/article/details/171310037)
+- [React Native 鸿蒙碰一碰分享实战：手机一碰，文件落进 PC 应用的沙箱](https://heibiqilin.blog.csdn.net/article/details/171499967)
 
 ## AI 能力：
 
@@ -57,3 +58,17 @@
 - [React Native 鸿蒙 PC 窗口生命周期实战：最小化窗口并非页面销毁，拆解 AppState 盲区与四路原生信号合成方案](https://blog.csdn.net/csdn_codechina/article/details/171046584)
 - [React Native 鸿蒙圆屏穿戴实战：把一块方形界面装进圆里](https://blog.csdn.net/csdn_codechina/article/details/171309816)
 - [React Native 鸿蒙平板适配实战：旋转之后，列表还在原地](https://blog.csdn.net/csdn_codechina/article/details/171309908)
+- [React Native 鸿蒙自由窗口实测：拖拽时 Dimensions 卡在旧值，两路对照定位 #1509](https://heibiqilin.blog.csdn.net/article/details/171556442)
+- [【鸿蒙心迹】React Native 鸿蒙平板形态适配实战：键盘避让、挖孔安全区与主从栏切换](https://heibiqilin.blog.csdn.net/article/details/171800491)
+
+## 工程与工具链：
+
+- 🌟 [Windows 平台 React Native OpenHarmony（鸿蒙）开发环境搭建指南：从源码克隆到鸿蒙 PC 真机运行（含 Submodule 依赖、设备类型适配与离线 Bundle 部署）](https://weishuo.blog.csdn.net/article/details/165437697)
+
+## 迁移与适配：
+
+- 🌟 [React Native 鸿蒙实战：file-selector 文件选择器插件在 HarmonyOS 上的接入与使用](https://weishuo.blog.csdn.net/article/details/165448788)
+- 🌟 [React Native 鸿蒙实战：datetimepicker 日期时间选择器在 HarmonyOS 上的接入与使用](https://weishuo.blog.csdn.net/article/details/165491463)
+- [React Native 鸿蒙实战：view-shot 视图截图在 HarmonyOS 上的接入与使用](https://weishuo.blog.csdn.net/article/details/165617209)
+- [React Native 鸿蒙实战：image-marker 图片水印在 HarmonyOS 上的接入与使用](https://blog.csdn.net/weixin_62782025/article/details/166233165)
+- [React Native 鸿蒙实战：blur 视图模糊效果在 HarmonyOS 上的接入与使用](https://blog.csdn.net/weixin_62782025/article/details/166233387)

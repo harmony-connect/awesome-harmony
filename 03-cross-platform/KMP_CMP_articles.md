@@ -43,3 +43,9 @@
 - [KMP/CMP 接入鸿蒙平板适配：响应式工作台与窗口旋转实战](https://blog.csdn.net/csdn_codechina/article/details/170865358)
 - [KMP/CMP 接入鸿蒙圆屏穿戴：表盘信息降级与 60 KB 内存账](https://blog.csdn.net/csdn_codechina/article/details/170865618)
 - [KMP 鸿蒙圆屏穿戴实战：让 466 px 的圆自己决定丢什么](https://blog.csdn.net/csdn_codechina/article/details/171309730)
+
+## 迁移与适配：
+
+- [Kotlin Multiplatform for OpenHarmony 实战：为 Kamel 实现图片加载适配](https://blog.csdn.net/ailuloo/article/details/166844176)
+- [Kotlin Multiplatform 三方库 multiplatform-markdown-renderer 的 OpenHarmony 适配实战](https://blog.csdn.net/mrdeam/article/details/168350375)
+- [Kotlin Multiplatform 三方库 Paging 3 的 OpenHarmony 鸿蒙化适配实战](https://blog.csdn.net/mrdeam/article/details/168354194)
