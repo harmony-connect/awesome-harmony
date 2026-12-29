@@ -3453,7 +3453,7 @@
     {
       "name": "A2UIRender",
       "url": "https://atomgit.com/GenerativeUI/A2UIRender",
-      "description": "用 ArkUI 渲染 A2UI 消息，按 JSON 指令创建和更新界面",
+      "description": "`@arkui-genius/genui` 在 ArkUI 中渲染 A2UI 消息（API 20+）",
       "chapter": "01-core-libraries",
       "chapterTitle": "关键库能力导航",
       "official": false,
