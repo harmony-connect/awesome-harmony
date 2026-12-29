@@ -25,3 +25,8 @@
 - [AI 三方库适配工具之 HarmonyOS Dev Assistant：把接近传感器接进鸿蒙，proximity_sensor 适配实录](https://blog.csdn.net/csdn_codechina/article/details/171412389)
 - [AI 三方库适配工具之 HarmonyOS Dev Assistant：Flutter 三方库 safe_device 鸿蒙化实战——分析、编码与验证](https://blog.csdn.net/csdn_codechina/article/details/171412594)
 - [用鸿蒙开发助手适配 React Native PDF 组件，裁边并旋转的图纸怎么验收？](https://blog.csdn.net/csdn_codechina/article/details/171412721)
+- [CodeArts Agent在HarmonyOS for PC上高效快速开发鸿蒙PC应用全流程实战-CSDN博客](https://blog.csdn.net/feng8403000/article/details/164124812)
+- [从 App 到 Agent：鸿蒙意图框架 Intents Kit 实战开发「小艺出行」-CSDN博客](https://blog.csdn.net/weixin_52908342/article/details/162642937)
+- [用 HarmonyOS Dev Assistant 做多设备形态适配优化](https://blog.csdn.net/bagayalucaonima/article/details/170566803)
+- [鸿蒙PC开发实战：用 CodeArts Agent + DevEco Studio 从零适配开源项目 Mockoon (CodeArts Agent高效赋能鸿蒙PC应用适配实战)](https://blog.csdn.net/weixin_52908342/article/details/164154866)
+- [在鸿蒙上跑 AI Agent：JiuwenClaw-on-OpenHarmony 完整实战](https://blog.csdn.net/2301_80840905/article/details/159172878)
