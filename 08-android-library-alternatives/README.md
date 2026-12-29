@@ -19,6 +19,15 @@
 - [libaums](https://github.com/magnusja/libaums)：通过 USB 接口访问外设，存储协议需另行适配。<br>
   替代方案：[Basic Services Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-usbmanager)，可连接 USB 设备，读盘需系统挂载或另行实现存储协议和文件系统解析。
 
+- [sprinkles](https://github.com/emilsjolander/sprinkles)：通过实体映射封装数据库查询和事务操作。<br>
+  替代方案：[ohos_dataorm](https://atomgit.com/CPF-ApplicationTPC/ohos_dataorm)，可按事务批量读写数据，需重写实体注解和迁移脚本，并用旧库验证。
+
+- [auto-parcel](https://github.com/frankiesardo/auto-parcel)：用 Want 在应用组件间传递参数。<br>
+  替代方案：[Ability Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)，可用 Want 传递基础参数，复杂对象需序列化，大对象改传 URI。
+
+- [nitrite-java](https://github.com/nitrite/nitrite-java)：将文档字段映射为表列，便于本地存储和查询。<br>
+  替代方案：[ohos_wcdb](https://atomgit.com/CPF-ApplicationTPC/ohos_wcdb)，可将文档存入数据库并为常查字段建索引，需重写查询并转换原数据格式。
+
 ## 工具与基础库
 
 - [JetpackMvvm](https://github.com/hegaojian/JetpackMvvm)：观察视图模型的属性变化，自动更新界面。<br>
@@ -60,6 +69,9 @@
 - [toothpick](https://github.com/stephanenicolas/toothpick)：注册并注入依赖，按作用域管理对象生命周期。<br>
   替代方案：[@chenjz/arkdi](https://atomgit.com/chenjz0369/arkdi)，可用单例和工厂重建依赖关系，需排查循环依赖并在退出页面时释放实例。
 
+- [Corbind](https://github.com/LDRAlighieri/Corbind)：将控件回调转为应用内事件，按页面生命周期订阅。<br>
+  替代方案：[ohos_live_event_bus](https://atomgit.com/CPF-ApplicationTPC/ohos_live_event_bus)，可按页面生命周期订阅界面事件，原协程流的节流、取消和背压需另写。
+
 ## 日志与性能
 
 - [leakcanary](https://github.com/square/leakcanary)：追踪页面销毁后的对象引用，定位内存泄漏。<br>
@@ -82,6 +94,9 @@
 
 - [LoggingInterceptor](https://github.com/ihsanbal/LoggingInterceptor)：查看网络请求链，记录响应耗时和状态码。<br>
   替代方案：[leavesCZY_Monitor](https://atomgit.com/hxa-atpc/leavesCZY_Monitor)，可记录网络请求和响应，需重写拦截器并过滤凭据信息。
+
+- [Catlog](https://github.com/nolanlawson/Catlog)：用 HiLog 查看和筛选应用日志。<br>
+  替代方案：[Performance Analysis Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hilog)，可用 HiLog 分级记录本应用事件，仅可导出获准公开且已脱敏的应用日志。
 
 ## UI 组件
 
@@ -232,6 +247,174 @@
 - [Android-MonthCalendarWidget](https://github.com/romannurik/Android-MonthCalendarWidget)：在应用内展示月历和日期标记。<br>
   替代方案：[Applandeo_Material-Calendar-View](https://atomgit.com/hxa-atpc/Applandeo_Material-Calendar-View)，月历可选日期并标记事件，桌面常驻展示需另做服务卡片和更新逻辑。
 
+- [FancyCoverFlow](https://github.com/davidschreiber/FancyCoverFlow)：循环浏览封面，通过缩放突出当前卡片。<br>
+  替代方案：[InfiniteCycleViewPager](https://atomgit.com/hxa-atpc/InfiniteCycleViewPager)，可循环展示封面并突出中间页，需核对首尾切换后的点击目标。
+
+- [RecyclerViewEnhanced](https://github.com/nikhilpanju/RecyclerViewEnhanced)：在同一列表中支持侧滑操作和长按拖动排序。<br>
+  替代方案：[yydcdut_SlideAndDragListView](https://atomgit.com/hxa-atpc/yydcdut_SlideAndDragListView)，支持侧滑操作和拖动排序，需区分手势并在排序失败时恢复原位。
+
+- [material-code-input](https://github.com/glomadrian/material-code-input)：分格输入验证码，填满后触发校验。<br>
+  替代方案：[poovamraj_PinEditTextField](https://atomgit.com/hxa-atpc/poovamraj_PinEditTextField)，支持分格输入验证码，需处理整段粘贴并避免在日志或页面缓存中留存验证码。
+
+- [ListBuddies](https://github.com/jpardogo/ListBuddies)：按两列的可滚动距离同步左右列表。<br>
+  替代方案：[ohos_vlayout](https://atomgit.com/CPF-ApplicationTPC/ohos_vlayout)，可分列展示并独立控制滚动，两列的速度差和联动逻辑需自行实现。
+
+- [AndroidExpandingViewLibrary](https://github.com/diegodobelo/AndroidExpandingViewLibrary)：保留摘要，点击展开或收起详情内容。<br>
+  替代方案：[ohos_ExpandableLayout](https://atomgit.com/CPF-ApplicationTPC/ohos_ExpandableLayout)，可用动画展开和收起内容，异步加载后需重新测量高度以免留白。
+
+- [Vorolay](https://github.com/Quatja/Vorolay)：按预先计算的分区路径绘制不规则拼图。<br>
+  替代方案：[ArkUI · Path](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-path)，可用 Path 绘制多边形，Voronoi 分区和触摸命中判断需自行实现。
+
+- [SearchMenuAnim](https://github.com/kongnanlive/SearchMenuAnim)：在工具栏展开和收起搜索框。<br>
+  替代方案：[ToolbarBoundMaterialSearchView](https://atomgit.com/hxa-atpc/ToolbarBoundMaterialSearchView)，可在工具栏展开搜索框并提交搜索，返回时需先关闭键盘和搜索框。
+
+- [ToggleExpandLayout](https://github.com/fenjuly/ToggleExpandLayout)：同步折叠箭头和正文的展开状态。<br>
+  替代方案：[cachapa_ExpandableLayout](https://atomgit.com/hxa-atpc/cachapa_ExpandableLayout)，支持展开和收起内容，高度变化后需重测，连续点击时需反向播放动画。
+
+- [HorizontalVariableListView](https://github.com/sephiroth74/HorizontalVariableListView)：按卡片实际宽度排列和定位横向列表项。<br>
+  替代方案：[ohos_vlayout](https://atomgit.com/CPF-ApplicationTPC/ohos_vlayout)，可分区排列不同宽度的横向卡片，滚动定位需按实测宽度计算偏移。
+
+- [IndexableListView](https://github.com/woozzu/IndexableListView)：点击侧栏首字母，跳转到对应分组的首行。<br>
+  替代方案：[EasyRecyclerViewSidebar](https://atomgit.com/hxa-atpc/EasyRecyclerViewSidebar)，可按字母跳转到对应分组，需明确多音字归组规则并在筛选后重建索引。
+
+- [PullScrollView](https://github.com/MarkMjw/PullScrollView)：正文滚到顶部后，下拉即可刷新整页。<br>
+  替代方案：[ohos_pull_to_refresh](https://atomgit.com/CPF-ApplicationTPC/ohos_pull_to_refresh)，可为滚动区域添加下拉刷新，嵌套滚动时需确保仅在顶部触发。
+
+- [ByRecyclerView](https://github.com/youlookwhat/ByRecyclerView)：管理列表刷新和追加状态，加载成功后更新页码。<br>
+  替代方案：[bingoogolapple_BGARefreshLayout](https://atomgit.com/hxa-atpc/bingoogolapple_BGARefreshLayout)，可处理下拉刷新和上拉加载，需校验返回页码并对重试结果去重。
+
+- [ZoomRecylerLayout](https://github.com/Spikeysanju/ZoomRecylerLayout)：将卡片吸附到列表中央，按距离缩放相邻卡片。<br>
+  替代方案：[Snap_RecyclerView_Utils](https://atomgit.com/hxa-atpc/Snap_RecyclerView_Utils)，可将横向卡片吸附到中心，缩放比例和首尾留白需另行设置。
+
+- [ExpandableBottomBar](https://github.com/st235/ExpandableBottomBar)：复用底栏选中样式，展开内容需单独实现。<br>
+  替代方案：[NavigationTabBar](https://atomgit.com/hxa-atpc/NavigationTabBar)，底栏可随选中项切换图标和标题，横屏或窄窗口下需重算展开宽度。
+
+- [TimetableLayout](https://github.com/MoyuruAizawa/TimetableLayout)：按星期、节次和课程跨度绘制周课表。<br>
+  替代方案：[tlaabs_TimetableView](https://atomgit.com/hxa-atpc/tlaabs_TimetableView)，可按星期和节次展示周课表，课程冲突分列和单双周筛选需另做。
+
+- [StickySwitch](https://github.com/GwonHyeok/StickySwitch)：用动画反馈开关状态，保存失败时恢复原值。<br>
+  替代方案：[glomadrian_material-animated-switch](https://atomgit.com/hxa-atpc/glomadrian_material-animated-switch)，开关可随状态播放动画，更新失败时需回滚且避免重复提交。
+
+- [LastAdapter](https://github.com/nitrico/LastAdapter)：按模型类型绑定列表组件，局部更新时保留选中项。<br>
+  替代方案：[EasyAdapter](https://atomgit.com/hxa-atpc/EasyAdapter)，可按数据类型选择条目模板，需用显式字段赋值替代安卓 XML 绑定表达式。
+
+- [MaterialScrollBar](https://github.com/turing-tech/MaterialScrollBar)：拖动滚动条，快速定位长列表中的目标条目。<br>
+  替代方案：[FastScroll](https://atomgit.com/hxa-atpc/FastScroll)，可拖动滑块快速定位，列表长度或可视高度变化时需重算滑块比例。
+
+- [SnapTabLayout](https://github.com/nirukk52/SnapTabLayout)：切换分页时同步选中标签，并将其滚动到可见区域。<br>
+  替代方案：[MaterialTabs](https://atomgit.com/hxa-atpc/MaterialTabs)，可联动标签和分页指示器，居中位置需按各标签的实际宽度计算。
+
+- [BubbleTabBar](https://github.com/akshay2211/BubbleTabBar)：选中标签时，胶囊背景随文字宽度变化。<br>
+  替代方案：[NavigationTabBar](https://atomgit.com/hxa-atpc/NavigationTabBar)，选中标签可展开更多内容，需调整气泡宽度和移动轨迹以免遮挡数字。
+
+- [FlabbyListView](https://github.com/jpardogo/FlabbyListView)：侧滑列表项露出操作区，弹性阻尼需另行实现。<br>
+  替代方案：[chthai64_SwipeRevealLayout](https://atomgit.com/hxa-atpc/chthai64_SwipeRevealLayout)，可侧滑露出条目操作区，整列随手势弯曲的效果需自绘。
+
+- [BabushkaText](https://github.com/hboregio/BabushkaText)：混排多种文字样式，并为各段单独绑定链接。<br>
+  替代方案：[FlexibleRichTextView](https://atomgit.com/hxa-atpc/FlexibleRichTextView)，可组合文字、链接和样式，需明确嵌套样式优先级并验证换行后的链接点击。
+
+- [creative-viewpager](https://github.com/tommybuonomo/creative-viewpager)：随翻页进度调整引导页图文的位置和透明度。<br>
+  替代方案：[Nightonke_WoWoViewPager](https://atomgit.com/hxa-atpc/Nightonke_WoWoViewPager)，引导页可随滑动分层播放动画，需处理倒滑、跳过和完成状态保存。
+
+- [AndroidMaterialDesignToolbar](https://github.com/tekinarslan/AndroidMaterialDesignToolbar)：在标题栏中组合返回按钮、页面标题和常用操作。<br>
+  替代方案：[ArkUI · ComposeTitleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-composetitlebar)，可组合标题、返回键和工具按钮，宽度不足时需收起次要操作。
+
+- [AndroidRibbon](https://github.com/skydoves/AndroidRibbon)：在卡片角落显示斜排文字标签。<br>
+  替代方案：[SlantedTextView](https://atomgit.com/hxa-atpc/SlantedTextView)，可在卡片角落显示倾斜标签，丝带折角和扫光效果需自绘。
+
+- [Stepper-Touch](https://github.com/DanielMartinus/Stepper-Touch)：用计数器实现加减操作，按拖动距离调整步数。<br>
+  替代方案：[ArkUI · Counter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-counter)，计数器支持点击增减，拖动调值需另设步长、触发阈值和上下限。
+
+- [android-uitableview](https://github.com/thiagolocatelli/android-uitableview)：在分组列表中组合标题、说明和开关等条目。<br>
+  替代方案：[ohos_vlayout](https://atomgit.com/CPF-ApplicationTPC/ohos_vlayout)，可分组展示菜单和设置项，需处理空组并在增删分组后更新索引。
+
+- [FAB-Loading](https://github.com/SaeedMasoumi/FAB-Loading)：在悬浮按钮周围显示环形任务进度。<br>
+  替代方案：[jorgecastilloprz_FABProgressCircle](https://atomgit.com/hxa-atpc/jorgecastilloprz_FABProgressCircle)，可在浮动按钮外显示环形进度，任务失败时需恢复按钮并允许重试。
+
+- [CarouselRecyclerview](https://github.com/sparrow007/CarouselRecyclerview)：自动循环播放卡片，拖动时暂停轮播。<br>
+  替代方案：[pinguo-zhouwei_MZBannerView](https://atomgit.com/hxa-atpc/pinguo-zhouwei_MZBannerView)，支持自动轮播和邻页预览，页面隐藏时需暂停，单项时需关闭循环。
+
+- [ParallaxListView](https://github.com/Gnod/ParallaxListView)：让列表头图与正文以不同速度滚动。<br>
+  替代方案：[kanytu-parallax-recyclerview](https://atomgit.com/hxa-atpc/kanytu-parallax-recyclerview)，列表可随滚动产生视差，需按行高计算偏移并在复用时清除旧效果。
+
+- [PinnedHeaderListView](https://github.com/JimiSmith/PinnedHeaderListView)：滚动列表时固定当前分组标题，并随分组切换。<br>
+  替代方案：[eowise_recyclerview-stickyheaders](https://atomgit.com/hxa-atpc/eowise_recyclerview-stickyheaders)，可按分组显示吸顶标题，数据变化后需重算各组标题和首项位置。
+
+- [android_maskable_layout](https://github.com/christophesmet/android_maskable_layout)：按指定形状统一裁剪容器内的子组件。<br>
+  替代方案：[ArkUI · 形状裁剪](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping)，可按形状裁剪容器，动态蒙版需逐帧更新并检查遮挡区是否仍响应触摸。
+
+- [RefreshActionItem](https://github.com/ManuelPeinado/RefreshActionItem)：用按钮状态显示刷新进度，防止重复提交。<br>
+  替代方案：[ohos_process-button](https://atomgit.com/CPF-ApplicationTPC/ohos_process-button)，按钮可显示刷新状态，进度未知时用加载动画，执行中需防止重复请求。
+
+- [EdgeEffectOverride](https://github.com/AndroidAlliance/EdgeEffectOverride)：为滚动到边界的内容设置回弹效果。<br>
+  替代方案：[ArkUI · edgeEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common)，可设置滚动到边缘时的回弹效果，自定义图案需另行绘制并跟随滚动。
+
+- [RoundedLetterView](https://github.com/pavlospt/RoundedLetterView)：用用户名首字母生成圆形默认头像。<br>
+  替代方案：[CircleTextView](https://atomgit.com/hxa-atpc/CircleTextView)，可用名称首字符生成圆形头像，需处理空名称和组合表情并固定用户配色。
+
+- [EmojiSlider](https://github.com/bernaferrari/EmojiSlider)：拖动滑块时实时预览评分对应的表情。<br>
+  替代方案：[BubbleSeekBar](https://atomgit.com/hxa-atpc/BubbleSeekBar)，可将滑块刻度映射为表情等级，需补充表情动画和供读屏使用的文字说明。
+
+- [compose-intro-showcase](https://github.com/canopas/compose-intro-showcase)：分步高亮界面控件，展示功能使用方法。<br>
+  替代方案：[ohos_highlightguide](https://atomgit.com/CPF-ApplicationTPC/ohos_highlightguide)，可依次高亮控件并显示引导，列表内目标需先滚入视野再获取坐标。
+
+- [AlphabetIndex-Fast-Scroll-RecyclerView](https://github.com/myinnos/AlphabetIndex-Fast-Scroll-RecyclerView)：拖动波浪形字母索引，快速定位列表分组。<br>
+  替代方案：[nanchen2251_WaveSideBar](https://atomgit.com/hxa-atpc/nanchen2251_WaveSideBar)，可拖动字母索引定位联系人，需自行制定多语言排序和缺失字母的处理规则。
+
+- [Masked-Edittext](https://github.com/pinball83/Masked-Edittext)：按掩码格式显示输入内容，提交时提取原始值。<br>
+  替代方案：[RedMadRobot_input-mask](https://atomgit.com/hxa-atpc/RedMadRobot_input-mask)，可按掩码格式显示电话和编号，需分开保存原值与显示值并处理粘贴和删除。
+
+- [android-snake-menu](https://github.com/xmuSistone/android-snake-menu)：让菜单按钮依次沿曲线展开。<br>
+  替代方案：[ArkUI · motionPath](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-motion-path-animation)，可让按钮沿曲线依次展开，需重设路径和延迟，并关闭已收起按钮的触摸响应。
+
+- [LinearListView](https://github.com/frankiesardo/LinearListView)：统一绑定纵向列表的数据和点击事件。<br>
+  替代方案：[EasyAdapter](https://atomgit.com/hxa-atpc/EasyAdapter)，可简化线性列表和点击事件处理，嵌套时需避免内外容器同时滚动。
+
+- [RubberPicker](https://github.com/Chrisvin/RubberPicker)：拖动滑块选择刻度，回弹效果需另行实现。<br>
+  替代方案：[discreteSeekBar](https://atomgit.com/hxa-atpc/discreteSeekBar)，可拖动滑块选择离散刻度，橡皮筋拉伸效果需另做并限制越界取值。
+
+- [SSCustomBottomNavigation](https://github.com/SimformSolutionsPvtLtd/SSCustomBottomNavigation)：切换底栏图标和标签，凸起背景单独绘制。<br>
+  替代方案：[NavigationTabBar](https://atomgit.com/hxa-atpc/NavigationTabBar)，可自定义底栏图标和选中样式，增删标签后需按唯一标识恢复当前页。
+
+- [Yasha](https://github.com/ssseasonnn/Yasha)：按行模型选择不同布局，渲染多类型列表。<br>
+  替代方案：[RendererRecyclerViewAdapter](https://atomgit.com/hxa-atpc/RendererRecyclerViewAdapter)，可按数据类型匹配组件并局部更新，缺少对应组件时需显示占位并记录错误。
+
+- [MaterialDrawerKt](https://github.com/zsmb13/MaterialDrawerKt)：在侧边抽屉中展示账号信息和分组菜单。<br>
+  替代方案：[MaterialDrawer](https://atomgit.com/hxa-atpc/MaterialDrawer)，可用抽屉展示账号和分组菜单，切换账号时需重建菜单，桌面快捷入口需另做。
+
+- [android-switch-backport](https://github.com/BoD/android-switch-backport)：用动画开关显示开启和关闭状态。<br>
+  替代方案：[glomadrian_material-animated-switch](https://atomgit.com/hxa-atpc/glomadrian_material-animated-switch)，可复用开关切换动画，需核对禁用状态、键盘焦点和读屏反馈。
+
+- [android-materialshadowninepatch](https://github.com/h6ah4i/android-materialshadowninepatch)：为卡片设置可调节的圆角和阴影。<br>
+  替代方案：[L-Briand_ShadowLayout](https://atomgit.com/hxa-atpc/L-Briand_ShadowLayout)，可调整卡片阴影的偏移、圆角和模糊，需预留边距以免阴影被裁切。
+
+- [neumorphic-compose](https://github.com/CuriousNikhil/neumorphic-compose)：组合明暗阴影，模拟按钮按下时的内凹效果。<br>
+  替代方案：[NeumorphismView_Android](https://atomgit.com/hxa-atpc/NeumorphismView_Android)，可用明暗阴影表现按钮按压状态，内阴影可能需自绘，并需检查深色模式对比度。
+
+- [android-calendar-card](https://github.com/kenumir/android-calendar-card)：在卡片中显示月历，切换月份时更新日程标记。<br>
+  替代方案：[CalendarView](https://atomgit.com/hxa-atpc/CalendarView)，应用内月历可标记日程，桌面展示需另建服务卡片并管理其生命周期。
+
+- [drag-sort-listview](https://github.com/bauerca/drag-sort-listview)：拖动列表项调整顺序，松手后更新数据。<br>
+  替代方案：[yydcdut_SlideAndDragListView](https://atomgit.com/hxa-atpc/yydcdut_SlideAndDragListView)，支持拖动排序，跨区移动需按条目标识更新数据，保存失败时恢复原顺序。
+
+- [Android-Animated-Theme-Manager](https://github.com/imandolatkia/Android-Animated-Theme-Manager)：限定主题生效范围，为颜色切换添加过渡动画。<br>
+  替代方案：[ArkUI · WithTheme](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-with-theme)，可局部切换主题并更新组件颜色，需维护资源映射并另做切换动画。
+
+- [ComposeClock](https://github.com/adibfara/ComposeClock)：绘制模拟时钟，页面恢复时校准指针位置。<br>
+  替代方案：[ClockAnimationView](https://atomgit.com/hxa-atpc/ClockAnimationView)，可绘制表盘并驱动指针，切换时区或回到前台时需重新校时。
+
+- [RecyclerViewSwipeDismiss](https://github.com/xcodebuild/RecyclerViewSwipeDismiss)：侧滑显示删除按钮，按条目标识移除记录。<br>
+  替代方案：[ohos_SwipeMenuListView](https://atomgit.com/CPF-ApplicationTPC/ohos_SwipeMenuListView)，可侧滑删除列表项，需保留撤销操作并在后台删除失败时恢复数据。
+
+- [TH-ProgressButton](https://github.com/torryharris/TH-ProgressButton)：用进度按钮显示任务状态，失败后允许重试。<br>
+  替代方案：[razir_ProgressButton](https://atomgit.com/hxa-atpc/razir_ProgressButton)，按钮可反馈任务进度，需区分取消与失败，并忽略旧任务延迟返回的结果。
+
+- [EmailAutoCompleteTextView](https://github.com/tasomaniac/EmailAutoCompleteTextView)：输入邮箱时提示候选域名，选中后自动补全。<br>
+  替代方案：[ArkUI · TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)，可在输入 @ 后提示并补全邮箱域名，候选列表和筛选逻辑需自行维护。
+
+- [android-grid-wichterle](https://github.com/inmite/android-grid-wichterle)：根据可用宽度调整网格列数和条目跨度。<br>
+  替代方案：[ohos_vlayout](https://atomgit.com/CPF-ApplicationTPC/ohos_vlayout)，可按跨列数和间距排列多种卡片，窗口缩放时需保留当前滚动位置。
+
 ## 调试与测试
 
 - [Android-Debug-Database](https://github.com/amitshekhariitbhu/Android-Debug-Database)：在调试界面查看本地数据库的表和记录。<br>
@@ -255,6 +438,15 @@
 - [roborazzi](https://github.com/takahirom/roborazzi)：自动比对界面截图，发现视觉回归问题。<br>
   替代方案：[ImageComparisonOH](https://atomgit.com/oh-tpc/ImageComparisonOH)，可按像素比对界面截图，需重建鸿蒙基准图并设定差异容限。
 
+- [debug-bottle](https://github.com/kiruto/debug-bottle)：在应用内集中查看日志、崩溃记录和页面信息。<br>
+  替代方案：[com.ttxz.devtools](https://github.com/DriveSpark/HarmonyDevTools)，可集中查看日志、崩溃和性能数据，需限制调试权限并对导出内容脱敏。
+
+- [pluto](https://github.com/androidPluto/pluto)：在应用内打开调试面板并切换运行环境。<br>
+  替代方案：[@wind/harmony-debug-kit](https://atomgit.com/winddev/harmony_debug_kit)，调试包可切换环境并查看日志，网络记录需接入请求层并过滤敏感信息。
+
+- [Maestro](https://github.com/mobile-dev-inc/Maestro)：用 UiTest 定位控件并执行自动化界面测试。<br>
+  替代方案：[Test Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest)，可用 UiTest 定位和操作控件，需将原 YAML 脚本改为测试代码。
+
 ## 网络
 
 - [async-http-client](https://github.com/AsyncHttpClient/async-http-client)：异步发起 HTTP 请求，退出页面时取消。<br>
@@ -265,6 +457,9 @@
 
 - [Fetch](https://github.com/tonyofrancis/Fetch)：管理前台下载队列，后台续传交给系统处理。<br>
   替代方案：[okdownload](https://atomgit.com/CPF-ApplicationTPC/okdownload)，可管理下载、取消和进度回调，断点续传还需服务器支持并保存任务状态。
+
+- [RxNetty](https://github.com/ReactiveX/RxNetty)：管理客户端长连接和消息收发，分帧需另行实现。<br>
+  替代方案：[EasySocket](https://atomgit.com/hxa-atpc/EasySocket)，可复用连接和消息收发，服务端处理流程、编解码和背压需重写。
 
 ## 动画
 
@@ -292,6 +487,42 @@
 - [TransitionPlayer](https://github.com/linfaxin/TransitionPlayer)：将转场拆成可暂停的动画序列，集中控制播放进度。<br>
   替代方案：[florent37_ViewAnimator](https://atomgit.com/hxa-atpc/florent37_ViewAnimator)，可组合平移、缩放和淡入淡出，需重建时间轴并处理拖动中断。
 
+- [FragmentTransactionExtended](https://github.com/DesarrolloAntonio/FragmentTransactionExtended)：自定义页面跳转和返回时的转场动画。<br>
+  替代方案：[@hadss/hmrouter-transitions](https://atomgit.com/openharmony-sig/ohrouter)，可自定义页面进出动画，需重写安卓页面切换逻辑并防止中断时重复返回。
+
+- [JazzyListView](https://github.com/twotoasters/JazzyListView)：让首批列表项依次入场，避免滚动时重复播放。<br>
+  替代方案：[nhaarman_ListViewAnimations](https://atomgit.com/hxa-atpc/nhaarman_ListViewAnimations)，可按顺序播放条目入场动画，需记录已播放的条目以免回滚时重播。
+
+- [BrokenView](https://github.com/zhanyongsheng/BrokenView)：从点击位置播放粒子动画，模拟画面破碎。<br>
+  替代方案：[ArkUI · Particle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-particle-animation)，可模拟碎片飞散和淡出，打碎当前画面还需先截图并切片。
+
+- [LiquidSwipe](https://github.com/Chrisvin/LiquidSwipe)：滑动揭开下一页，液态边缘需自行绘制。<br>
+  替代方案：[RevealLayout](https://atomgit.com/hxa-atpc/RevealLayout)，可实现页面间的揭示动画，液态边缘的回弹和取消动画需重写。
+
+- [MatchView](https://github.com/Rogero0o/MatchView)：按动画进度描绘文字或图标的矢量轮廓。<br>
+  替代方案：[geftimov-pathview](https://atomgit.com/hxa-atpc/geftimov-pathview)，可沿矢量路径逐笔描边，显示任意文字前需先取得字形路径。
+
+- [EasyFlipViewPager](https://github.com/wajahatkarim3/EasyFlipViewPager)：通过卷页动画模拟纸张翻页。<br>
+  替代方案：[pagecurl](https://atomgit.com/hxa-atpc/pagecurl)，可随拖动显示书页卷曲和背面，需限制相邻页面的纹理内存占用。
+
+- [DrawerArrowDrawable](https://github.com/ChrisRenke/DrawerArrowDrawable)：随抽屉开合，让菜单图标平滑变为箭头。<br>
+  替代方案：[ohos_material-menu](https://atomgit.com/CPF-ApplicationTPC/ohos_material-menu)，菜单图标可随侧栏开合切换，取消返回手势时需恢复图标状态。
+
+- [FPSAnimator](https://github.com/MasayukiSuda/FPSAnimator)：通过显示同步回调逐帧更新动画。<br>
+  替代方案：[ArkGraphics 2D · displaySync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-graphics-displaysync)，可按帧回调更新画面，需按实际帧间隔计算位移以适应不同刷新率。
+
+- [ParallaxEverywhere](https://github.com/Narfss/ParallaxEverywhere)：让前景与背景以不同速度滚动，形成视差。<br>
+  替代方案：[AKParallax](https://atomgit.com/hxa-atpc/AKParallax)，可按滚动位置调整背景偏移和缩放，列表复用时需重置偏移。
+
+- [InboxLayout](https://github.com/zhaozhentao/InboxLayout)：用共享元素衔接列表缩略图与详情页封面。<br>
+  替代方案：[YcShareElement](https://atomgit.com/hxa-atpc/YcShareElement)，可在缩略图和详情封面间做共享转场，返回时找不到原图则改用普通转场。
+
+- [Spark](https://github.com/TonnyL/Spark)：随时间改变渐变色，呈现动态背景。<br>
+  替代方案：[ArkUI · 颜色渐变](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-gradient-color)，可通过动画改变渐变颜色和位置，需重新设置颜色序列和动画周期。
+
+- [SecretTextView](https://github.com/mattkula/SecretTextView)：分段淡入文字，逐字随机出现的效果需另行编排。<br>
+  替代方案：[chtgupta_FadeInTextView](https://atomgit.com/hxa-atpc/chtgupta_FadeInTextView)，可逐段淡入文字，随机显隐顺序需另设，拆分文字时需保留完整表情。
+
 ## 路由导航
 
 - [DeepLinkDispatch](https://github.com/airbnb/DeepLinkDispatch)：校验深链参数后，将请求分发到目标页面。<br>
@@ -317,6 +548,15 @@
 - [PermissionX](https://github.com/guolindev/PermissionX)：检查应用权限，并在使用功能时申请授权。<br>
   替代方案：[Ability Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl)，可在功能触发时检查并申请权限，需逐项映射安卓权限并处理拒绝和撤销。
 
+- [permission-flow-android](https://github.com/PatilShreyas/permission-flow-android)：跟踪权限状态，应用回到前台时重新检查授权。<br>
+  替代方案：[Ability Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl)，可查询当前权限，页面恢复时需复查授权并自行实现变更通知。
+
+- [FingerprintManager](https://github.com/JesusM/FingerprintManager)：调用系统指纹认证，分别处理取消和失败。<br>
+  替代方案：[@pura/harmony-utils](https://gitee.com/tongyuyan/harmony-utils)，可封装系统指纹认证，需处理未录入、取消和锁定，应用不得读取指纹模板。
+
+- [kpermissions](https://github.com/fondesa/kpermissions)：逐项申请运行时权限，并返回各项授权结果。<br>
+  替代方案：[Ability Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl)，可异步申请权限并逐项处理结果，回到前台时需重新核对授权。
+
 ## 设备与蓝牙
 
 - [RxAndroidBle](https://github.com/dariuszseweryn/RxAndroidBle)：管理蓝牙扫描、设备连接和通知订阅。<br>
@@ -328,6 +568,9 @@
 - [easydeviceinfo](https://github.com/nisrulz/easydeviceinfo)：获取设备品牌、系统版本和屏幕信息。<br>
   替代方案：[@pura/harmony-utils](https://gitee.com/tongyuyan/harmony-utils)，可读取设备类型、品牌和系统版本，需核对字段权限并为受限字段设默认值。
 
+- [Bluetooth-LE-Library---Android](https://github.com/alt236/Bluetooth-LE-Library---Android)：分别管理多个蓝牙设备的连接和读写会话。<br>
+  替代方案：[FastBle](https://atomgit.com/CPF-ApplicationTPC/FastBle)，支持蓝牙设备发现、连接和读写，重连后需重新订阅特征值变化。
+
 ## 多媒体
 
 - [VideoPlayerManager](https://github.com/danylovolokh/VideoPlayerManager)：在列表中播放视频，条目移出屏幕后解绑画面。<br>
@@ -335,6 +578,12 @@
 
 - [LandscapeVideoCamera](https://github.com/JeroenMols/LandscapeVideoCamera)：预览并录制视频，横屏方向需单独设置。<br>
   替代方案：[MasayukiSuda_CameraRecorder](https://atomgit.com/hxa-atpc/MasayukiSuda_CameraRecorder)，可录制并保存横屏视频，需分别校验预览和成片的方向。
+
+- [AutoplayVideos](https://github.com/Krupen/AutoplayVideos)：按可见面积选择列表中自动播放的视频。<br>
+  替代方案：[ohos_ijkplayer](https://atomgit.com/CPF-ApplicationTPC/ohos_ijkplayer)，可复用播放器切换视频源，需设置不同的启停阈值以免滚动时反复启停。
+
+- [EasyCamera](https://github.com/Glamdring/EasyCamera)：在自定义取景框中预览并拍照。<br>
+  替代方案：[CJT2325_CameraView](https://atomgit.com/hxa-atpc/CJT2325_CameraView)，支持应用内预览和拍照，需确认拍摄权限与输出方向，退出时释放相机。
 
 ## 图表
 
@@ -355,6 +604,42 @@
 - [RxImagePicker](https://github.com/qingmei2/RxImagePicker)：将拍照、相册选择和取消操作统一为异步结果。<br>
   替代方案：[Dhaval2404_ImagePicker](https://atomgit.com/hxa-atpc/Dhaval2404_ImagePicker)，可拍照或从相册选图，需将 Rx 订阅改为异步回调并区分取消和授权失败。
 
+- [SelectableRoundedImageView](https://github.com/pungrue26/SelectableRoundedImageView)：用圆角缩略图展示图片，以边框或遮罩标识选中项。<br>
+  替代方案：[helloyingying_RoundCornerImageView](https://atomgit.com/hxa-atpc/helloyingying_RoundCornerImageView)，可用圆角图片和描边显示选中状态，需按条目标识绑定状态以免复用时错选。
+
+- [ColorArt](https://github.com/MichaelEvans/ColorArt)：提取图片主色，为背景和文字配色提供依据。<br>
+  替代方案：[PaletteImageView](https://atomgit.com/hxa-atpc/PaletteImageView)，可提取图片主色用于配色，需过滤透明像素并按对比度调整文字颜色。
+
+- [TagViewGroup](https://github.com/shellljx/TagViewGroup)：在图片上拖动标记，并按原图比例保存位置。<br>
+  替代方案：[Lichenwei-Dev_StickerView](https://atomgit.com/hxa-atpc/Lichenwei-Dev_StickerView)，可用贴纸层添加可拖动标记，缩放或裁剪后需换算坐标以便还原位置。
+
+- [PixImagePicker](https://github.com/akshay2211/PixImagePicker)：支持多图选择、自定义缩略图和选择顺序。<br>
+  替代方案：[smuyyh_ImageSelector](https://atomgit.com/hxa-atpc/smuyyh_ImageSelector)，可多选图片并返回结果，内嵌拍照功能需另接相机。
+
+- [MrVector](https://github.com/telly/MrVector)：按路径控制矢量图标的颜色和动画。<br>
+  替代方案：[harjot-oberai_VectorMaster](https://atomgit.com/hxa-atpc/harjot-oberai_VectorMaster)，可按路径调整矢量图标的颜色和形状，需逐项转换安卓 XML 属性。
+
+- [DrawableView](https://github.com/PaNaVTEC/DrawableView)：按笔画记录手绘轨迹，支持撤销、重做和导出。<br>
+  替代方案：[vilyever_DrawingView](https://atomgit.com/hxa-atpc/vilyever_DrawingView)，可按触摸轨迹绘制并管理笔画，导出时需将画布尺寸换算为实际像素。
+
+- [AvatarView](https://github.com/vitorhugods/AvatarView)：加载并缓存网络头像，失败时显示占位图。<br>
+  替代方案：[imageknifepro](https://atomgit.com/CPF-ApplicationTPC/imageknifepro)，可加载并缓存头像，圆形裁剪需另做，更换头像后需更新缓存键。
+
+- [PhotoProcessing](https://github.com/lightbox/PhotoProcessing)：先用缩略图预览滤镜，导出时再处理原图。<br>
+  替代方案：[aire](https://atomgit.com/hxa-atpc/aire)，可组合模糊、调色和几何变换，需校准参数与色彩空间并按原图尺寸导出。
+
+- [BitmapMerger](https://github.com/sharish/BitmapMerger)：在画布上合并多张图片并导出位图。<br>
+  替代方案：[ArkUI · CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d)，可用画布合成多张图片，高分辨率时宜离屏绘制并控制内存峰值。
+
+- [Dali](https://github.com/patrickfav/Dali)：先用小图预览模糊强度，确认后再处理原图。<br>
+  替代方案：[Blurry](https://atomgit.com/hxa-atpc/Blurry)，可按指定半径模糊图片，需用同组样图校准不同算法的半径和效果。
+
+- [BlurBehind](https://github.com/faradaj/BlurBehind)：模糊前景下方的画面，背景变化时更新缓存。<br>
+  替代方案：[QmDeve_QmBlurView](https://atomgit.com/hxa-atpc/QmDeve_QmBlurView)，可在弹层下方虚化背景，动态更新时需避免反复截取整屏。
+
+- [ChiliPhotoPicker](https://github.com/ChiliLabs/ChiliPhotoPicker)：预览并多选图片，返回所选资源的 URI。<br>
+  替代方案：[Dhaval2404_ImagePicker](https://atomgit.com/hxa-atpc/Dhaval2404_ImagePicker)，可选择图片并返回结果，内嵌拍照需另接相机，延迟上传前需复核读取权限。
+
 ## 弹窗
 
 - [Flashbar](https://github.com/aritraroy/Flashbar)：用短时消息条显示操作结果或错误提示。<br>
@@ -372,4 +657,19 @@
 - [MaterialStyledDialogs](https://github.com/javiersantos/MaterialStyledDialogs)：统一对话框的标题、内容区和操作按钮布局。<br>
   替代方案：[ohos_material_dialogs](https://atomgit.com/CPF-ApplicationTPC/ohos_material_dialogs)，可组合输入框和确认按钮，校验失败时需保留弹窗和输入内容。
 
+- [Morphing-Material-Dialogs](https://github.com/Aditya94A/Morphing-Material-Dialogs)：用共享元素转场让按钮平滑变为弹窗。<br>
+  替代方案：[ArkUI · geometryTransition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transition-animation-geometrytransition)，可让入口平滑过渡到弹窗，焦点管理、返回和动画中断恢复需另做。
+
+- [SuperBottomSheet](https://github.com/andrefrsousa/SuperBottomSheet)：设置多个停靠高度，支持拖动底部面板切换位置。<br>
+  替代方案：[trafi_anchor-bottom-sheet-behavior](https://atomgit.com/hxa-atpc/trafi_anchor-bottom-sheet-behavior)，底部面板可在三档高度停靠，键盘弹出或窗口变化时需重算高度。
+
+- [AlertDialogPro](https://github.com/fengdai/AlertDialogPro)：统一确认弹窗的标题、按钮和取消操作。<br>
+  替代方案：[ohos_material_dialogs](https://atomgit.com/CPF-ApplicationTPC/ohos_material_dialogs)，可统一弹窗样式和确认回调，多个弹窗需依次显示并防止重复确认。
+
+- [BlurDialogFragment](https://github.com/tvbarthel/BlurDialogFragment)：模糊弹窗背后的内容，让操作按钮保持清晰。<br>
+  替代方案：[QmDeve_QmBlurView](https://atomgit.com/hxa-atpc/QmDeve_QmBlurView)，可单独模糊弹窗背景以保持文字清晰，性能不足时可改用纯色遮罩。
+
 ## 地图与定位
+
+- [Leku](https://github.com/AdevintaSpain/Leku)：在地图上选择地点并返回选点结果。<br>
+  替代方案：[Map Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-location-selecting)，可调用地图选点，需确认服务在目标地区可用，定位被拒时保留手动搜索。
