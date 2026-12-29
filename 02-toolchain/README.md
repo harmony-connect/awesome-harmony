@@ -77,6 +77,7 @@
 ## 发布与运营
 
 - [AppGallery Connect](https://developer.huawei.com/consumer/cn/) ![官方](https://img.shields.io/badge/-官方-14264C?style=flat-square) - 官方应用发布与运营平台，支持上架、灰度和运营数据管理 <!-- verified: 2026-09-14 -->
+- [Harmony Ops](https://atomgit.com/qq_15502821/harmony-ops) - 鸿蒙应用与元服务发布工具，可在命令行上传应用包、提交审核并查询运营报表 <!-- verified: 2026-12-28 -->
 - [hat-controller](https://atomgit.com/ohos-pc-tpc-python/hat-controller) - 提供复现鸿蒙持续集成流程的配置 <!-- verified: 2026-12-29 -->
 
 ## 开发工作台与远程协作
