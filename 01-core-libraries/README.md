@@ -10,6 +10,7 @@
 - [HXA·鸿蒙系统通用开源库社区](https://atomgit.com/hxa-atpc) - 面向鸿蒙生态的开源库社区，提供原生及跨平台三方库适配 <!-- verified: 2026-09-14 -->
 
 - [HarmonyOSRouter](https://github.com/AbnerMing888/HarmonyOsRouter) - 基于 Navigation 的路由封装，简化路由配置与页面跳转 <!-- verified: 2026-12-13 -->
+- [关键库与应用开发实战文章](Core_articles.md) - 50 篇，涵盖 ArkUI 组件、数据存储、网络通信和多设备适配 <!-- verified: 2026-12-29 -->
 
 ## 路由导航
 
