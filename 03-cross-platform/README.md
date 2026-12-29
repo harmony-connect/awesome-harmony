@@ -35,6 +35,7 @@
 
 - 🌟 [uni-harmony-kit](https://atomgit.com/lijincheng2022/HarmonyOS-uniapp-plugins) - 为 uni-app 提供鸿蒙 UTS 插件，支持华为账号登录、文字识别和应用内支付 <!-- verified: 2026-12-24 -->
 - 🌟 [HarmonyOS-class2](https://atomgit.com/Charliezslyq/HarmonyOS-class2) - 为 uni-app 封装鸿蒙文字识别、语音合成等能力，提供接口可用性检测和示例页面 <!-- verified: 2026-12-24 -->
+- [uni-app 三方库清单](UniApp_ThirdpartyLibrarites.md) - 覆盖 UI 组件、移动应用开发和列表分页的 uni-app 鸿蒙三方库 <!-- verified: 2026-12-29 -->
 
 ## uni-app x
 
@@ -48,6 +49,7 @@
 
 ## Ionic
 
+- [Ionic 三方库清单](Ionic_ThirdpartyLibrarites.md) - 覆盖文档扫描、日历和实况窗等能力的 Ionic 与 Capacitor 插件 <!-- verified: 2026-12-29 -->
 - [Ionic 实战文章](Ionic_articles.md) - 按技术分类的 13 篇 Ionic 鸿蒙开发实战文章
 
 ## KMP / CMP（社区探索区）
@@ -61,6 +63,23 @@ KMP/CMP 暂无 JetBrains 官方鸿蒙 target。以下内容用于逻辑层复用
 - [国内 KMP 实践案例集](https://github.com/xiaobailong24/kmp-case-studies-cn) - 国内团队 KMP 鸿蒙落地经验汇总 <!-- verified: 2026-09-14 -->
 
 - 🧩 鸿蒙 PC 跨端适配方案梳理：覆盖窗口管理、键鼠交互和 2in1 形态的鸿蒙 PC 跨端适配方案（[认领](../wanted/README.md) #7）
+
+## FlexUI
+
+- [flexui](https://gitcode.com/openwebcore/flexui) - 在鸿蒙、Android和iOS上按小程序范式动态渲染组件 <!-- verified: 2026-12-29 -->
+
+## Hippy
+
+- [Hippy](https://github.com/Tencent/Hippy) - 使用JavaScript描述界面并由各平台原生渲染 <!-- verified: 2026-12-29 -->
+
+## ArkUI-X
+
+- [build_plugins](https://atomgit.com/arkui-x/build_plugins) - 为ArkUI-X跨平台工程提供编译构建插件 <!-- verified: 2026-12-29 -->
+
+## HarmonyOS 原生
+
+- [MobileIMSDK](https://github.com/JackJiang2011/MobileIMSDK) - 封装多平台即时通信连接与消息传输 <!-- verified: 2026-12-29 -->
+- [sonicloud_opensdk](https://github.com/SonicloudTech/sonicloud_opensdk) - 演示如何接入低功耗蓝牙录音设备 <!-- verified: 2026-12-29 -->
 
 ---
 

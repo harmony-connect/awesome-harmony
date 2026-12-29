@@ -2,7 +2,7 @@
   "schema": "awesome-harmony/catalog@2",
   "generatedAt": "2026-12-29",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 229,
+  "entryCount": 236,
   "wantedCount": 19,
   "entries": [
     {
@@ -1774,6 +1774,19 @@
       "verifiedAt": "2026-12-24"
     },
     {
+      "name": "uni-app 三方库清单",
+      "url": "UniApp_ThirdpartyLibrarites.md",
+      "description": "覆盖 UI 组件、移动应用开发和列表分页的 uni-app 鸿蒙三方库",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
       "name": "uni-app x 鸿蒙版",
       "url": "https://doc.dcloud.net.cn/uni-app-x/app-harmony/",
       "description": "DCloud 官方跨端方案，支持 UTS 编译为 ArkTS 原生代码",
@@ -1824,6 +1837,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": null
+    },
+    {
+      "name": "Ionic 三方库清单",
+      "url": "Ionic_ThirdpartyLibrarites.md",
+      "description": "覆盖文档扫描、日历和实况窗等能力的 Ionic 与 Capacitor 插件",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
     },
     {
       "name": "Ionic 实战文章",
@@ -1902,6 +1928,71 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "flexui",
+      "url": "https://gitcode.com/openwebcore/flexui",
+      "description": "在鸿蒙、Android和iOS上按小程序范式动态渲染组件",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "Hippy",
+      "url": "https://github.com/Tencent/Hippy",
+      "description": "使用JavaScript描述界面并由各平台原生渲染",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "build_plugins",
+      "url": "https://atomgit.com/arkui-x/build_plugins",
+      "description": "为ArkUI-X跨平台工程提供编译构建插件",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "MobileIMSDK",
+      "url": "https://github.com/JackJiang2011/MobileIMSDK",
+      "description": "封装多平台即时通信连接与消息传输",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "sonicloud_opensdk",
+      "url": "https://github.com/SonicloudTech/sonicloud_opensdk",
+      "description": "演示如何接入低功耗蓝牙录音设备",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
     },
     {
       "name": "Mpx",
