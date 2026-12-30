@@ -1,8 +1,8 @@
 {
   "schema": "awesome-harmony/catalog@2",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "sourceOfTruth": "chapters 0*/README.md；本文件由 scripts/build_catalog.py 生成，请勿手改",
-  "entryCount": 611,
+  "entryCount": 615,
   "wantedCount": 19,
   "entries": [
     {
@@ -56,6 +56,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-09-14"
+    },
+    {
+      "name": "HCompass Framework",
+      "url": "https://atomgit.com/codelably/HCompass",
+      "description": "模块化鸿蒙应用开发框架，提供模块生命周期、依赖注入、页面路由与数据存储",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-30"
     },
     {
       "name": "HarmonyOSRouter",
@@ -2331,6 +2344,19 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "HCastHub",
+      "url": "https://atomgit.com/codelably/HCompass/tree/master/kits/hcasthub",
+      "description": "兼容 AirPlay 的局域网屏幕镜像接收 HAR，接收 H.264 画面与 AAC 伴音",
+      "chapter": "01-core-libraries",
+      "chapterTitle": "关键库能力导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-30"
     },
     {
       "name": "applications_sample_camera",
@@ -5529,6 +5555,32 @@
       "gettingStarted": "",
       "note": "",
       "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "cj-tauri",
+      "url": "https://atomgit.com/qq8864/cj-tauri",
+      "description": "仓颉语言的 Tauri 2 实现：静态编译后端 + WebView 前端 + 双向 IPC 桥，支持 Windows/Linux/HarmonyOS PC",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "name": "OH-SwiftUI",
+      "url": "https://atomgit.com/codelably/OH-SwiftUI",
+      "description": "用 Swift 编写鸿蒙界面，SwiftNode 嵌入现有 ArkUI 布局，页面路由与签名仍由鸿蒙工程管理",
+      "chapter": "03-cross-platform",
+      "chapterTitle": "跨平台框架解决方案导航",
+      "official": false,
+      "featured": false,
+      "highlights": "",
+      "gettingStarted": "",
+      "note": "",
+      "verifiedAt": "2026-12-30"
     },
     {
       "name": "跨平台通用实战文章",

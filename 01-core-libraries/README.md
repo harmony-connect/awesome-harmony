@@ -8,6 +8,7 @@
 - [CPF-ApplicationTPC 仓库群](https://gitcode.com/CPF-ApplicationTPC) - 早期三方组件仓库群，使用前需核对 OpenHarmony 版本适配
 - [tpc_c_cplusplus](https://atomgit.com/CPF-ApplicationTPC/tpc_c_cplusplus) - OpenHarmony C/C++ 三方库适配脚本、指导文档与工具集
 - [HXA·鸿蒙系统通用开源库社区](https://atomgit.com/hxa-atpc) - 面向鸿蒙生态的开源库社区，提供原生及跨平台三方库适配 <!-- verified: 2026-09-14 -->
+- [HCompass Framework](https://atomgit.com/codelably/HCompass) - 模块化鸿蒙应用开发框架，提供模块生命周期、依赖注入、页面路由与数据存储 <!-- verified: 2026-12-30 -->
 
 - [HarmonyOSRouter](https://github.com/AbnerMing888/HarmonyOsRouter) - 基于 Navigation 的路由封装，简化路由配置与页面跳转 <!-- verified: 2026-12-13 -->
 - [关键库与应用开发实战文章](Core_articles.md) - 50 篇，涵盖 ArkUI 组件、数据存储、网络通信和多设备适配 <!-- verified: 2026-12-29 -->
@@ -232,6 +233,7 @@
 - [castengine_cast_framework](https://atomgit.com/ohos-oneconnect/castengine_cast_framework) - 统一管理多种投屏协议，按设备能力选择投播方式 <!-- verified: 2026-12-29 -->
 - [castengine_wifi_display](https://atomgit.com/ohos-oneconnect/castengine_wifi_display) - 在设备间传输屏幕镜像，支持多路投屏 <!-- verified: 2026-12-29 -->
 - [castengine_cast_plus_stream](https://atomgit.com/ohos-oneconnect/castengine_cast_plus_stream) - 支持跨设备媒体投射与双端播放控制 <!-- verified: 2026-12-29 -->
+- [HCastHub](https://atomgit.com/codelably/HCompass/tree/master/kits/hcasthub) - 兼容 AirPlay 的局域网屏幕镜像接收 HAR，接收 H.264 画面与 AAC 伴音 <!-- verified: 2026-12-30 -->
 - [applications_sample_camera](https://atomgit.com/caesar-wang/applications_sample_camera) - 展示相机拍摄、图库浏览与媒体播放的协作流程 <!-- verified: 2026-12-29 -->
 - [Gramony](https://github.com/Gramony/Gramony) - 提供适用于HarmonyOS NEXT的Telegram客户端 <!-- verified: 2026-12-29 -->
 - [Homogram](https://github.com/HomoArk/Homogram) - 为HarmonyOS提供第三方Telegram客户端 <!-- verified: 2026-12-29 -->

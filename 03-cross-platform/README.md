@@ -86,6 +86,10 @@ KMP/CMP 暂无 JetBrains 官方鸿蒙 target。以下内容用于逻辑层复用
 
 - [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - 仓颉语言的 Tauri 2 实现：静态编译后端 + WebView 前端 + 双向 IPC 桥，支持 Windows/Linux/HarmonyOS PC <!-- verified: 2026-12-29 -->
 
+## Swift 鸿蒙 UI 框架
+
+- [OH-SwiftUI](https://atomgit.com/codelably/OH-SwiftUI) - 用 Swift 编写鸿蒙界面，SwiftNode 嵌入现有 ArkUI 布局，页面路由与签名仍由鸿蒙工程管理 <!-- verified: 2026-12-30 -->
+
 ## 跨平台选型与迁移
 
 - [跨平台通用实战文章](General_articles.md) - 2 篇，比较跨平台框架架构与鸿蒙迁移路线 <!-- verified: 2026-12-29 -->
