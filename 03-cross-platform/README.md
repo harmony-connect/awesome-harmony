@@ -82,6 +82,10 @@ KMP/CMP 暂无 JetBrains 官方鸿蒙 target。以下内容用于逻辑层复用
 - [MobileIMSDK](https://github.com/JackJiang2011/MobileIMSDK) - 封装多平台即时通信连接与消息传输 <!-- verified: 2026-12-29 -->
 - [sonicloud_opensdk](https://github.com/SonicloudTech/sonicloud_opensdk) - 演示如何接入低功耗蓝牙录音设备 <!-- verified: 2026-12-29 -->
 
+## 仓颉语言框架
+
+- [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - 仓颉语言的 Tauri 2 实现：静态编译后端 + WebView 前端 + 双向 IPC 桥，支持 Windows/Linux/HarmonyOS PC <!-- verified: 2026-12-29 -->
+
 ## 跨平台选型与迁移
 
 - [跨平台通用实战文章](General_articles.md) - 2 篇，比较跨平台框架架构与鸿蒙迁移路线 <!-- verified: 2026-12-29 -->
